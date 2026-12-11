@@ -2,7 +2,7 @@
 
 A free, bilingual, mobile-friendly directory of community resources — food, shelter, health care, mental health, legal and immigration help, transportation, and more — for people with no or limited health insurance and anyone who needs help.
 
-It starts with **Santa Clara County, CA** (from the bilingual community resource guide by **Lisa Marcella** and **Darling Nunez Lazo**) and is designed so people in other counties can add theirs.
+It starts with **Santa Clara County, CA** (from the bilingual community resource guide by **Lisa Marcella** and **Darling Núñez Lazo**) and is designed so people in other counties can add theirs.
 
 **Features:** English/Spanish (more languages ready to add) · emergency numbers pinned on every page · browse by category · on-device search · ZIP-code lookup for the Emergency Assistance Network · "near me" sorting · map · printable bilingual flyer generated from the data · works offline and installs like an app · no cookies, analytics, or tracking.
 
