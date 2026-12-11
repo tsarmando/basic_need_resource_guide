@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: nami-helpline
+name:
+  en: NAMI HelpLine
+  es: Línea de Ayuda de NAMI
+categories:
+  - crisis
+  - mental-health
+summary:
+  en: National Alliance on Mental Illness information and support line.
+  es: Línea de información y apoyo de la Alianza Nacional de Enfermedades Mentales.
+phones:
+  - 1-800-950-6264
+websites:
+  - "https://www.nami.org/"
+tags:
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'

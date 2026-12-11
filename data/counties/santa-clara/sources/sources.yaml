@@ -1,0 +1,10 @@
+# Every raw file that information in this county came from.
+# Raw files live next to this manifest. Resources point back with `source: <id>`.
+- id: scc-bilingual-guide-2026
+  file: 2026-bilingual-scc-resource-guide.pdf
+  title: "Santa Clara County Community Resource Guide (Bilingual ES/EN)"
+  authors: [Lisa Marcella, Darling Nunez Lazo]
+  received: 2026-12-11
+  ingested: 2026-12-11
+  ingested_by: "LLM agent (manual run), reviewed by maintainers"
+  permission: "Republished with permission of the authors."

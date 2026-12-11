@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: here4you
+name:
+  en: Here4You Shelter Hotline
+  es: Here4You (Línea de Acceso a Refugios)
+categories:
+  - housing
+summary:
+  en: Central shelter access hotline. Telephone referral; the shelter address is provided at intake.
+  es: Línea telefónica centralizada para acceder a refugios. Referencias por teléfono; la dirección del refugio se proporciona durante la evaluación inicial.
+phones:
+  - 408-385-2400
+websites:
+  - "https://www.sanjoseca.gov/your-government/departments-offices/housing/resource-library/homeless-services-guide"
+hours:
+  en: "9:00 AM–7:00 PM, 7 days"
+  es: "7 días de la semana, 9:00 a. m. a 7:00 p. m."
+tags:
+  - unhoused
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 3
+updated: '2026-12-11'

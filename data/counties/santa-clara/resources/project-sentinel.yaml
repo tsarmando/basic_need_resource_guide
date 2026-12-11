@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: project-sentinel
+name:
+  en: Project Sentinel (Mediation & Fair Housing)
+  es: Project Sentinel (Mediación y Vivienda Justa)
+categories:
+  - housing
+  - legal
+summary:
+  en: Mediation and advocacy, tenant/landlord counseling, and fair housing help.
+  es: Mediación y defensa de derechos, asesoramiento para inquilinos y propietarios, y vivienda justa.
+phones:
+  - 408-720-9888
+  - number: 800-339-6043
+    label:
+      en: Toll-free
+      es: Línea gratuita
+websites:
+  - "https://www.housing.org/"
+locations:
+  - name:
+      en: Santa Clara office
+      es: Oficina de Santa Clara
+    address: 1490 El Camino Real, Santa Clara, CA 95050
+    geo: { lat: 37.352254, lng: -121.953282, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 3
+    - 4
+updated: '2026-12-11'

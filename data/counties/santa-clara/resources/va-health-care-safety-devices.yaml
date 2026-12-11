@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: va-health-care-safety-devices
+name:
+  en: VA Health Care – Safety Devices for Veterans
+  es: VA Health Care – Dispositivos de Seguridad para Veteranos
+categories:
+  - seniors
+summary:
+  en: Engraved medical ID bracelets, emergency alert systems, and wandering-prevention technology at no cost to eligible enrolled veterans when prescribed by a VA clinician.
+  es: Pulseras de identificación médica, sistemas de alerta de emergencia y tecnología para prevenir el extravío, sin costo para veteranos inscritos que califican, con receta de un profesional del VA.
+phones:
+  - 1-800-698-2411
+websites:
+  - "https://www.myhealth.va.gov"
+tags:
+  - veterans
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 23
+updated: '2026-12-11'

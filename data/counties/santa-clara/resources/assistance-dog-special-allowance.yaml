@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: assistance-dog-special-allowance
+name:
+  en: Assistance Dog Special Allowance (ADSA)
+  es: Programa de Asistencia Económica para Perros de Servicio (ADSA)
+categories:
+  - pets
+  - benefits
+summary:
+  en: $50/month allowance for service dogs.
+  es: Asignación de $50 mensuales para perros de servicio.
+phones:
+  - 916-657-2628
+emails:
+  - ADSAUser@dss.ca.gov
+websites:
+  - "https://www.cdss.ca.gov/assistance-dogs"
+tags:
+  - disabilities
+  - statewide
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 19
+updated: '2026-12-11'

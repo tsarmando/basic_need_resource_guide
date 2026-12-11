@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: peninsula-healthcare-connection
+name: Peninsula Healthcare Connection
+categories:
+  - health
+summary:
+  en: Health care for people experiencing homelessness and low-income residents in Palo Alto.
+  es: Atención médica para personas sin vivienda y residentes de bajos ingresos en Palo Alto.
+phones:
+  - 650-853-0321
+websites:
+  - "https://peninsulahcc.org/contact/"
+locations:
+  - address: 33 Encina Ave, Suite 103, Palo Alto, CA 94301
+    geo: { lat: 37.439333, lng: -122.160901, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 6
+updated: '2026-12-11'

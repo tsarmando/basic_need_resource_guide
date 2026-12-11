@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: asian-law-alliance
+name: Asian Law Alliance
+categories:
+  - immigration
+  - legal
+summary:
+  en: Deportation defense, housing, public benefits, domestic violence, civil rights, DACA, work permits, naturalization, T and U visas, VAWA petitions.
+  es: Defensa contra la deportación, vivienda, beneficios públicos, violencia doméstica, derechos civiles, DACA, permisos de trabajo, naturalización, visas T y U, peticiones VAWA.
+phones:
+  - 408-287-9710
+websites:
+  - "https://asianlawalliance.org/"
+locations:
+  - address: 991 W Hedding St, Suite 202, San Jose, CA
+    geo: { lat: 37.342269, lng: -121.921359, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 14
+    - 15
+updated: '2026-12-11'

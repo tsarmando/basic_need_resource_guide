@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: family-emergency-plan
+name:
+  en: Family Emergency Plan (immigration)
+  es: Plan de Emergencia Familiar (inmigración)
+categories:
+  - immigration
+summary:
+  en: Information to prepare a family emergency plan. Available in English and Spanish.
+  es: Información para preparar un plan de emergencia familiar. Disponible en inglés y en español.
+links:
+  - url: "https://bit.ly/4nhg8Lr"
+    label:
+      en: English
+      es: Inglés
+  - url: "https://bit.ly/4n3WMd9"
+    label:
+      en: Spanish
+      es: Español
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 15
+updated: '2026-12-11'

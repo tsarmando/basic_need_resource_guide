@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: trans-lifeline
+name:
+  en: Trans Lifeline
+  es: Trans Lifeline (Línea de Apoyo para Personas Transgénero)
+categories:
+  - crisis
+  - lgbtq
+summary:
+  en: Peer support by and for trans people.
+  es: Apoyo entre pares, brindado por y para personas transgénero.
+phones:
+  - 1-877-565-8860
+websites:
+  - "https://translifeline.org/"
+hours:
+  en: "2:00 PM–10:00 PM"
+  es: "2:00 p. m. a 10:00 p. m."
+tags:
+  - lgbtq
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'

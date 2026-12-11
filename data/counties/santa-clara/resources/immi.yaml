@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: immi
+name: Immi
+categories:
+  - immigration
+summary:
+  en: Free, simple, easy-to-understand information for immigrants.
+  es: Información gratuita, sencilla y fácil de entender sobre temas de inmigración.
+websites:
+  - "https://www.immi.org/en/Info/About"
+tags:
+  - free
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 15
+updated: '2026-12-11'

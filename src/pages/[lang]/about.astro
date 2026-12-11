@@ -1,0 +1,41 @@
+---
+import Base from "../../layouts/Base.astro";
+import { counties, tx } from "../../lib/data";
+import { langUrl, uiLocales, url, useT } from "../../lib/i18n";
+import { REPO_URL } from "../../site.config";
+export function getStaticPaths() { return uiLocales.map((l) => ({ params: { lang: l.code } })); }
+const { lang } = Astro.params as { lang: string };
+const t = useT(lang);
+const es = lang === "es";
+---
+<Base lang={lang} title={t("about.title")}>
+  <h1>{t("about.title")}</h1>
+  {es ? (
+    <>
+      <p>Esta guía reúne recursos gratuitos y de bajo costo —alimentos, refugio, atención médica, salud mental, ayuda legal y de inmigración, transporte y más— para personas sin seguro médico o con cobertura limitada, y para cualquier persona que necesite ayuda.</p>
+      <p>La información proviene de guías comunitarias revisadas por voluntarios. Los horarios y requisitos pueden cambiar: <strong>llame antes de acudir</strong>, o llame al 2-1-1.</p>
+      <h2>Privacidad</h2>
+      <p>Este sitio no usa cookies, análisis ni rastreo. La búsqueda y "cerca de mí" funcionan en su dispositivo. El mapa solo contacta a OpenStreetMap si usted lo carga.</p>
+    </>
+  ) : (
+    <>
+      <p>This guide collects free and low-cost resources — food, shelter, health care, mental health, legal and immigration help, transportation, and more — for people with no or limited health insurance, and for anyone who needs help.</p>
+      <p>Information comes from community resource guides reviewed by volunteers. Hours and eligibility change: <strong>call ahead</strong>, or call 2-1-1.</p>
+      <h2>Privacy</h2>
+      <p>This site uses no cookies, analytics, or tracking. Search and "near me" run on your device. The map only contacts OpenStreetMap if you choose to load it.</p>
+    </>
+  )}
+  <h2>{es ? "Créditos" : "Credits"}</h2>
+  {counties.map((c) => (
+    <section>
+      <h3>{tx(c.name, lang).text}</h3>
+      {c.sources.map((s) => (
+        <p>
+          <strong>{s.title}</strong>{s.authors && <> — {s.authors.join(", ")}</>}.
+          {s.file && <> <a href={url(`sources/${c.id}/${s.file}`)}>{es ? "Documento original (PDF)" : "Original document (PDF)"}</a>.</>}
+        </p>
+      ))}
+    </section>
+  ))}
+  <p><a href={langUrl(lang, "contribute/")}>{t("nav.contribute")}</a> · <a href={REPO_URL}>{t("footer.source")}</a></p>
+</Base>

@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: tahirih-justice-center
+name: Tahirih Justice Center
+categories:
+  - immigration
+summary:
+  en: Social services, forced marriage protections, gender-based asylum, VAWA petitions, T and U visas, and SIJS.
+  es: Servicios sociales, protección contra matrimonios forzados, asilo por persecución de género, peticiones VAWA, visas T y U, y SIJS.
+phones:
+  - 650-270-2100
+websites:
+  - "https://tahirih.org"
+locations:
+  - address: 881 Sneath Ln, Suite 115, San Bruno, CA
+    geo: { lat: 37.635843, lng: -122.423301, precision: address }
+tags:
+  - women
+  - out-of-county
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 18
+updated: '2026-12-11'

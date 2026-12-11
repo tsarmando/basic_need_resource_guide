@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: vta-access-paratransit
+name: VTA ACCESS Paratransit
+categories:
+  - transportation
+summary:
+  en: Accessible transportation for people who meet eligibility requirements; application required. VTA also provides bus, light rail, fare, and route information.
+  es: Transporte accesible para personas que cumplen los requisitos; es necesario presentar una solicitud. VTA también ofrece información de autobuses, tren ligero, tarifas y rutas.
+phones:
+  - number: 408-321-2381
+    label:
+      en: ACCESS Paratransit
+      es: ACCESS Paratransit
+  - number: 408-321-2300
+    label:
+      en: VTA customer service
+      es: Atención al cliente de VTA
+websites:
+  - "https://www.vta.org/programs/access"
+  - "https://www.vta.org/"
+locations:
+  - name:
+      en: VTA Downtown Customer Service Center
+      es: Centro de Atención al Cliente de VTA
+    address: 2 N 1st St, San Jose, CA 95113
+    geo: { lat: 37.336544, lng: -121.89062, precision: address }
+    hours:
+      en: "Mon–Fri 9:00 AM–6:00 PM"
+      es: "Lunes a viernes, 9:00 a. m. a 6:00 p. m."
+tags:
+  - disabilities
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 20
+updated: '2026-12-11'

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: siren
+name: Services, Immigrant Rights & Education Network (SIREN)
+categories:
+  - immigration
+summary:
+  en: Asylum, DACA, work permits, family petitions, naturalization, removal hearings, U visas, USCIS filings, asylum interview and court representation.
+  es: Asilo, DACA, permisos de trabajo, peticiones familiares, ciudadanía, audiencias de deportación, visas U, trámites ante USCIS, y representación en entrevistas de asilo y ante tribunales.
+phones:
+  - 408-453-3003
+websites:
+  - "https://sirenimmigrantrights.org"
+locations:
+  - address: 1769 Park Ave, Suite 200, San Jose, CA
+    geo: { lat: 37.334444, lng: -121.925089, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 18
+updated: '2026-12-11'

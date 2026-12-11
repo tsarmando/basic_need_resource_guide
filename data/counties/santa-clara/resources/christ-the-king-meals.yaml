@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: christ-the-king-meals
+name: Christ the King Catholic Church
+categories:
+  - food
+summary:
+  en: Hot meals site.
+  es: Lugar que ofrece comidas calientes.
+locations:
+  - address: 5284 Monterey Rd, San Jose, CA 95111
+    geo: { lat: 37.260392, lng: -121.807888, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 11
+updated: '2026-12-11'

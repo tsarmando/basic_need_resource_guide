@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: medicalert-foundation
+name: MedicAlert Foundation
+categories:
+  - seniors
+summary:
+  en: Free engraved medical ID bracelet and one year of 24/7 emergency response and wandering support.
+  es: Pulsera de identificación médica grabada y un año de respuesta ante emergencias 24/7 y apoyo en casos de extravío.
+phones:
+  - 1-800-432-5378
+emails:
+  - Member_Services@medicalert.org
+websites:
+  - "https://www.medicalert.org"
+tags:
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 22
+updated: '2026-12-11'

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: st-leo-the-great
+name: St. Leo the Great Catholic Church
+categories:
+  - food
+summary:
+  en: Hot meals site.
+  es: Lugar que ofrece comidas calientes.
+locations:
+  - address: 88 Race St, San Jose, CA 95126
+    geo: { lat: 37.328914, lng: -121.911363, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 12
+updated: '2026-12-11'

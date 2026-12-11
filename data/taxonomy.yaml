@@ -1,0 +1,163 @@
+# Shared categories used by every county. Reuse these ids where possible so
+# people can browse the same way in every county. Propose new ones in a PR.
+# `color` is used for category chips and the printable flyer.
+categories:
+  - id: crisis
+    color: "#c62828"
+    icon: phone
+    name: { en: "Crisis Lines & Warm Lines", es: "Líneas de Crisis y Apoyo" }
+    description:
+      en: "24/7 hotlines, mobile crisis teams, and peer-run warm lines."
+      es: "Líneas de crisis 24/7, equipos móviles y líneas de apoyo entre pares."
+  - id: housing
+    color: "#1565c0"
+    icon: home
+    name: { en: "Housing & Shelter", es: "Vivienda y Refugios" }
+    description:
+      en: "Shelter intake, eviction prevention, rent help, and drop-in centers."
+      es: "Acceso a refugios, prevención de desalojos, ayuda con la renta y centros de día."
+  - id: safe-parking
+    parent: housing
+    color: "#1565c0"
+    icon: car
+    name: { en: "Safe Parking", es: "Estacionamiento Seguro" }
+    description:
+      en: "Safe places to park overnight if you live in a vehicle."
+      es: "Lugares seguros para estacionarse si vive en un vehículo."
+  - id: emergency-assistance
+    color: "#00838f"
+    icon: lifebuoy
+    name: { en: "Emergency Financial Help", es: "Ayuda Económica de Emergencia" }
+    description:
+      en: "One-time help with rent, utilities, and food, often by ZIP code."
+      es: "Ayuda única para renta, servicios públicos y alimentos, a menudo según el código postal."
+  - id: domestic-violence
+    color: "#7b1fa2"
+    icon: shield
+    name: { en: "Domestic Violence", es: "Violencia Doméstica" }
+    description:
+      en: "Confidential hotlines, emergency shelter, and safe chat."
+      es: "Líneas confidenciales, refugio de emergencia y chat seguro."
+  - id: health
+    color: "#2e7d32"
+    icon: health
+    name: { en: "Health Care, Dental & Rx", es: "Atención Médica, Dental y Medicamentos" }
+    description:
+      en: "Free and low-cost clinics, mobile clinics, screenings, free prescriptions, and dental."
+      es: "Clínicas gratuitas y de bajo costo, unidades móviles, detección, medicamentos gratuitos y dental."
+  - id: mental-health
+    color: "#5e35b1"
+    icon: heart
+    name: { en: "Mental Health & Support Groups", es: "Salud Mental y Grupos de Apoyo" }
+    description:
+      en: "Free therapy, youth wellness, and support groups."
+      es: "Terapia gratuita, bienestar juvenil y grupos de apoyo."
+  - id: grief
+    parent: mental-health
+    color: "#5e35b1"
+    icon: heart
+    name: { en: "Grief & Loss", es: "Duelo y Pérdida" }
+    description:
+      en: "Grief counseling and suicide-loss support groups."
+      es: "Consejería de duelo y grupos de apoyo por pérdida por suicidio."
+  - id: lgbtq
+    color: "#0277bd"
+    icon: people
+    name: { en: "LGBTQ+ Resources", es: "Comunidad LGBTQ+" }
+    description:
+      en: "Peer support, community centers, and gender-affirming care."
+      es: "Apoyo entre pares, centros comunitarios y atención de afirmación de género."
+  - id: recovery
+    color: "#00695c"
+    icon: recovery
+    name: { en: "Substance Use, Recovery & Reentry", es: "Adicciones, Recuperación y Reinserción" }
+    description:
+      en: "Residential and outpatient recovery, harm reduction, naloxone, MAT, and reentry services."
+      es: "Recuperación residencial y ambulatoria, reducción de daños, naloxona, MAT y reinserción."
+  - id: food
+    color: "#558b2f"
+    icon: food
+    name: { en: "Food & Meals", es: "Alimentos y Comidas" }
+    description:
+      en: "Food banks, hot meals, pantries, and senior nutrition."
+      es: "Bancos de alimentos, comidas calientes, despensas y nutrición para mayores."
+  - id: basic-needs
+    color: "#558b2f"
+    icon: bag
+    name: { en: "Clothing & Basic Needs", es: "Ropa y Artículos Básicos" }
+    description:
+      en: "Clothing, hygiene, showers, laundry, household items, and free bikes."
+      es: "Ropa, higiene, duchas, lavandería, artículos para el hogar y bicicletas gratis."
+  - id: legal
+    color: "#ef6c00"
+    icon: scale
+    name: { en: "Legal Help", es: "Asistencia Legal" }
+    description:
+      en: "Tenant rights, public benefits, senior and disability law."
+      es: "Derechos de inquilinos, beneficios públicos, leyes para mayores y personas con discapacidad."
+  - id: immigration
+    parent: legal
+    color: "#ef6c00"
+    icon: scale
+    name: { en: "Immigration Help", es: "Ayuda de Inmigración" }
+    description:
+      en: "Deportation defense, DACA, asylum, U/T/VAWA visas, and citizenship."
+      es: "Defensa contra la deportación, DACA, asilo, visas U/T/VAWA y ciudadanía."
+  - id: benefits
+    color: "#6d4c41"
+    icon: card
+    name: { en: "Public Benefits & Insurance", es: "Beneficios Públicos y Seguro Médico" }
+    description:
+      en: "Medi-Cal, CalFresh, Medicare counseling, and health insurance help."
+      es: "Medi-Cal, CalFresh, asesoría de Medicare y ayuda con seguro médico."
+  - id: employment
+    color: "#6d4c41"
+    icon: briefcase
+    name: { en: "Employment & Training", es: "Empleo y Capacitación" }
+    description:
+      en: "Job search help, training, and day-worker centers."
+      es: "Ayuda para buscar empleo, capacitación y centros de jornaleros."
+  - id: pets
+    color: "#8d6e63"
+    icon: paw
+    name: { en: "Pets", es: "Mascotas" }
+    description:
+      en: "Pet food, low-cost vet care, vaccines, and pet-loss support."
+      es: "Comida para mascotas, atención veterinaria de bajo costo, vacunas y apoyo por pérdida."
+  - id: transportation
+    color: "#0288d1"
+    icon: bus
+    name: { en: "Transportation", es: "Transporte" }
+    description:
+      en: "Paratransit, free transit passes, shuttles, and volunteer drivers."
+      es: "Paratránsito, pases de transporte gratuitos, lanzaderas y conductores voluntarios."
+  - id: seniors
+    color: "#0288d1"
+    icon: people
+    name: { en: "Seniors & Caregivers", es: "Adultos Mayores y Cuidadores" }
+    description:
+      en: "Older-adult services, caregiver and dementia support, and free safety devices."
+      es: "Servicios para adultos mayores, apoyo para cuidadores y demencia, y dispositivos de seguridad gratuitos."
+
+# Free-form tags. Not required, but these are understood by filters on the site.
+tags:
+  24-7: { en: "Open 24/7", es: "24/7" }
+  free: { en: "Free", es: "Gratis" }
+  walk-in: { en: "Walk-in", es: "Sin cita" }
+  appointment: { en: "By appointment", es: "Con cita" }
+  youth: { en: "Youth", es: "Jóvenes" }
+  seniors: { en: "Seniors", es: "Adultos mayores" }
+  families: { en: "Families", es: "Familias" }
+  women: { en: "Women", es: "Mujeres" }
+  veterans: { en: "Veterans", es: "Veteranos" }
+  lgbtq: { en: "LGBTQ+", es: "LGBTQ+" }
+  disabilities: { en: "People with disabilities", es: "Personas con discapacidad" }
+  unhoused: { en: "Unhoused", es: "Sin vivienda" }
+  uninsured: { en: "Uninsured", es: "Sin seguro" }
+  text-line: { en: "Text line", es: "Mensajes de texto" }
+  chat: { en: "Online chat", es: "Chat en línea" }
+  mobile: { en: "Mobile service", es: "Servicio móvil" }
+  virtual: { en: "Virtual / phone", es: "Virtual / por teléfono" }
+  national: { en: "National", es: "Nacional" }
+  statewide: { en: "Statewide", es: "Estatal" }
+  out-of-county: { en: "Outside the county", es: "Fuera del condado" }

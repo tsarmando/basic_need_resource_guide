@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: every-woman-counts
+name:
+  en: Every Woman Counts
+  es: Every Woman Counts (Detección de Cáncer para Mujeres)
+categories:
+  - health
+summary:
+  en: Free cervical cancer screening for women 21+ and free mammograms for women 40+.
+  es: Pruebas gratuitas de cáncer de cuello uterino para mujeres de 21 años o más y mamografías gratuitas para mujeres de 40 años o más.
+phones:
+  - 800-511-2300
+websites:
+  - "https://www.dhcs.ca.gov/services/every-woman-counts/"
+tags:
+  - free
+  - women
+  - statewide
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 6
+updated: '2026-12-11'

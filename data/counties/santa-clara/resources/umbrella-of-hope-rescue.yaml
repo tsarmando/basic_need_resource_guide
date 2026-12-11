@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: umbrella-of-hope-rescue
+name: Umbrella of Hope Rescue
+categories:
+  - pets
+  - seniors
+summary:
+  en: Seniors 55+ can adopt a pet for $5, sent home with a year of any prescribed medication. Pet food help can be discussed if needed.
+  es: Adultos mayores de 55 años pueden adoptar una mascota por $5, con un año de medicamentos recetados. Se puede consultar sobre ayuda con alimentos para mascotas.
+emails:
+  - beourpet@gmail.com
+websites:
+  - "https://beourpet.org"
+tags:
+  - seniors
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 18
+updated: '2026-12-11'

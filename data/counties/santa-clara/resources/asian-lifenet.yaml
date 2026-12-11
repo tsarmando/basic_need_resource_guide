@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: asian-lifenet
+name:
+  en: Asian LifeNet Hotline
+  es: Línea de Apoyo Asian LifeNet
+categories:
+  - crisis
+summary:
+  en: 24-hour crisis line offered in Cantonese, Mandarin, Japanese, Korean, and Fujianese.
+  es: Línea de crisis 24 horas en cantonés, mandarín, japonés, coreano y fujianés.
+phones:
+  - 1-877-990-8585
+languages:
+  - yue
+  - cmn
+  - ja
+  - ko
+  - cdo
+tags:
+  - 24-7
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'

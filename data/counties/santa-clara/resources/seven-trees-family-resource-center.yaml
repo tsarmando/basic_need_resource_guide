@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: seven-trees-family-resource-center
+name: Seven Trees Family Resource Center
+categories:
+  - food
+summary:
+  en: Hot meals site.
+  es: Lugar que ofrece comidas calientes.
+locations:
+  - address: 3975 Mira Loma Way, San Jose, CA 95111
+    geo: { lat: 37.281935, lng: -121.830166, precision: address }
+tags:
+  - families
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 12
+updated: '2026-12-11'

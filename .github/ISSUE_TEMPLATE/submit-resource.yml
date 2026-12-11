@@ -1,0 +1,53 @@
+name: "Submit resources / Enviar recursos"
+description: "Send us a flyer, PDF, list, or a new resource — no technical skills needed. / Envíe un volante, PDF o recurso nuevo."
+title: "[submit] "
+labels: ["submission", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! A maintainer will turn this into site data and credit you. **Don't include anyone's private information.**
+        ¡Gracias! Un voluntario convertirá esto en datos del sitio. **No incluya información privada de nadie.**
+  - type: input
+    id: county
+    attributes:
+      label: "County / Condado"
+      placeholder: "e.g. Santa Clara County, CA"
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "What are you sending? / ¿Qué envía?"
+      options:
+        - "A document or flyer (attach below) / Un documento o volante"
+        - "One new resource / Un recurso nuevo"
+        - "A correction / Una corrección"
+        - "A whole new county / Un condado nuevo"
+    validations: { required: true }
+  - type: textarea
+    id: content
+    attributes:
+      label: "Attach files or type the information / Adjunte archivos o escriba la información"
+      description: "Drag and drop PDFs, Word docs, spreadsheets, or photos here. Or paste text: name, phone, address, hours, website, who it's for. / Arrastre archivos aquí o pegue el texto."
+    validations: { required: true }
+  - type: input
+    id: languages
+    attributes:
+      label: "Language(s) of the material / Idioma(s)"
+      placeholder: "English, Spanish, Vietnamese…"
+  - type: input
+    id: source
+    attributes:
+      label: "Where is this from? Who made it? / ¿De dónde viene? ¿Quién lo hizo?"
+      description: "So we can credit the authors and know how current it is. / Para dar crédito y saber qué tan actual es."
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: "Permission / Permiso"
+      options:
+        - label: "I made this, or I have permission to share it publicly. / Yo lo hice o tengo permiso para compartirlo."
+          required: true
+  - type: input
+    id: credit
+    attributes:
+      label: "How should we credit you? (optional) / ¿Cómo le damos crédito? (opcional)"

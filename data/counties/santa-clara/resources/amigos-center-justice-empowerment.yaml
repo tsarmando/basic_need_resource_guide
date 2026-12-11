@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: amigos-center-justice-empowerment
+name: Amigos de Guadalupe Center for Justice and Empowerment
+categories:
+  - immigration
+summary:
+  en: U visas, work permit renewal, DACA, USCIS fee waivers, I-130 family petitions, one-step adjustment of status, removal of conditions, citizenship, FOIA requests, and FBI background checks.
+  es: Visas U, renovación de permisos de trabajo, DACA, exención de tarifas de USCIS, peticiones familiares I-130, ajuste de estatus en un solo paso, eliminación de condiciones, ciudadanía, solicitudes FOIA y verificaciones de antecedentes del FBI.
+phones:
+  - 408-341-6080
+websites:
+  - "https://amigoscenter.com"
+locations:
+  - address: 1897 Alum Rock Ave, Suite 35, San Jose, CA
+    geo: { lat: 37.354626, lng: -121.852447, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 15
+updated: '2026-12-11'

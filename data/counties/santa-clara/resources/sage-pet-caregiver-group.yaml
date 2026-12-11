@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: sage-pet-caregiver-group
+name:
+  en: SAGE Pet Caregiver Support Group
+  es: SAGE – Grupo de Apoyo para Cuidadores de Mascotas
+categories:
+  - pets
+  - grief
+summary:
+  en: Free in-person support group for pet caregivers, facilitated by veterinary social worker Chelsey Nisbet, MSW, ASW.
+  es: Grupo gratuito y presencial de apoyo para personas que cuidan mascotas, facilitado por la trabajadora social veterinaria Chelsey Nisbet, MSW, ASW.
+emails:
+  - socialwork@sagecenters.com
+locations:
+  - address: 907 Dell Ave, Campbell, CA 95008
+    geo: { lat: 37.264874, lng: -121.955859, precision: address }
+hours:
+  en: "4th Saturday of each month, 10:00–11:30 AM"
+  es: "Cuarto sábado de cada mes, 10:00 a 11:30 a. m."
+tags:
+  - free
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 19
+updated: '2026-12-11'

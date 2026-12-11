@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: caminar-ipv
+name:
+  en: Caminar – Intimate Partner Violence Prevention
+  es: Caminar – Prevención de Violencia de Pareja
+categories:
+  - domestic-violence
+summary:
+  en: Intimate partner violence prevention and intervention (HEART program).
+  es: Prevención e intervención de violencia de pareja (programa HEART).
+phones:
+  - 408-840-7600
+  - 650-372-4080
+emails:
+  - heartprogram@fcservices.org
+websites:
+  - "https://www.caminar.org/services/intimate-partner-violence-prevention-and-intervention"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 4
+updated: '2026-12-11'

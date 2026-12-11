@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: lifemoves-opportunity-center
+name:
+  en: LifeMoves Opportunity Center (Palo Alto)
+  es: LifeMoves Opportunity Center (Palo Alto)
+categories:
+  - housing
+  - basic-needs
+  - emergency-assistance
+summary:
+  en: Drop-in services for single adults including food, clothing, laundry/shower facilities, and case management. Also the Emergency Assistance Network agency for its ZIP codes.
+  es: "Servicios sin cita para adultos que viven solos: alimentos, ropa, lavandería y duchas, y manejo de casos. También es la agencia de la Red de Asistencia de Emergencia para sus códigos postales."
+phones:
+  - 650-853-8672
+websites:
+  - "https://lifemoves.org/directory/opportunity-services-center/"
+locations:
+  - address: 33 Encina Ave, Palo Alto, CA 94301
+    geo: { lat: 37.439333, lng: -122.160901, precision: address }
+service_area:
+  zips:
+    - "94301"
+    - "94303"
+    - "94304"
+    - "94305"
+    - "94306"
+tags:
+  - walk-in
+  - unhoused
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 3
+    - 23
+updated: '2026-12-11'

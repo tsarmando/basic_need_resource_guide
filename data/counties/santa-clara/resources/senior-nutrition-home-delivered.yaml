@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: senior-nutrition-home-delivered
+name:
+  en: Senior Nutrition Program – Home-Delivered Meals
+  es: Programa de Nutrición para Adultos Mayores – Comidas a Domicilio
+categories:
+  - food
+  - seniors
+summary:
+  en: "Ongoing home delivery of balanced meals after an intake assessment. Partners: Sourcewise, TRIO Community Meals, Everytable."
+  es: "Entrega continua de comidas equilibradas a domicilio después de una evaluación inicial. Organizaciones colaboradoras: Sourcewise, TRIO Community Meals y Everytable."
+eligibility:
+  en: Adults 60+ in Santa Clara County who are homebound due to illness, disability, or functional impairment.
+  es: Adultos de 60 años o más en el condado que no pueden salir de casa por enfermedad, discapacidad o limitación funcional.
+phones:
+  - 408-350-3246
+websites:
+  - "https://www.mysourcewise.com"
+tags:
+  - seniors
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 13
+updated: '2026-12-11'

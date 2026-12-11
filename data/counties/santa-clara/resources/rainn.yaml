@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: rainn
+name: RAINN
+categories:
+  - crisis
+summary:
+  en: 24/7 hotline for survivors of sexual assault.
+  es: Línea de atención para víctimas de agresión sexual, 24/7.
+phones:
+  - 1-800-656-4673
+websites:
+  - "https://rainn.org/"
+tags:
+  - 24-7
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'

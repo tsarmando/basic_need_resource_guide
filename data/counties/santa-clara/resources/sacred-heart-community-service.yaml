@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: sacred-heart-community-service
+name: Sacred Heart Community Service
+categories:
+  - housing
+  - emergency-assistance
+  - food
+  - basic-needs
+summary:
+  en: Rental and utility assistance (subject to availability), a weekly food pantry for county residents with no-cook packs for unhoused people, and a clothing closet. Emergency Assistance Network agency for its ZIP codes.
+  es: Asistencia para renta y servicios públicos (según disponibilidad), despensa semanal de alimentos con paquetes sin cocinar para personas sin vivienda, y ropero comunitario. Agencia de la Red de Asistencia de Emergencia para sus códigos postales.
+phones:
+  - 408-278-2160
+emails:
+  - mesaverde@sacredheartcs.org
+websites:
+  - "https://www.sacredheartcs.org/"
+locations:
+  - address: 1381 S 1st St, San Jose, CA 95110
+    geo: { lat: 37.31676, lng: -121.873993, precision: address }
+hours:
+  en: "Food pantry & clothing closet: Mon, Wed, Thu 9:00 AM–4:00 PM; Tue 9:00 AM–6:00 PM; Fri 9:00 AM–12:00 PM"
+  es: "Despensa y ropero: lunes, miércoles y jueves, 9:00 a. m. a 4:00 p. m.; martes, 9:00 a. m. a 6:00 p. m.; viernes, 9:00 a. m. a 12:00 p. m."
+service_area:
+  zips:
+    - "95008"
+    - "95110"
+    - "95111"
+    - "95112"
+    - "95113"
+    - "95116"
+    - "95117"
+    - "95118"
+    - "95120"
+    - "95123"
+    - "95124"
+    - "95125"
+    - "95126"
+    - "95128"
+    - "95136"
+  note:
+    en: 95112 south of Santa Clara St. only
+    es: 95112 solo al sur de Santa Clara St.
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 4
+    - 12
+    - 23
+updated: '2026-12-11'

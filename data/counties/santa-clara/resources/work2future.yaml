@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: work2future
+name: work2future
+categories:
+  - employment
+summary:
+  en: Job search, workshops, and career training in San José. Verify the current career-center location.
+  es: Búsqueda de empleo, talleres y capacitación profesional en San José. Confirme la ubicación actual del centro.
+phones:
+  - 408-794-1100
+locations:
+  - address: San Jose, CA
+    geo: { lat: 37.336166, lng: -121.890591, precision: city }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 20
+updated: '2026-12-11'

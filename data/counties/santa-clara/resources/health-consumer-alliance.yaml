@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: health-consumer-alliance
+name: Health Consumer Alliance
+categories:
+  - benefits
+summary:
+  en: Free help with health insurance problems.
+  es: Ayuda gratuita con problemas de seguro médico.
+phones:
+  - 1-888-804-3536
+emails:
+  - ContactHCA@lassd.org
+websites:
+  - "https://healthconsumer.org/"
+tags:
+  - free
+  - statewide
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 20
+updated: '2026-12-11'

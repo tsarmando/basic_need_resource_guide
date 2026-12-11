@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: cityteam-heritage-home
+name: CityTeam Heritage Home
+categories:
+  - housing
+  - domestic-violence
+summary:
+  en: Serves pregnant women, new mothers, and individuals in crisis or domestic abuse situations.
+  es: Brinda servicios a mujeres embarazadas, madres recientes y personas en situaciones de crisis o violencia doméstica.
+phones:
+  - 408-294-1238
+tags:
+  - women
+  - families
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 3
+updated: '2026-12-11'

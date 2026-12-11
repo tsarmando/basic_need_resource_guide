@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: bay-area-legal-aid
+name: Bay Area Legal Aid
+categories:
+  - legal
+  - immigration
+  - housing
+summary:
+  en: Legal advice on eviction and public benefits, plus domestic violence, human trafficking, sexual assault, housing and consumer law, health care access, youth justice, and immigration (T/U visas, VAWA, USCIS filings).
+  es: Asesoría legal sobre desalojos y beneficios públicos, además de violencia doméstica, trata de personas, agresión sexual, vivienda, derechos del consumidor, acceso a servicios médicos, justicia juvenil e inmigración (visas T/U, VAWA, trámites ante USCIS).
+phones:
+  - 408-283-3700
+  - number: 800-551-5554
+    label:
+      en: Legal advice line
+      es: Línea de asesoramiento legal
+websites:
+  - "https://baylegal.org/"
+locations:
+  - name:
+      en: Santa Clara County office
+      es: Oficina del Condado de Santa Clara
+    address: 4 N 2nd St, Suite 600, San Jose, CA 95113
+    geo: { lat: 37.337573, lng: -121.889784, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 4
+    - 14
+    - 15
+updated: '2026-12-11'

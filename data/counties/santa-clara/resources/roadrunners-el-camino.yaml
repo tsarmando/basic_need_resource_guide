@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: roadrunners-el-camino
+name:
+  en: RoadRunners Transportation (El Camino Health Auxiliary)
+  es: RoadRunners Transportation (El Camino Health Auxiliary)
+categories:
+  - transportation
+  - seniors
+summary:
+  en: Door-to-door volunteer drivers for older adults to medical, dental, and health appointments within 10 miles of the Mountain View campus or 8 miles of the Los Gatos campus. Distance-based fees; no wheelchair transport.
+  es: Transporte de puerta a puerta con conductores voluntarios para adultos mayores a citas médicas, dentales y de salud dentro de 10 millas del centro de Mountain View u 8 millas del de Los Gatos. Tarifas según distancia; no transporta sillas de ruedas.
+phones:
+  - 650-940-7016
+websites:
+  - "https://www.elcaminohealth.org/services/roadrunners-transportation"
+locations:
+  - address: 2500 Grant Rd, Mountain View, CA 94040
+    geo: { lat: 37.368227, lng: -122.079836, precision: address }
+tags:
+  - seniors
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 21
+updated: '2026-12-11'

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: In crisis? Call or text 988 (or 911 for emergencies)
+    url: https://988lifeline.org/
+    about: This repository is not monitored around the clock. Please don't post emergencies here.

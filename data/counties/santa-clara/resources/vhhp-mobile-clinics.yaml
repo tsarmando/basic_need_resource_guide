@@ -1,0 +1,101 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: vhhp-mobile-clinics
+name:
+  en: VHHP Mobile Health Centers
+  es: Unidades Móviles de Salud de VHHP
+categories:
+  - health
+  - mental-health
+summary:
+  en: Mobile primary care (and psychiatry at some stops) for people without housing or insurance. Schedules vary by site and are subject to change.
+  es: Atención primaria móvil (y psiquiatría en algunas paradas) para personas sin vivienda o sin seguro. Los horarios varían por lugar y pueden cambiar.
+phones:
+  - 888-334-1000
+  - 408-690-6180
+websites:
+  - "https://www.scvh.org/hospitals-clinics/locations/ambulatory-clinics/valley-homeless-health-care-program-vhhp"
+locations:
+  - name:
+      en: Senter Road (General Assistance Office)
+      es: Senter Road (Oficina de Asistencia General)
+    address: 1919 Senter Rd, San Jose, CA 95112
+    geo: { lat: 37.313553, lng: -121.856007, precision: address }
+    hours:
+      en: "Primary care: 1st, 3rd & 5th Tue 9:00 AM–3:30 PM"
+      es: "Atención primaria: 1.º, 3.º y 5.º martes, 9:00 a. m. a 3:30 p. m."
+  - name: Bernal Rd / Rue Ferrari
+    address: Bernal Rd & Rue Ferrari, San Jose, CA 95138
+    geo: { lat: 37.247619, lng: -121.777115, precision: manual }
+    hours:
+      en: "Primary care: 2nd & 4th Tue 9:00 AM–3:30 PM. Psychiatry: 1:00–5:00 PM"
+      es: "Atención primaria: 2.º y 4.º martes, 9:00 a. m. a 3:30 p. m. Psiquiatría: 1:00 a 5:00 p. m."
+  - name:
+      en: Re-Entry Mobile Health Center (San Jose)
+      es: Centro Móvil de Salud para Reinserción (San José)
+    address: 151 W Mission St, San Jose, CA 95110
+    geo: { lat: 37.350351, lng: -121.904177, precision: address }
+    hours:
+      en: "Primary care & psychiatry: Mon, Wed, Fri 9:00 AM–3:30 PM (1st Fri 8:30 AM–1:30 PM); Thu 9:00 AM–12:00 PM by appointment only"
+      es: "Atención primaria y psiquiatría: lunes, miércoles y viernes, 9:00 a. m. a 3:30 p. m. (primer viernes 8:30 a. m. a 1:30 p. m.); jueves 9:00 a. m. a 12:00 p. m., solo con cita"
+  - name:
+      en: Re-Entry Mobile Health Center (Gilroy)
+      es: Centro Móvil de Salud para Reinserción (Gilroy)
+    address: 8425 Murray Ave, Gilroy, CA 95020
+    geo: { lat: 37.022444, lng: -121.569905, precision: address }
+    hours:
+      en: "Primary care & psychiatry: Tue 9:30 AM–3:30 PM"
+      es: "Atención primaria y psiquiatría: martes, 9:30 a. m. a 3:30 p. m."
+  - name:
+      en: North County Mobile – LifeMoves Shelter (Palo Alto)
+      es: Unidad Móvil del Norte – LifeMoves Shelter (Palo Alto)
+    address: 1237 San Antonio Rd, Palo Alto, CA 94303
+    geo: { lat: 37.428343, lng: -122.101435, precision: address }
+    phone: 408-690-6180
+    hours:
+      en: "Primary care: 2nd Thu 9:30 AM–3:30 PM"
+      es: "Atención primaria: segundo jueves, 9:30 a. m. a 3:30 p. m."
+  - name:
+      en: North County Mobile – LifeMoves (Mountain View)
+      es: Unidad Móvil del Norte – LifeMoves (Mountain View)
+    address: 2566 Leghorn St, Mountain View, CA 94043
+    geo: { lat: 37.419384, lng: -122.099894, precision: address }
+    phone: 408-690-6180
+    hours:
+      en: "Primary care: 4th Thu 9:00 AM–3:00 PM"
+      es: "Atención primaria: cuarto jueves, 9:00 a. m. a 3:00 p. m."
+  - name:
+      en: North County Mobile – Cerone Interim Housing
+      es: Unidad Móvil del Norte – Cerone Interim Housing
+    address: 3950 Zanker Rd, San Jose, CA 95134
+    geo: { lat: 37.414263, lng: -121.937866, precision: address }
+    hours:
+      en: "Primary care: 1st & 3rd Thu 9:30 AM–3:30 PM"
+      es: "Atención primaria: 1.º y 3.º jueves, 9:30 a. m. a 3:30 p. m."
+  - name:
+      en: South County Mobile – Gilroy General Assistance
+      es: Unidad Móvil del Sur – Asistencia General de Gilroy
+    address: 379 Tomkins Ct, Gilroy, CA 95020
+    geo: { lat: 37.029397, lng: -121.573754, precision: address }
+    phone: 408-690-6180
+    hours:
+      en: "Primary care: 1st, 3rd & 5th Fri 9:00 AM–3:30 PM"
+      es: "Atención primaria: 1.º, 3.º y 5.º viernes, 9:00 a. m. a 3:30 p. m."
+  - name:
+      en: South County Mobile – Gilroy Armory
+      es: Unidad Móvil del Sur – Gilroy Armory
+    address: 8490 Wren Ave, Gilroy, CA 95020
+    geo: { lat: 37.020471, lng: -121.586059, precision: address }
+    hours:
+      en: "Primary care: 2nd & 4th Fri 9:00 AM–3:30 PM"
+      es: "Atención primaria: 2.º y 4.º viernes, 9:00 a. m. a 3:30 p. m."
+tags:
+  - unhoused
+  - uninsured
+  - mobile
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 5
+    - 6
+updated: '2026-12-11'
+review_note: Source lists the Senter Rd GA stop twice (p5) with identical schedules — merged. Source ZIP for 1237 San Antonio Rd, Palo Alto is 94393 (typo; corrected to 94303).

@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: humane-society-silicon-valley
+name: Humane Society Silicon Valley
+categories:
+  - pets
+summary:
+  en: "Low-cost neighborhood vaccine clinics and a Pet Pantry: sign up in person, pick up food every 30 days, bring ID. For community cat spay/neuter, email medicalcenter@hssv.org."
+  es: "Vacunación de bajo costo en la comunidad y despensa de alimentos para mascotas: inscríbase en persona, recoja alimentos cada 30 días y traiga identificación. Para esterilización de gatos comunitarios, escriba a medicalcenter@hssv.org."
+phones:
+  - number: 408-262-2133
+    ext: "110"
+emails:
+  - petpantry@hssv.org
+  - medicalcenter@hssv.org
+websites:
+  - "https://www.hssv.org/"
+  - "https://www.hssv.org/pet-pantry/"
+  - "https://www.hssv.org/events/"
+locations:
+  - address: 901 Ames Ave, Milpitas, CA 95035
+    geo: { lat: 37.421746, lng: -121.887582, precision: address }
+  - name:
+      en: Pet Pantry Warehouse
+      es: Almacén de la Despensa para Mascotas
+    address: 1116 Wrigley Way, Milpitas, CA 95035
+    geo: { lat: 37.428209, lng: -121.886265, precision: address }
+    hours:
+      en: "Pickup Thu–Sun 12:00–3:30 PM"
+      es: "Recogida: jueves a domingo, 12:00 a 3:30 p. m."
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 19
+updated: '2026-12-11'

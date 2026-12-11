@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: maitri
+name: Maitri
+categories:
+  - domestic-violence
+  - immigration
+summary:
+  en: Helpline for domestic violence, human trafficking, and family conflict; immigration help with VAWA, U visas, and T visas.
+  es: Línea de ayuda para violencia doméstica, trata de personas y conflictos familiares; ayuda migratoria con VAWA, visas U y visas T.
+phones:
+  - number: 1-888-862-4874
+    label:
+      en: Helpline
+      es: Línea de ayuda
+  - 408-436-8393
+emails:
+  - maitri@maitri.org
+websites:
+  - "https://maitri.org/"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 4
+    - 17
+updated: '2026-12-11'

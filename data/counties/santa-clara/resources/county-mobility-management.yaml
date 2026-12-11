@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: county-mobility-management
+name:
+  en: County Mobility Management Program (MMP)
+  es: Programa de Gestión de Movilidad del Condado (MMP)
+categories:
+  - transportation
+  - seniors
+summary:
+  en: Free bus passes or gas cards for low-income seniors (60+) in the Senior Nutrition Program, to get to dine-in meal sites.
+  es: Pases de autobús o tarjetas de gasolina gratuitos para adultos mayores (60+) de bajos ingresos del Programa de Nutrición, para llegar a los comedores.
+phones:
+  - 408-755-7680
+websites:
+  - "https://ssa.santaclaracounty.gov/"
+locations:
+  - address: 353 W Julian St, San Jose, CA 95110
+    geo: { lat: 37.337812, lng: -121.900416, precision: address }
+tags:
+  - seniors
+  - free
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 21
+updated: '2026-12-11'

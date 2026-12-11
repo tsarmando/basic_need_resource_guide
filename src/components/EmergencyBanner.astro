@@ -1,0 +1,27 @@
+---
+import type { County } from "../lib/data";
+import { tx } from "../lib/data";
+import { useT } from "../lib/i18n";
+interface Props { county?: County; lang: string }
+const { county, lang } = Astro.props;
+const t = useT(lang);
+const e = county?.emergency;
+const lines = e?.lines ?? [
+  { number: "911", tel: "911", label: { _: t("emergency.911") } },
+  { number: "988", tel: "988", label: { _: t("emergency.988") } },
+  { number: "211", tel: "211", label: { _: t("emergency.211") } },
+];
+const title = e?.title ? tx(e.title, lang).text : t("emergency.generic.title");
+const note = e?.note ? tx(e.note, lang).text : "";
+---
+<aside class="emergency" aria-label={title}>
+  <div class="wrap emergency-inner">
+    <strong class="emergency-title">{title}</strong>
+    <ul class="emergency-lines">
+      {lines.map((p) => (
+        <li><a href={`tel:${p.tel}`}><b>{p.number}</b> <span>{tx(p.label, lang).text}</span></a></li>
+      ))}
+    </ul>
+    {note && <details class="emergency-note"><summary aria-label="More">ⓘ</summary><p>{note}</p></details>}
+  </div>
+</aside>

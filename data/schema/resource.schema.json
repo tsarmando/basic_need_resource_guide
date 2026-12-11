@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "resource.schema.json",
+  "title": "Resource",
+  "description": "One service listing. Only id, name, and categories are required — fill in whatever else you know.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "categories"],
+  "$defs": {
+    "text": {
+      "description": "Plain text (same in every language) or a map of language code -> text.",
+      "oneOf": [
+        { "type": "string", "minLength": 1 },
+        {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": { "pattern": "^[a-z]{2,3}(-[A-Za-z]{2,4})?$" },
+          "additionalProperties": { "type": "string", "minLength": 1 }
+        }
+      ]
+    },
+    "phone": {
+      "oneOf": [
+        { "type": "string", "pattern": "^[0-9A-Z+() .-]{3,}$" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["number"],
+          "properties": {
+            "number": { "type": "string", "pattern": "^[0-9A-Z+() .-]{3,}$" },
+            "ext": { "type": "string" },
+            "sms": { "type": "boolean", "description": "Accepts text messages" },
+            "label": { "$ref": "#/$defs/text" }
+          }
+        }
+      ]
+    },
+    "location": {
+      "oneOf": [
+        { "type": "string" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["address"],
+          "properties": {
+            "name": { "$ref": "#/$defs/text" },
+            "address": { "type": "string", "minLength": 3 },
+            "phone": { "$ref": "#/$defs/phone" },
+            "hours": { "$ref": "#/$defs/text" },
+            "note": { "$ref": "#/$defs/text" },
+            "geo": {
+              "type": "object",
+              "description": "Filled in by `npm run geocode`. Set precision: manual if you corrected it by hand.",
+              "additionalProperties": false,
+              "required": ["lat", "lng"],
+              "properties": {
+                "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+                "lng": { "type": "number", "minimum": -180, "maximum": 180 },
+                "precision": { "enum": ["address", "street", "city", "manual"] }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Must match the file name." },
+    "name": { "$ref": "#/$defs/text" },
+    "categories": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" }, "description": "Ids from data/taxonomy.yaml. The first one is the primary category." },
+    "summary": { "$ref": "#/$defs/text" },
+    "eligibility": { "$ref": "#/$defs/text" },
+    "phones": { "type": "array", "items": { "$ref": "#/$defs/phone" } },
+    "emails": { "type": "array", "items": { "type": "string", "format": "email" } },
+    "websites": { "type": "array", "items": { "type": "string", "format": "uri", "pattern": "^https?://" } },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["url"],
+        "properties": { "url": { "type": "string", "format": "uri" }, "label": { "$ref": "#/$defs/text" } }
+      }
+    },
+    "locations": { "type": "array", "items": { "$ref": "#/$defs/location" } },
+    "mailing_address": { "type": "string" },
+    "hours": { "$ref": "#/$defs/text" },
+    "service_area": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "zips": { "type": "array", "items": { "type": "string", "pattern": "^[0-9]{5}$" } },
+        "note": { "$ref": "#/$defs/text" }
+      }
+    },
+    "languages": { "type": "array", "items": { "type": "string" }, "description": "BCP-47 codes of languages spoken (e.g. es, vi, yue, cmn, tl)." },
+    "tags": { "type": "array", "uniqueItems": true, "items": { "type": "string" } },
+    "source": {
+      "type": "object", "additionalProperties": false, "required": ["id"],
+      "properties": {
+        "id": { "type": "string", "description": "An id from this county's sources/sources.yaml" },
+        "pages": { "type": "array", "items": { "type": "integer" } }
+      }
+    },
+    "updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date this entry was last checked or changed (YYYY-MM-DD)." },
+    "review_note": { "type": "string", "description": "Notes for maintainers. Not shown on the site." },
+    "hidden": { "type": "boolean", "description": "Keep the file but hide it from the site (e.g. closed program)." }
+  }
+}

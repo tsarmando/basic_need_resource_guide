@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: friendship-line
+name: Friendship Line
+categories:
+  - mental-health
+  - seniors
+summary:
+  en: Support line primarily for adults 60+, adults with disabilities, and caregivers.
+  es: Línea de apoyo principalmente para adultos mayores de 60 años, personas con discapacidades y cuidadores.
+phones:
+  - 888-670-1360
+  - 1-800-971-0016
+tags:
+  - seniors
+  - disabilities
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 9
+updated: '2026-12-11'

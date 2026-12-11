@@ -1,0 +1,26 @@
+---
+import Base from "../../layouts/Base.astro";
+import { counties, tx } from "../../lib/data";
+import { langUrl, uiLocales, useT } from "../../lib/i18n";
+export function getStaticPaths() { return uiLocales.map((l) => ({ params: { lang: l.code } })); }
+const { lang } = Astro.params as { lang: string };
+const t = useT(lang);
+---
+<Base lang={lang}>
+  <h1>{t("site.name")}</h1>
+  <p class="lead">{t("site.tagline")}</p>
+  <form class="zipform" action={langUrl(lang, "search/")} method="get" role="search">
+    <input name="q" type="search" placeholder={t("search.placeholder")} style="width:100%;max-width:32rem" aria-label={t("nav.search")} />
+    <button class="btn btn-call">{t("nav.search")}</button>
+  </form>
+  <h2>{t("home.chooseCounty")}</h2>
+  <div class="grid">
+    {counties.map((c) => (
+      <a class="cat-tile" style="--c:#b71c1c" href={langUrl(lang, `${c.id}/`)}>
+        <h3>{tx(c.name, lang).text}</h3>
+        <p class="count">{t("home.resources", { n: c.resourceCount })}</p>
+      </a>
+    ))}
+  </div>
+  <p><a href={langUrl(lang, "contribute/")}>{t("home.moreSoon")}</a></p>
+</Base>

@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: rotacare-san-jose
+name:
+  en: RotaCare San Jose Free Medical Clinic
+  es: Clínica Médica Gratuita RotaCare de San José
+categories:
+  - health
+summary:
+  en: "Free medical clinic. Telephone appointments every Wednesday evening; in-person appointments the 1st and 3rd Wednesday evenings. Appointments start at 5:00 PM."
+  es: "Clínica médica gratuita. Citas telefónicas todos los miércoles por la tarde; citas presenciales el primer y tercer miércoles por la tarde. Las citas comienzan a las 5:00 p. m."
+phones:
+  - 408-715-3088
+emails:
+  - sjclinic@rotacarebayarea.org
+websites:
+  - "https://www.rotacarebayarea.org/sanjose"
+locations:
+  - address: 100 Oak St, San Jose, CA 95110
+    geo: { lat: 37.320774, lng: -121.882288, precision: address }
+    note:
+      en: In the Washington Neighborhood Health Clinic building at Washington Elementary. Entrance is on Edwards Ave, one street south of Oak St.
+      es: En el edificio de Washington Neighborhood Health Clinic, en Washington Elementary. La entrada está sobre Edwards Ave, una calle al sur de Oak St.
+tags:
+  - free
+  - uninsured
+  - appointment
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 6
+updated: '2026-12-11'

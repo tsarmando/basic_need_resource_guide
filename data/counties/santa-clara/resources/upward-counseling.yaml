@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: upward-counseling
+name: Upward Counseling
+categories:
+  - mental-health
+summary:
+  en: Counseling in Mandarin and Cantonese. Call or text.
+  es: Servicios de asesoramiento en mandarín y cantonés. Llame o envíe un mensaje de texto.
+phones:
+  - number: 650-417-3675
+    sms: true
+websites:
+  - "https://www.upwardcc.org/home"
+languages:
+  - cmn
+  - yue
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 7
+updated: '2026-12-11'

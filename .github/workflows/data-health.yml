@@ -1,0 +1,56 @@
+# Weekly data health check: dead links and listings that haven't been re-verified.
+# Opens (or updates) one issue per check so maintainers get a to-do list.
+name: Data health
+
+on:
+  schedule:
+    - cron: "17 15 * * 1" # Mondays, 15:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check links in resource files
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-concurrency 4 --timeout 30 --max-retries 2
+            --accept 200..=299,403,429
+            'data/counties/*/resources/*.yaml'
+          output: link-report.md
+          fail: false
+      - name: Open or update issue
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v6
+        with:
+          title: "Data health: broken links"
+          content-filepath: link-report.md
+          labels: data-health
+
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+      - run: npm ci
+      - id: report
+        run: |
+          node scripts/stale-report.mjs 365 > stale-report.md
+          echo "count=$(grep -c '^- ' stale-report.md || true)" >> "$GITHUB_OUTPUT"
+      - name: Open or update issue
+        if: steps.report.outputs.count != '0'
+        uses: peter-evans/create-issue-from-file@v6
+        with:
+          title: "Data health: listings to re-verify"
+          content-filepath: stale-report.md
+          labels: data-health

@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: move-mv
+name: MOVE Mountain View
+categories:
+  - safe-parking
+summary:
+  en: Safe parking with case management and 24/7 security.
+  es: Estacionamiento seguro con manejo de casos y seguridad 24/7.
+eligibility:
+  en: Must have a valid license, registration, and insurance.
+  es: Debe tener licencia, registro y seguro válidos.
+phones:
+  - 650-861-0181
+websites:
+  - "https://www.movemv.org/application"
+locations:
+  - address: Mountain View, CA
+    geo: { lat: 37.389389, lng: -122.08321, precision: city }
+tags:
+  - unhoused
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 4
+updated: '2026-12-11'

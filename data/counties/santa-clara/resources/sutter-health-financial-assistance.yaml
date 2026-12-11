@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: sutter-health-financial-assistance
+name:
+  en: Sutter Health Patient Financial Services
+  es: Sutter Health – Servicios Financieros para Pacientes
+categories:
+  - health
+summary:
+  en: Free care for uninsured patients at or below 200% of the Federal Poverty Level; partial discounts from 201% to 400% FPL. Insured patients with high medical bills may also qualify. No application deadline.
+  es: Atención gratuita para pacientes sin seguro con ingresos iguales o menores al 200% del Nivel Federal de Pobreza; descuentos parciales entre 201% y 400%. Pacientes con seguro y gastos médicos altos también pueden calificar. Sin fecha límite.
+phones:
+  - 855-398-1633
+websites:
+  - "https://www.sutterhealth.org/about-us/business-programs/surgery-center-division/financial-assistance"
+tags:
+  - uninsured
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 6
+updated: '2026-12-11'

@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: vhhp-hope-clinic
+name:
+  en: Hope Clinic (Valley Homeless Healthcare Program)
+  es: Hope Clinic (Programa de Atención Médica para Personas sin Hogar de Valley)
+categories:
+  - health
+  - mental-health
+summary:
+  en: "Primary care and psychiatry for people without housing or insurance. Registration cutoffs: morning 10:45 AM, afternoon 4:00 PM (or when full)."
+  es: "Atención primaria y psiquiatría para personas sin vivienda o sin seguro. Límite de registro: mañana 10:45 a. m., tarde 4:00 p. m. (o hasta llenarse)."
+phones:
+  - 408-794-0570
+websites:
+  - "https://www.scvh.org/hospitals-clinics/locations/ambulatory-clinics/valley-homeless-health-care-program-vhhp"
+locations:
+  - address: 725 E Santa Clara St, Suite 300, San Jose, CA 95112
+    geo: { lat: 37.343429, lng: -121.875857, precision: address }
+hours:
+  en: "Primary care: Mon–Fri 8:30 AM–5:00 PM (closed 11:30 AM–12:30 PM). Psychiatry: Mon 8:30 AM–12:00 PM; Tue & Wed 8:30–11:30 AM; Thu & Fri 8:30 AM–5:00 PM. Hours subject to change."
+  es: "Atención primaria: lunes a viernes, 8:30 a. m. a 5:00 p. m. (cerrado de 11:30 a. m. a 12:30 p. m.). Psiquiatría: lunes 8:30 a. m. a 12:00 p. m.; martes y miércoles 8:30 a 11:30 a. m.; jueves y viernes 8:30 a. m. a 5:00 p. m. Horarios sujetos a cambios."
+tags:
+  - unhoused
+  - uninsured
+  - walk-in
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 5
+updated: '2026-12-11'

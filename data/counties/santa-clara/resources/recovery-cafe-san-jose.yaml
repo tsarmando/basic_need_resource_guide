@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: recovery-cafe-san-jose
+name: Recovery Café San Jose
+categories:
+  - recovery
+  - mental-health
+summary:
+  en: Peer-supported healing community focused on recovery from addiction, trauma, homelessness, and mental health challenges.
+  es: Comunidad de apoyo entre pares enfocada en la recuperación de adicciones, traumas, falta de vivienda y problemas de salud mental.
+phones:
+  - 408-294-2963
+websites:
+  - "https://recoverycafesj.org/"
+locations:
+  - address: 80 S 5th St, San Jose, CA 95112
+    geo: { lat: 37.337084, lng: -121.885114, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 9
+updated: '2026-12-11'

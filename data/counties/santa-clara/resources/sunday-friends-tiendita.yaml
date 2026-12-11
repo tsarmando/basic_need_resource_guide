@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: sunday-friends-tiendita
+name:
+  en: Sunday Friends – La “Tiendita de Apoyo”
+  es: Sunday Friends – La “Tiendita de Apoyo”
+categories:
+  - basic-needs
+summary:
+  en: Free household supplies, baby care (diapers, formula), school supplies, and holiday gifts.
+  es: Artículos gratuitos para el hogar, cuidado de bebés (pañales y fórmula), útiles escolares y regalos en las festividades.
+phones:
+  - 408-217-9587
+locations:
+  - address: 1400 Parkmoor Ave, Suite 260, San Jose, CA
+    geo: { lat: 37.315906, lng: -121.912613, precision: address }
+tags:
+  - free
+  - families
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 13
+updated: '2026-12-11'

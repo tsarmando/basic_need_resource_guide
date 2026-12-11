@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: human-trafficking-hotline
+name:
+  en: National Human Trafficking Hotline
+  es: Línea de Apoyo para Víctimas de Trata de Personas
+categories:
+  - crisis
+summary:
+  en: 24/7 support. Call, or text HELP or INFO to 233733.
+  es: Apoyo 24/7. Llame o envíe HELP o INFO al 233733.
+phones:
+  - 1-888-373-7888
+  - number: "233733"
+    sms: true
+    label:
+      en: Text HELP or INFO
+      es: Envíe HELP o INFO
+tags:
+  - 24-7
+  - text-line
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'

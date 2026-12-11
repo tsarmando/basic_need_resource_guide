@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: john-xxiii-multi-service-center
+name: John XXIII Multi-Service Center
+categories:
+  - food
+  - seniors
+summary:
+  en: Hot meals site.
+  es: Lugar que ofrece comidas calientes.
+locations:
+  - address: 195 E San Fernando St, San Jose, CA 95112
+    geo: { lat: 37.336485, lng: -121.88536, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 11
+updated: '2026-12-11'

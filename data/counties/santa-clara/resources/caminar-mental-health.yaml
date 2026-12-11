@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: caminar-mental-health
+name:
+  en: Caminar – Mental Health Services
+  es: Caminar – Servicios de Salud Mental
+categories:
+  - mental-health
+summary:
+  en: Community mental health services in San Jose and Palo Alto.
+  es: Servicios comunitarios de salud mental en San José y Palo Alto.
+phones:
+  - 408-841-4109
+locations:
+  - address: 2635 Zanker Rd, San Jose, CA 95134
+    geo: { lat: 37.388892, lng: -121.925196, precision: address }
+    phone: 408-292-9353
+  - address: 375 Cambridge Ave, Palo Alto, CA 94306
+    geo: { lat: 37.427448, lng: -122.14505, precision: address }
+    phone: 650-543-5403
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 7
+updated: '2026-12-11'

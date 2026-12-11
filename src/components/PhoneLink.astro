@@ -1,0 +1,17 @@
+---
+import { tx, type Phone } from "../lib/data";
+import { useT } from "../lib/i18n";
+interface Props { phone: Phone; lang: string; showLabel?: boolean; big?: boolean }
+const { phone, lang, showLabel = true, big = false } = Astro.props;
+const t = useT(lang);
+const label = tx(phone.label, lang).text;
+const tel = phone.ext ? `${phone.tel},${phone.ext}` : phone.tel;
+---
+<span class:list={["phone", { big }]}>
+  <a class="btn btn-call" href={`tel:${tel}`} aria-label={`${t("r.call")} ${phone.number}${label ? " — " + label : ""}`}>
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+    <span class="num">{phone.number}</span>{phone.ext && <span class="ext"> {t("r.ext", { ext: phone.ext })}</span>}
+  </a>
+  {phone.sms && <a class="btn btn-sms" href={`sms:${phone.tel}`}>{t("r.text")}</a>}
+  {showLabel && label && <span class="phone-label">{label}</span>}
+</span>

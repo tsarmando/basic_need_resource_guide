@@ -1,0 +1,85 @@
+---
+import "../styles/global.css";
+import EmergencyBanner from "../components/EmergencyBanner.astro";
+import { counties, generated, locales, tx, type County } from "../lib/data";
+import { langUrl, switchLangUrl, uiLocales, url, useT } from "../lib/i18n";
+import { REPO_URL } from "../site.config";
+
+interface Props { title?: string; lang: string; county?: County; description?: string; noindex?: boolean; searchable?: boolean }
+const { title, lang, county: countyProp, description, noindex, searchable } = Astro.props;
+const t = useT(lang);
+// With a single county, show its emergency info everywhere.
+const county = countyProp ?? (counties.length === 1 ? counties[0] : undefined);
+const dir = locales.find((l) => l.code === lang)?.dir ?? "ltr";
+const fullTitle = title ? `${title} · ${t("site.name")}` : t("site.name");
+const updated = new Date(generated).toLocaleDateString(lang, { year: "numeric", month: "long", day: "numeric" });
+const path = Astro.url.pathname;
+const countyBase = county ? `${county.id}/` : "";
+---
+<!doctype html>
+<html lang={lang} dir={dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description ?? t("site.tagline")} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content="#b71c1c" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="manifest" href={url("manifest.webmanifest")} />
+    <link rel="icon" href={url("icons/icon.svg")} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={url("icons/icon-192.png")} />
+    {uiLocales.map((l) => <link rel="alternate" hreflang={l.code} href={switchLangUrl(path, l.code)} />)}
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">{t("skip")}</a>
+    <EmergencyBanner county={county} lang={lang} />
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href={langUrl(lang)}>
+          <img src={url("icons/icon.svg")} alt="" width="28" height="28" />
+          <span>{t("site.name")}{county && <small> · {tx(county.name, lang).text}</small>}</span>
+        </a>
+        <nav aria-label={t("nav.language")} class="langs">
+          {uiLocales.map((l) => l.code === lang
+            ? <span aria-current="true" lang={l.code}>{l.name}</span>
+            : <a href={switchLangUrl(path, l.code)} hreflang={l.code} lang={l.code} data-setlang={l.code}>{l.name}</a>)}
+        </nav>
+      </div>
+      <nav class="wrap main-nav" aria-label="Main">
+        <a href={langUrl(lang, countyBase)}>{t("nav.categories")}</a>
+        {county && <a href={langUrl(lang, `${county.id}/map/`)}>{t("nav.map")}</a>}
+        <a href={langUrl(lang, "search/")}>{t("nav.search")}</a>
+        <a href={langUrl(lang, "about/")}>{t("nav.about")}</a>
+      </nav>
+    </header>
+    <main id="main" class="wrap" data-pagefind-body={searchable ? "" : undefined}>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>{t("footer.disclaimer")}</p>
+        <p>{t("footer.privacy")} · {t("footer.updated", { date: updated })}</p>
+        <p>
+          <a href={langUrl(lang, "contribute/")}>{t("nav.contribute")}</a> ·
+          {county && <><a href={url(`print/${county.id}/`)}>{t("nav.print")}</a> · </>}
+          <a href={REPO_URL} rel="noopener">{t("footer.source")}</a>
+        </p>
+        <p class="offline-status" hidden>✓ {t("offline.ready")}</p>
+      </div>
+    </footer>
+    <script is:inline define:vars={{ swUrl: url("sw.js"), scope: url() }}>
+      // Remember an explicit language choice for the root redirect.
+      document.addEventListener("click", (e) => {
+        const a = e.target.closest("a[data-setlang]");
+        if (a) try { localStorage.setItem("lang", a.dataset.setlang); } catch {}
+      });
+      if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+        navigator.serviceWorker?.register(swUrl, { scope }).then(() => navigator.serviceWorker.ready).then(() => {
+          document.querySelector(".offline-status")?.removeAttribute("hidden");
+        }).catch(() => {});
+      }
+    </script>
+  </body>
+</html>

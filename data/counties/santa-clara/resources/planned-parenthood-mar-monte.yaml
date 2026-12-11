@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: planned-parenthood-mar-monte
+name:
+  en: Planned Parenthood Mar Monte – San Jose
+  es: Planned Parenthood Mar Monte – San José
+categories:
+  - health
+summary:
+  en: Birth control, pregnancy testing, STI testing and treatment, and preventive reproductive health care.
+  es: Métodos anticonceptivos, pruebas de embarazo, pruebas y tratamiento de ITS, y servicios preventivos de salud reproductiva.
+phones:
+  - number: 1-877-855-7526
+    label:
+      en: Appointments & call center
+      es: Citas y atención telefónica
+  - 408-795-3600
+  - 408-287-7526
+websites:
+  - "https://www.plannedparenthood.org/health-center"
+locations:
+  - name:
+      en: Headquarters / San Jose Central Health Center
+      es: Oficina central / Centro de Salud de San José
+    address: 1691 The Alameda, San Jose, CA 95126
+    geo: { lat: 37.337129, lng: -121.919528, precision: address }
+hours:
+  en: "Call center: Mon–Fri 8:00 AM–6:00 PM; Sat 8:00 AM–5:00 PM; Sun 8:00 AM–4:00 PM"
+  es: "Centro de llamadas: lunes a viernes, 8:00 a. m. a 6:00 p. m.; sábados, 8:00 a. m. a 5:00 p. m.; domingos, 8:00 a. m. a 4:00 p. m."
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 7
+updated: '2026-12-11'

@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: sunnyvale-community-services
+name: Sunnyvale Community Services
+categories:
+  - food
+  - emergency-assistance
+summary:
+  en: Emergency groceries and ongoing nutrition support. Emergency Assistance Network agency for its ZIP codes.
+  es: Alimentos de emergencia y apoyo nutricional continuo. Agencia de la Red de Asistencia de Emergencia para sus códigos postales.
+phones:
+  - 408-738-4321
+locations:
+  - address: 1160 Kern Ave, Sunnyvale, CA 94085
+    geo: { lat: 37.382351, lng: -121.997819, precision: address }
+hours:
+  en: "Mon–Fri 9:00 AM–12:00 PM and 12:30–4:00 PM"
+  es: "Lunes a viernes, 9:00 a. m. a 12:00 p. m. y 12:30 a 4:00 p. m."
+service_area:
+  zips:
+    - "94085"
+    - "94086"
+    - "94087"
+    - "94089"
+    - "95002"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 13
+    - 23
+updated: '2026-12-11'
+review_note: "Source gives two addresses: 1160 Kern Ave (p13) and 725 Kifer Rd (p23, EAN list). Kept Kern Ave — verify which is current."

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: pangea-legal-services
+name:
+  en: Pangea Legal Services (South Bay)
+  es: Pangea Legal Services (Oficina de South Bay)
+categories:
+  - immigration
+summary:
+  en: Asylum, DACA, work permits, family petitions, naturalization, VAWA, asylum interview representation, SIJS, TPS, U and T visas, and NACARA.
+  es: Asilo, DACA, permisos de trabajo, peticiones familiares, naturalización, VAWA, representación en entrevistas de asilo, SIJS, TPS, visas U y T, y NACARA.
+phones:
+  - 415-254-0475
+websites:
+  - "https://pangealegal.org"
+locations:
+  - address: 855 Lenzen Ave, San Jose, CA
+    geo: { lat: 37.336026, lng: -121.911507, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 17
+updated: '2026-12-11'

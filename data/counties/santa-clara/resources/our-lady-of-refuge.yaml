@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: our-lady-of-refuge
+name: Our Lady of Refuge
+categories:
+  - food
+summary:
+  en: Hot meals site.
+  es: Lugar que ofrece comidas calientes.
+locations:
+  - address: 2165 Lucretia Ave, San Jose, CA 95122
+    geo: { lat: 37.317329, lng: -121.845389, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 12
+updated: '2026-12-11'

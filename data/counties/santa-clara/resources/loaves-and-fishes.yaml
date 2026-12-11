@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: loaves-and-fishes
+name: Loaves & Fishes Family Kitchen
+categories:
+  - food
+summary:
+  en: Free hot meals at several sites.
+  es: Comidas calientes gratuitas en varios lugares.
+phones:
+  - 408-922-9085
+websites:
+  - "https://loavesfishes.org"
+locations:
+  - name: Goodwill Industries
+    address: 1080 N 7th St, San Jose, CA 95112
+    geo: { lat: 37.359539, lng: -121.898293, precision: address }
+    hours:
+      en: "Mon 3:00–4:00 PM"
+      es: "Lunes, 3:00 a 4:00 p. m."
+  - name: Piedmont Hills High School
+    address: 1377 Piedmont Rd, San Jose, CA 95132
+    geo: { lat: 37.401691, lng: -121.851308, precision: address }
+    hours:
+      en: "Mon–Fri 4:00–5:00 PM"
+      es: "Lunes a viernes, 4:00 a 5:00 p. m."
+  - name: Jerry Larson FoodBasket
+    address: 1043 Garland Ave, San Jose, CA 95126
+    geo: { lat: 37.330051, lng: -121.911264, precision: address }
+    hours:
+      en: "Fri 1:00–2:00 PM"
+      es: "Viernes, 1:00 a 2:00 p. m."
+tags:
+  - free
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 12
+updated: '2026-12-11'

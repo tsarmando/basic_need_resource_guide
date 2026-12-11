@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: vhhp-home-first-shelter-clinic
+name: Home First Shelter Clinic (VHHP)
+categories:
+  - health
+  - mental-health
+summary:
+  en: Primary care and psychiatry at the Home First shelter.
+  es: Atención primaria y psiquiatría en el refugio Home First.
+phones:
+  - 888-334-1000
+locations:
+  - address: 2011 Little Orchard St, San Jose, CA 95125
+    geo: { lat: 37.303395, lng: -121.870699, precision: address }
+hours:
+  en: "Primary care: Mon, Wed, Thu 8:30 AM–5:00 PM. Psychiatry: Wed 1:00–5:00 PM; Thu 8:30–11:30 AM."
+  es: "Atención primaria: lunes, miércoles y jueves, 8:30 a. m. a 5:00 p. m. Psiquiatría: miércoles 1:00 a 5:00 p. m.; jueves 8:30 a 11:30 a. m."
+tags:
+  - unhoused
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 5
+updated: '2026-12-11'

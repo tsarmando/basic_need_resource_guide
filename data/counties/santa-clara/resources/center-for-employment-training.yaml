@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: center-for-employment-training
+name:
+  en: Center for Employment Training (CET)
+  es: Centro de Capacitación Laboral (CET)
+categories:
+  - immigration
+summary:
+  en: Citizenship, DACA, family petitions, NACARA, naturalization, TPS, U visas, VAWA petitions, and USCIS filings.
+  es: Ciudadanía, DACA, peticiones familiares, NACARA, naturalización, TPS, visas U, peticiones VAWA y trámites ante USCIS.
+phones:
+  - 408-534-5451
+websites:
+  - "https://cetweb.edu"
+locations:
+  - address: 701 Vine St, Suite 115, San Jose, CA
+    geo: { lat: 37.322971, lng: -121.88732, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 16
+updated: '2026-12-11'

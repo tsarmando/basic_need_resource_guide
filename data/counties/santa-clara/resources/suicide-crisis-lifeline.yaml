@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: suicide-crisis-lifeline
+name:
+  en: Suicide & Crisis Lifeline
+  es: Línea de Atención en Crisis y Prevención del Suicidio
+categories:
+  - crisis
+summary:
+  en: Crisis and suicide hotline. Veterans press 1. You can also call or text 988.
+  es: "Línea de crisis y prevención del suicidio. Veteranos: presione 1. También puede llamar o enviar texto al 988."
+phones:
+  - "988"
+  - number: 1-800-273-8255
+    label:
+      en: Former number (forwards to 988)
+      es: Número anterior (redirige al 988)
+tags:
+  - 24-7
+  - veterans
+  - text-line
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'
+review_note: Source lists 1-800-273-8255, the pre-2022 Lifeline number (it still forwards to 988). 988 added as primary.

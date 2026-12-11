@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: st-vincent-de-paul-scc
+name: St. Vincent de Paul Society of Santa Clara County
+categories:
+  - basic-needs
+  - emergency-assistance
+  - transportation
+summary:
+  en: Furniture and thrift vouchers, cookware, bedding, hygiene goods, and emergency rent/utility help. The St. John Vianney conference is a VTA MAP partner distributing free transit passes, paratransit fares, and gas vouchers to low-income residents.
+  es: Vales para muebles y artículos de segunda mano, utensilios de cocina, ropa de cama, higiene y ayuda de emergencia para renta y servicios. La conferencia St. John Vianney es socia de VTA MAP y distribuye pases gratuitos, tarifas de paratránsito y vales de gasolina.
+phones:
+  - 408-249-2853
+  - number: 408-535-0404
+    label:
+      en: St. John Vianney (VTA MAP)
+      es: St. John Vianney (VTA MAP)
+websites:
+  - "https://www.svdp.org/"
+locations:
+  - name: St. John Vianney
+    address: 4600 Hyland Ave, San Jose, CA 95127
+    geo: { lat: 37.37137, lng: -121.826368, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 13
+    - 21
+updated: '2026-12-11'

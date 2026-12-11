@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: posso
+name: Portuguese Organization for Social Services and Opportunities (POSSO)
+categories:
+  - transportation
+  - seniors
+summary:
+  en: Transportation and escort support for seniors attending nutrition programs in East San José.
+  es: Transporte y acompañamiento para adultos mayores que participan en programas de nutrición en el este de San José.
+phones:
+  - 408-293-0877
+websites:
+  - "https://possosj.org/"
+locations:
+  - address: 1115 E Santa Clara St, San Jose, CA 95116
+    geo: { lat: 37.346874, lng: -121.86882, precision: address }
+tags:
+  - seniors
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 21
+updated: '2026-12-11'

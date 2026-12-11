@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: amigos-de-guadalupe
+name: Amigos de Guadalupe
+categories:
+  - housing
+  - safe-parking
+  - immigration
+summary:
+  en: Housing support, safe parking, and family resources. Safe parking approves missing documents case by case; also offers showers, laundry, and supportive services.
+  es: Apoyo para vivienda, estacionamiento seguro y recursos para familias. El estacionamiento seguro aprueba caso por caso si faltan documentos; también ofrece duchas, lavandería y servicios de apoyo.
+phones:
+  - 408-341-6080
+websites:
+  - "https://www.amigoscenter.com/"
+  - "https://www.amigosdeguadalupe.org/"
+locations:
+  - address: 1897 Alum Rock Ave, San Jose, CA
+    geo: { lat: 37.354626, lng: -121.852447, precision: address }
+tags:
+  - families
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 3
+    - 4
+    - 14
+updated: '2026-12-11'

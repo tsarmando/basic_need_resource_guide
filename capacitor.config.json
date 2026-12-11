@@ -1,0 +1,6 @@
+{
+  "appId": "org.basicneeds.resourceguide",
+  "appName": "Basic Needs Resource Guide",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}

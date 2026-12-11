@@ -1,0 +1,92 @@
+id: santa-clara
+name: { en: "Santa Clara County", es: "Condado de Santa Clara" }
+state: CA
+# Languages this county's data is maintained in. The validator warns when a
+# resource is missing one of these. The printable flyer pairs the first two.
+languages: [es, en]
+# Map defaults: [west, south, east, north] and initial center/zoom
+bbox: [-122.21, 36.89, -121.20, 37.49]
+center: [-121.89, 37.33]
+zoom: 9
+maintainers:
+  - name: Lisa Marcella
+  - name: Darling Nunez Lazo
+intro:
+  en: "For those with no or limited health care insurance — because you should have access to the care you need too!"
+  es: "Para quienes no tienen seguro médico o tienen cobertura limitada. ¡Porque usted también debe tener acceso a la atención que necesita!"
+disclaimer:
+  en: "Call ahead before visiting, as addresses, eligibility, and hours are subject to change. Call 2-1-1 for community referrals and updated information."
+  es: "Llame antes de acudir, ya que las direcciones, los requisitos de elegibilidad y los horarios pueden cambiar. Llame al 2-1-1 para obtener información actualizada y referencias a recursos comunitarios."
+# Shown pinned at the top of every page for this county.
+emergency:
+  title: { en: "Emergency & Immigration Rapid Response 24/7", es: "Emergencias y Respuesta Rápida Migratoria 24 Horas" }
+  lines:
+    - number: "911"
+      label: { en: "Emergency", es: "Emergencias" }
+    - number: "988"
+      label: { en: "Crisis & Suicide Hotline", es: "Línea de Crisis y Suicidio" }
+    - number: "408-290-1144"
+      label: { en: "Rapid Response", es: "Respuesta Rápida" }
+  note:
+    en: "Call Rapid Response if you see ICE, a loved one is detained, or you have an upcoming immigration/ICE appointment and need support."
+    es: "Llame a Respuesta Rápida si ve a ICE, tiene a un ser querido detenido o tiene una próxima cita con inmigración/ICE y necesita apoyo."
+# Notices shown on the county page (and in the flyer).
+notices:
+  - id: benefits-safety
+    level: warning
+    title: { en: "Important benefits safety note", es: "Aviso importante sobre beneficios" }
+    text:
+      en: "Before applying for General Assistance, SSI/SSA benefits, or free-phone programs, people concerned about immigration status or ID/SSN requirements should consult qualified legal help such as SIREN or Bay Area Legal Aid. Eligibility varies."
+      es: "Antes de solicitar Asistencia General, SSI/SSA o programas de teléfonos gratuitos, las personas preocupadas por su estatus migratorio o los requisitos de identificación/SSN deben consultar con SIREN o Bay Area Legal Aid. La elegibilidad varía."
+  - id: ean
+    level: info
+    title: { en: "Emergency Assistance Network (EAN)", es: "Red de Asistencia de Emergencia (EAN)" }
+    text:
+      en: "Helps prevent homelessness, utility shutoffs, and hunger based on the ZIP code where you live, subject to available funding, low-income guidelines, and agency limits (usually one-time help; rent is paid directly to the landlord). Contact the agency for your ZIP code."
+      es: "Ayuda para prevenir la falta de vivienda, cortes de servicios públicos y hambre según el código postal donde vive, sujeta a fondos disponibles, ingresos bajos y límites de cada agencia (usualmente ayuda única; la renta se paga directo al arrendador). Comuníquese con la agencia de su código postal."
+# The "Quick reference" table: top numbers per category.
+quick_reference:
+  - category: crisis
+    numbers:
+      - { number: "1-800-704-0900", ext: "1", label: { en: "Behavioral health / MCRT", es: "Salud conductual / MCRT" } }
+      - { number: "408-596-7290", label: { en: "TRUST", es: "TRUST" } }
+  - category: housing
+    numbers:
+      - { number: "408-385-2400", label: { en: "Shelters", es: "Refugios" } }
+      - { number: "408-516-5100", label: { en: "Eviction help", es: "Desalojo" } }
+  - category: domestic-violence
+    numbers:
+      - { number: "408-279-2962", label: { en: "24/7", es: "24/7" } }
+      - { number: "800-799-7233", label: { en: "24/7", es: "24/7" } }
+  - category: health
+    numbers:
+      - { number: "888-334-1000", label: { en: "VHHP", es: "VHHP" } }
+      - { number: "408-794-0564", label: { en: "Pharmacy", es: "Farmacia" } }
+  - category: mental-health
+    numbers:
+      - { number: "1-800-704-0900", label: { en: "24/7", es: "24/7" } }
+      - { number: "833-317-4673", label: { en: "CalHOPE", es: "CalHOPE" } }
+  - category: lgbtq
+    numbers:
+      - { number: "408-961-4497", label: { en: "Q Corner", es: "Q Corner" } }
+      - { number: "408-977-4550", label: { en: "VMC Gender Health", es: "VMC Salud de Género" } }
+  - category: recovery
+    numbers:
+      - { number: "408-535-4299", label: { en: "Reentry", es: "Reinserción" } }
+      - { number: "408-655-6196", label: { en: "MAT", es: "MAT" } }
+  - category: food
+    numbers:
+      - { number: "800-984-3663", label: { en: "Food hotline", es: "Alimentos" } }
+      - { number: "408-455-5181", label: { en: "Text FOOD", es: "Texto FOOD" }, sms: true }
+  - category: immigration
+    numbers:
+      - { number: "408-453-3003", label: { en: "SIREN", es: "SIREN" } }
+      - { number: "408-283-3700", label: { en: "Legal Aid", es: "Asistencia Legal" } }
+  - category: benefits
+    numbers:
+      - { number: "877-962-3633", label: { en: "BenefitsCal", es: "BenefitsCal" } }
+      - { number: "408-350-3200", label: { en: "HICAP", es: "HICAP" } }
+  - category: transportation
+    numbers:
+      - { number: "408-321-2300", label: { en: "VTA", es: "VTA" } }
+      - { number: "408-350-3200", label: { en: "Sourcewise", es: "Sourcewise" } }

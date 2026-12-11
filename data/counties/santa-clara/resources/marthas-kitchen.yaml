@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: marthas-kitchen
+name: Martha's Kitchen
+categories:
+  - food
+summary:
+  en: "Hot meals and Martha's Market (online registration preferred). Also prepares Morgan Hill Community Suppers. Contact: Rita Castellanos."
+  es: "Comidas calientes y Martha's Market (se recomienda registrarse en línea). También prepara las Cenas Comunitarias de Morgan Hill. Contacto: Rita Castellanos."
+phones:
+  - number: 408-293-6111
+    ext: "210"
+locations:
+  - address: 749 Story Rd, San Jose, CA 95122
+    geo: { lat: 37.328548, lng: -121.861235, precision: address }
+hours:
+  en: "Hot meals: Tue & Wed 4:00–5:00 PM. Martha's Market: Wed 1:00–2:45 PM."
+  es: "Comidas calientes: martes y miércoles, 4:00 a 5:00 p. m. Martha's Market: miércoles, 1:00 a 2:45 p. m."
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 12
+    - 14
+updated: '2026-12-11'

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: nami-santa-clara
+name: NAMI Santa Clara County
+categories:
+  - mental-health
+summary:
+  en: Multiple virtual and in-person support groups.
+  es: Varios grupos de apoyo virtuales y presenciales.
+phones:
+  - 408-453-0400
+websites:
+  - "https://namisantaclara.org/classes/support-groups-3/"
+tags:
+  - virtual
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 8
+updated: '2026-12-11'

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: day-worker-center-mountain-view
+name: Day Worker Center of Mountain View
+categories:
+  - employment
+summary:
+  en: Day labor support, job placement, and training.
+  es: Apoyo para trabajadores diarios, colocación laboral y capacitación.
+phones:
+  - 650-903-4102
+websites:
+  - "https://www.dayworkercentermv.org/"
+locations:
+  - address: 113 Escuela Ave, Mountain View, CA
+    geo: { lat: 37.400254, lng: -122.091624, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 20
+updated: '2026-12-11'
+review_note: Source marks this address '(verify)'.

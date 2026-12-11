@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: reentry-resource-center
+name:
+  en: Reentry Resource Center
+  es: Centro de Recursos para la Reinserción Social
+categories:
+  - recovery
+  - health
+  - benefits
+summary:
+  en: "Coordinated multi-agency support for people impacted by the criminal justice system: needs triage, primary care, behavioral health, social services and Medi-Cal enrollment, and housing navigation."
+  es: "Servicios coordinados de varias agencias para personas involucradas en el sistema de justicia penal: evaluación inicial, atención primaria, salud mental, servicios sociales, inscripción en Medi-Cal y ayuda para encontrar vivienda."
+phones:
+  - 408-535-4299
+locations:
+  - address: 151 W Mission St, San Jose, CA 95110
+    geo: { lat: 37.350351, lng: -121.904177, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 10
+updated: '2026-12-11'

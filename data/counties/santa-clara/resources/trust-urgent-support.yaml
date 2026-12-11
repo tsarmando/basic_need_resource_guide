@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: trust-urgent-support
+name:
+  en: TRUST Response Urgent Support Team
+  es: Equipo TRUST de Respuesta y Apoyo Urgente
+categories:
+  - crisis
+summary:
+  en: Community-based urgent response and support team.
+  es: Equipo comunitario de respuesta y apoyo urgente.
+phones:
+  - 408-596-7290
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'

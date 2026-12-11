@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: redrover-urgent-care-grants
+name:
+  en: RedRover Urgent Care Grants
+  es: RedRover – Subvenciones para Atención Veterinaria Urgente
+categories:
+  - pets
+summary:
+  en: Financial help for urgent vet care. Average grant is about $250, meant to fill a small funding gap keeping an animal from care.
+  es: Ayuda económica para atención veterinaria urgente. La ayuda promedio es de unos $250 para cubrir una pequeña diferencia que impide la atención.
+phones:
+  - 916-429-2457
+emails:
+  - info@redrover.org
+websites:
+  - "https://redrover.org/"
+tags:
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 19
+updated: '2026-12-11'

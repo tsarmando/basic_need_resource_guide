@@ -1,0 +1,76 @@
+---
+import Base from "../../../../layouts/Base.astro";
+import T from "../../../../components/T.astro";
+import PhoneLink from "../../../../components/PhoneLink.astro";
+import { directionsUrl, getCategory, getCounty, languageName, resources, tags as tagNames, tx } from "../../../../lib/data";
+import { langUrl, uiLocales, useT } from "../../../../lib/i18n";
+import { REPO_URL } from "../../../../site.config";
+
+export function getStaticPaths() {
+  return uiLocales.flatMap((l) => resources.map((r) => ({ params: { lang: l.code, county: r.county, id: r.id }, props: { r } })));
+}
+const { lang } = Astro.params as { lang: string };
+const { r } = Astro.props;
+const county = getCounty(r.county);
+const t = useT(lang);
+const name = tx(r.name, lang).text;
+const source = county.sources.find((s) => s.id === r.source?.id);
+const updated = r.updated && new Date(r.updated + "T12:00:00Z").toLocaleDateString(lang, { year: "numeric", month: "long", day: "numeric" });
+const report = `${REPO_URL}/issues/new?template=report-problem.yml&title=${encodeURIComponent(`[${r.county}] ${r.id}: `)}&resource=${encodeURIComponent(`data/counties/${r.county}/resources/${r.id}.yaml`)}`;
+// schema.org data helps search engines show phone numbers and addresses.
+const ld = {
+  "@context": "https://schema.org", "@type": "Organization", name,
+  description: tx(r.summary, lang).text || undefined,
+  telephone: r.phones[0]?.number, email: r.emails[0], url: r.websites[0],
+  address: r.locations.map((l) => ({ "@type": "PostalAddress", streetAddress: l.address })),
+};
+---
+<Base lang={lang} county={county} title={name} description={tx(r.summary, lang).text} searchable>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <p class="meta">
+    <a href={langUrl(lang, `${county.id}/`)}>{tx(county.name, lang).text}</a> ›
+    {r.categories.map((c, i) => { const cat = getCategory(c)!; return <>{i > 0 && " · "}<a href={langUrl(lang, `${county.id}/${c}/`)}>{tx(cat.name, lang).text}</a></>; })}
+  </p>
+  <article class="detail">
+    <h1 data-pagefind-meta="title"><T text={r.name} lang={lang} /></h1>
+    {r.summary && <T as="p" class="lead" text={r.summary} lang={lang} />}
+    <p class="chips">{r.tags.filter((k) => tagNames[k]).map((k) => <span class="chip">{tx(tagNames[k], lang).text}</span>)}</p>
+
+    {r.phones.length > 0 && <div class="list" style="gap:.5rem;margin:1rem 0">{r.phones.map((p) => <div><PhoneLink phone={p} lang={lang} big /></div>)}</div>}
+
+    <dl>
+      {r.eligibility && <><dt>{t("r.eligibility")}</dt><dd><T text={r.eligibility} lang={lang} /></dd></>}
+      {r.hours && <><dt>{t("r.hours")}</dt><dd><T text={r.hours} lang={lang} /></dd></>}
+      {r.websites.length > 0 && <><dt>{t("r.website")}</dt><dd>{r.websites.map((w) => <div><a href={w} rel="noopener noreferrer" target="_blank">{w.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}</a></div>)}</dd></>}
+      {r.links.length > 0 && <><dt>Links</dt><dd>{r.links.map((k) => <div><a href={k.url} rel="noopener noreferrer" target="_blank">{k.label ? tx(k.label, lang).text : k.url}</a></div>)}</dd></>}
+      {r.emails.length > 0 && <><dt>{t("r.email")}</dt><dd>{r.emails.map((e) => <div><a href={`mailto:${e}`}>{e}</a></div>)}</dd></>}
+      {r.languages.length > 0 && <><dt>{t("r.languages")}</dt><dd>{r.languages.map((c) => languageName(c, lang)).join(", ")}</dd></>}
+      {r.service_area?.zips && <><dt>{t("r.serviceArea")}</dt><dd>{r.service_area.zips.join(", ")}{r.service_area.note && <> — <T text={r.service_area.note} lang={lang} /></>}</dd></>}
+      {r.mailing_address && <><dt>{t("r.mailing")}</dt><dd>{r.mailing_address}</dd></>}
+    </dl>
+
+    {r.locations.length > 0 && (
+      <section>
+        <h2>{t("r.locations")}</h2>
+        {r.locations.map((l) => (
+          <div class="loc">
+            {l.name && <strong><T text={l.name} lang={lang} /></strong>}
+            <div>{l.address}{l.geo?.precision === "city" && <span class="meta"> ({t("r.approx")})</span>}</div>
+            {l.note && <T as="div" class="meta" text={l.note} lang={lang} />}
+            {l.hours && <div><b>{t("r.hours")}:</b> <T text={l.hours} lang={lang} /></div>}
+            <div class="actions">
+              {l.phone && <PhoneLink phone={l.phone} lang={lang} />}
+              {/^\d/.test(l.address) && <a class="btn" href={directionsUrl(l.address)} rel="noopener noreferrer" target="_blank">{t("r.directions")}</a>}
+            </div>
+          </div>
+        ))}
+      </section>
+    )}
+
+    <p class="meta">
+      {updated && <>{t("r.updated", { date: updated })}<br /></>}
+      {source && <>{t("r.source", { title: source.title ?? source.id, pages: (r.source?.pages ?? []).join(", ") })}<br /></>}
+      <a href={report} rel="noopener">{t("r.report")}</a>
+    </p>
+  </article>
+</Base>

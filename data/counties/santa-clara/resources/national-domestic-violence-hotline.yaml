@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: national-domestic-violence-hotline
+name:
+  en: National Domestic Violence Hotline
+  es: Línea Nacional de Violencia Doméstica
+categories:
+  - domestic-violence
+summary:
+  en: 24/7 confidential support for people experiencing domestic violence.
+  es: Apoyo confidencial 24/7 para personas que sufren violencia doméstica.
+phones:
+  - 800-799-7233
+websites:
+  - "https://www.thehotline.org/"
+tags:
+  - 24-7
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 4
+updated: '2026-12-11'

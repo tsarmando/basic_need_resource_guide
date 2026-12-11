@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: calhope-warm-line
+name:
+  en: CalHOPE Warm Line
+  es: Línea de Apoyo CalHOPE
+categories:
+  - crisis
+  - mental-health
+summary:
+  en: Free peer-run emotional support line for youth, young adults, and families. Call, text, or live chat.
+  es: Línea gratuita de apoyo emocional atendida por pares para jóvenes, adultos jóvenes y familias. Llamada, texto o chat en vivo.
+phones:
+  - number: 1-833-317-4673
+    label:
+      en: 1-833-317-HOPE
+      es: 1-833-317-HOPE
+    sms: true
+websites:
+  - "https://www.calhope.org/"
+hours:
+  en: "Mon, Tue, Wed, Fri 7:00 AM–11:00 PM; Thu 8:00 AM–10:00 PM (crisis-line listing in source says 24/7)"
+  es: "Lunes, martes, miércoles y viernes, 7:00 a. m. a 11:00 p. m.; jueves, 8:00 a. m. a 10:00 p. m. (la lista de crisis de la fuente dice 24/7)"
+tags:
+  - free
+  - youth
+  - families
+  - text-line
+  - chat
+  - statewide
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+    - 9
+updated: '2026-12-11'
+review_note: Source lists CalHOPE twice (p2 as 24/7, p9 with limited hours). Merged; hours conflict needs a call to verify.

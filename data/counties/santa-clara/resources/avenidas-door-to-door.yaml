@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: avenidas-door-to-door
+name: Avenidas Door-to-Door
+categories:
+  - transportation
+  - seniors
+summary:
+  en: Volunteer drivers and medical appointment escorts for older adults in North County.
+  es: Conductores voluntarios y acompañamiento a citas médicas para adultos mayores del norte del condado.
+phones:
+  - 650-289-5400
+websites:
+  - "https://www.avenidas.org/"
+locations:
+  - address: 450 Bryant St, Palo Alto, CA 94301
+    geo: { lat: 37.446177, lng: -122.162421, precision: address }
+tags:
+  - seniors
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 20
+updated: '2026-12-11'

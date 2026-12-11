@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: hopes-corner
+name: Hope's Corner (Trinity United Methodist Church)
+categories:
+  - food
+summary:
+  en: Hot meals site.
+  es: Lugar que ofrece comidas calientes.
+locations:
+  - address: 748 Mercy St, Mountain View, CA 94041
+    geo: { lat: 37.389933, lng: -122.080384, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 11
+updated: '2026-12-11'

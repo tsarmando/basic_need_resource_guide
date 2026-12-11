@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: morgan-hill-community-suppers
+name:
+  en: Morgan Hill Community Suppers
+  es: Cenas Comunitarias de Morgan Hill
+categories:
+  - food
+summary:
+  en: Hot dinners prepared by Martha's Kitchen, dine-in or take-home.
+  es: Cenas calientes preparadas por Martha's Kitchen, para comer en el lugar o llevar.
+websites:
+  - "https://stca.org/community-suppers"
+locations:
+  - address: Morgan Hill, CA
+    geo: { lat: 37.130408, lng: -121.654497, precision: city }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 14
+updated: '2026-12-11'

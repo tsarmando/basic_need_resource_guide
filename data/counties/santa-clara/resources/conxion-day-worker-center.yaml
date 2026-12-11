@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: conxion-day-worker-center
+name:
+  en: ConXión – Day Worker Center
+  es: ConXión – Centro de Jornaleros
+categories:
+  - employment
+summary:
+  en: Day labor support, job placement, and training.
+  es: Apoyo para trabajadores diarios, colocación laboral y capacitación.
+phones:
+  - 408-993-0837
+websites:
+  - "https://conxion.org/what-we-do/workforce/day-worker-center/"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 20
+updated: '2026-12-11'

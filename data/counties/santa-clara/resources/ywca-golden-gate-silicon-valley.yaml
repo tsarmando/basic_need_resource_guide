@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: ywca-golden-gate-silicon-valley
+name: YWCA Golden Gate Silicon Valley
+categories:
+  - domestic-violence
+summary:
+  en: 24/7 domestic violence and sexual assault support line.
+  es: Línea de apoyo 24/7 para violencia doméstica y agresión sexual.
+phones:
+  - 800-572-2782
+websites:
+  - "https://yourywca.org/"
+tags:
+  - 24-7
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 4
+updated: '2026-12-11'

@@ -1,0 +1,30 @@
+---
+import { getCategory, tags as tagNames, tx, type Resource } from "../lib/data";
+import { langUrl, useT } from "../lib/i18n";
+import T from "./T.astro";
+import PhoneLink from "./PhoneLink.astro";
+interface Props { r: Resource; lang: string; headingLevel?: 2 | 3 }
+const { r, lang, headingLevel = 2 } = Astro.props;
+const t = useT(lang);
+const H = `h${headingLevel}` as "h2" | "h3";
+const pin = r.locations.find((l) => l.geo && l.geo.precision !== "city");
+const cities = [...new Set(r.locations.map((l) => l.city).filter(Boolean))];
+const href = langUrl(lang, `${r.county}/r/${r.id}/`);
+---
+<article class="card" data-id={r.id} data-tags={r.tags.join(" ")} data-cats={r.categories.join(" ")}
+  data-lat={pin?.geo?.lat} data-lng={pin?.geo?.lng}>
+  <H class="card-title"><a href={href}><T text={r.name} lang={lang} /></a></H>
+  <p class="chips">
+    {r.categories.map((c) => { const cat = getCategory(c); return cat && <span class="chip" style={`--c:${cat.color}`}>{tx(cat.name, lang).text}</span>; })}
+    {r.tags.includes("24-7") && <span class="chip chip-247">{tx(tagNames["24-7"], lang).text}</span>}
+    <span class="distance" hidden></span>
+  </p>
+  {r.summary && <T as="p" class="summary" text={r.summary} lang={lang} />}
+  {r.hours && <p class="hours"><b>{t("r.hours")}:</b> <T text={r.hours} lang={lang} /></p>}
+  {cities.length > 0 && <p class="cities">📍 {cities.join(" · ")}</p>}
+  <div class="actions">
+    {r.phones.slice(0, 2).map((p) => <PhoneLink phone={p} lang={lang} showLabel={false} />)}
+    {r.websites[0] && <a class="btn" href={r.websites[0]} rel="noopener noreferrer" target="_blank">{t("r.website")}</a>}
+    <a class="btn btn-ghost" href={href}>{t("r.details")} →</a>
+  </div>
+</article>

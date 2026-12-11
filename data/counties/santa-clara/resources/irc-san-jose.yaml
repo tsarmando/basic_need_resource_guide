@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: irc-san-jose
+name:
+  en: International Rescue Committee (San Jose)
+  es: International Rescue Committee (Oficina de San José)
+categories:
+  - immigration
+summary:
+  en: DACA, work permits, and family-based petitions.
+  es: DACA, autorización de empleo y peticiones familiares.
+phones:
+  - 408-277-0255
+websites:
+  - "https://rescue.org"
+locations:
+  - address: 1210 S Bascom Ave, Suite 227, San Jose, CA
+    geo: { lat: 37.303884, lng: -121.931291, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 17
+updated: '2026-12-11'

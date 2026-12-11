@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: feeding-america
+name:
+  en: Feeding America – Find Your Local Food Bank
+  es: Feeding America (Red Nacional de Bancos de Alimentos)
+categories:
+  - food
+summary:
+  en: National food bank network locator.
+  es: Buscador de la red nacional de bancos de alimentos.
+websites:
+  - "https://www.feedingamerica.org/find-your-local-foodbank"
+tags:
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 11
+updated: '2026-12-11'

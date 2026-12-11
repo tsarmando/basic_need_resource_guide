@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: restful-paws
+name: Restful Paws
+categories:
+  - pets
+summary:
+  en: Compassionate in-home pet euthanasia support.
+  es: Apoyo compasivo para eutanasia de mascotas a domicilio.
+phones:
+  - 408-242-2792
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 19
+updated: '2026-12-11'

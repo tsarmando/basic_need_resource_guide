@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: q-corner
+name: The Q Corner
+categories:
+  - lgbtq
+  - mental-health
+summary:
+  en: LGBTQ+ peer support from County Behavioral Health.
+  es: Apoyo entre pares para la comunidad LGBTQ+ del Departamento de Salud Conductual del Condado.
+phones:
+  - 408-961-4497
+emails:
+  - theqcorner@hhs.sccgov.org
+websites:
+  - "https://www.sccbhsd.org/lgbt"
+locations:
+  - address: 1870 Senter Rd, San Jose, CA 95112
+    geo: { lat: 37.316398, lng: -121.855285, precision: address }
+hours:
+  en: "Drop-in: Tue, Wed, Thu 1:00–5:00 PM"
+  es: "Sin cita: martes, miércoles y jueves, 1:00 a 5:00 p. m."
+tags:
+  - lgbtq
+  - walk-in
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 9
+updated: '2026-12-11'

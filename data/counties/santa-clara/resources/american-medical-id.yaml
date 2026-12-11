@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: american-medical-id
+name: American Medical ID
+categories:
+  - seniors
+summary:
+  en: Medical ID bracelet with a signed letter from your physician, faxed to 713-695-7358.
+  es: Pulsera de identificación médica con una carta firmada por su médico, enviada por fax al 713-695-7358.
+phones:
+  - 800-363-5985
+tags:
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 22
+updated: '2026-12-11'

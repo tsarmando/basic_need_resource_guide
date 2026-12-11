@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: compassionate-friends-scc
+name: The Compassionate Friends of Santa Clara County
+categories:
+  - grief
+summary:
+  en: Support groups and online communities for parents, grandparents, and families after the death of a child of any age.
+  es: Grupos de apoyo y comunidades en línea para padres, abuelos y familias tras la muerte de un hijo de cualquier edad.
+phones:
+  - 408-249-9570
+  - 408-410-3148
+websites:
+  - "https://compassionatefriends.org"
+locations:
+  - name: St. Justin's School Resource Center
+    address: 1957 Pruneridge Ave, Santa Clara, CA 95050
+    geo: { lat: 37.329994, lng: -121.954085, precision: address }
+hours:
+  en: "Meets the 1st Tuesday of the month at 7:30 PM"
+  es: "Se reúne el primer martes del mes a las 7:30 p. m."
+tags:
+  - families
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 8
+updated: '2026-12-11'

@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: kara-grief
+name:
+  en: Kara (Grief Support & Education)
+  es: Kara (Apoyo y Educación en el Duelo)
+categories:
+  - grief
+  - mental-health
+summary:
+  en: Peer support, counseling, and education for children, teens, families, adults, schools, and caregivers experiencing bereavement or life-threatening illness. Also runs a Suicide Survivors Group for adults who lost someone to suicide.
+  es: Apoyo entre pares, consejería y educación para niños, adolescentes, familias, adultos, escuelas y cuidadores en duelo o con enfermedades graves. También ofrece un grupo para adultos que perdieron a un ser querido por suicidio.
+phones:
+  - 650-321-5272
+websites:
+  - "https://kara-grief.org"
+locations:
+  - address: 457 Kingsley Ave, Palo Alto, CA 94301
+    geo: { lat: 37.442687, lng: -122.151261, precision: address }
+hours:
+  en: "Mon–Thu 9:00 AM–4:00 PM; Fri 9:00 AM–1:00 PM"
+  es: "Lunes a jueves, 9:00 a. m. a 4:00 p. m.; viernes, 9:00 a. m. a 1:00 p. m."
+tags:
+  - youth
+  - families
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 7
+    - 8
+updated: '2026-12-11'

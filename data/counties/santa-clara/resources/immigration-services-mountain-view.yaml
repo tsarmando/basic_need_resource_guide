@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: immigration-services-mountain-view
+name: Immigration Services of Mountain View
+categories:
+  - immigration
+summary:
+  en: "Immigration services. Languages: English, French, German, Japanese, Spanish."
+  es: "Servicios de inmigración. Idiomas: inglés, francés, alemán, japonés y español."
+phones:
+  - 650-938-4911
+emails:
+  - info@ismv.org
+locations:
+  - address: 1931 Old Middlefield Way, Mountain View, CA 94043
+    geo: { lat: 37.413828, lng: -122.088457, precision: address }
+languages:
+  - en
+  - fr
+  - de
+  - ja
+  - es
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 17
+updated: '2026-12-11'

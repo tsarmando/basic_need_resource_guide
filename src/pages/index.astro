@@ -1,0 +1,29 @@
+---
+// Root: send people to their language. Explicit choice (localStorage) wins,
+// then the browser language, then the default. Works without JS via the links.
+import { defaultLocale } from "../lib/data";
+import { uiLocales, url } from "../lib/i18n";
+const codes = uiLocales.map((l) => l.code);
+---
+<!doctype html>
+<html lang={defaultLocale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Basic Needs Resource Guide · Guía de Recursos</title>
+    <link rel="manifest" href={url("manifest.webmanifest")} />
+    <link rel="icon" href={url("icons/icon.svg")} type="image/svg+xml" />
+    <script is:inline define:vars={{ codes, base: url(), def: defaultLocale }}>
+      let pick = def;
+      try { const s = localStorage.getItem("lang"); if (codes.includes(s)) pick = s; else throw 0; }
+      catch { for (const l of navigator.languages || []) { const b = l.split("-")[0]; if (codes.includes(l)) { pick = l; break; } if (codes.includes(b)) { pick = b; break; } } }
+      location.replace(base + pick + "/");
+    </script>
+    <style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:90vh}a{font-size:1.4rem;margin:.5rem;display:block}</style>
+  </head>
+  <body>
+    <main>
+      {uiLocales.map((l) => <a href={url(`${l.code}/`)} lang={l.code} data-setlang={l.code}>{l.name}</a>)}
+    </main>
+  </body>
+</html>

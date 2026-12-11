@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: human-agenda
+name: Human Agenda
+categories:
+  - immigration
+summary:
+  en: Deportation defense, political asylum, post-conviction relief, U and T visas, VAWA, asylee/refugee family petitions, and work permits.
+  es: Defensa contra la deportación, asilo político, asistencia posterior a una condena, visas U y T, VAWA, peticiones familiares para asilados y refugiados, y permisos de trabajo.
+phones:
+  - 408-759-9571
+websites:
+  - "https://humanagenda.net"
+locations:
+  - address: 1060 N 4th St, Suite 200, San Jose, CA
+    geo: { lat: 37.358282, lng: -121.902423, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 16
+updated: '2026-12-11'

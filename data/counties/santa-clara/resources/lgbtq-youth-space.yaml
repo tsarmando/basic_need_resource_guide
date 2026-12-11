@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: lgbtq-youth-space
+name:
+  en: Caminar – The LGBTQ Youth Space
+  es: Caminar – Espacio para Jóvenes LGBTQ+
+categories:
+  - lgbtq
+  - mental-health
+summary:
+  en: A space for LGBTQ+ youth and LGBTQ wellness services.
+  es: Espacio para jóvenes LGBTQ+ y servicios de bienestar LGBTQ.
+phones:
+  - 408-343-7940
+emails:
+  - YouthSpace@FCServices.org
+  - lgbtqwellness@fcservices.org
+websites:
+  - "https://www.youthspace.org/"
+  - "https://www.caminar.org/services/lgbtq-wellness"
+locations:
+  - address: 2635 Zanker Rd, San Jose, CA 95134
+    geo: { lat: 37.388892, lng: -121.925196, precision: address }
+tags:
+  - lgbtq
+  - youth
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 9
+updated: '2026-12-11'

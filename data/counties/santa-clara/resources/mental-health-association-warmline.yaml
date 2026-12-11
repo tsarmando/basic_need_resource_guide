@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: mental-health-association-warmline
+name:
+  en: Mental Health Association – Peer-Run Warmline
+  es: Mental Health Association – Línea de Apoyo entre Pares
+categories:
+  - mental-health
+summary:
+  en: Non-crisis peer support line (call or text) and virtual peer support groups on depression, hoarding, OCD, anxiety, parenting, life after foster care, LGBTQIA2S+, and more.
+  es: Línea de apoyo entre pares para situaciones que no son de crisis (llamada o texto) y grupos virtuales sobre depresión, acumulación, TOC, ansiedad, crianza, vida después del sistema de crianza temporal, LGBTQIA2S+ y más.
+phones:
+  - number: 855-600-9276
+    sms: true
+websites:
+  - "https://www.mentalhealthsf.org/support-groups"
+tags:
+  - virtual
+  - text-line
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 8
+updated: '2026-12-11'

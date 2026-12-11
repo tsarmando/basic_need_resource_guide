@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: family-caregiver-alliance
+name:
+  en: Family Caregiver Alliance – Bay Area Caregiver Resource Center
+  es: Family Caregiver Alliance – Centro de Recursos para Cuidadores del Área de la Bahía
+categories:
+  - seniors
+summary:
+  en: Free caregiver consultation, care planning, support groups, workshops, and limited respite/legal vouchers for unpaid family caregivers of adults with chronic or cognitive health conditions.
+  es: Consultas gratuitas para cuidadores, planificación del cuidado, grupos de apoyo, talleres y vales limitados para relevo y asistencia legal, para familiares que cuidan sin remuneración a adultos con condiciones crónicas o cognitivas.
+phones:
+  - 800-445-8106
+  - 415-434-3388
+emails:
+  - info@caregiver.org
+websites:
+  - "https://www.caregiver.org/"
+locations:
+  - address: 235 Montgomery St, Suite 930, San Francisco, CA 94104
+    geo: { lat: 37.791326, lng: -122.402849, precision: address }
+tags:
+  - free
+  - out-of-county
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 22
+updated: '2026-12-11'

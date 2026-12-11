@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: victory-outreach-recovery-homes
+name: Victory Outreach Christian Recovery Homes
+categories:
+  - recovery
+summary:
+  en: Faith-based residential recovery program with a one-year commitment.
+  es: Programa residencial de recuperación basado en la fe cristiana, con un compromiso de un año.
+phones:
+  - 650-533-5608
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 10
+updated: '2026-12-11'

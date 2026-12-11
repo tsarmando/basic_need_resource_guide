@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: adopt-my-block
+name: Adopt My Block
+categories:
+  - pets
+summary:
+  en: Supplies for pet owners in need and financial help for spay/neuter, vaccines, and microchips. Call or text.
+  es: Suministros para personas con mascotas que necesitan apoyo y ayuda económica para esterilización, vacunas y microchips. Llame o envíe texto.
+phones:
+  - number: 408-641-1356
+    sms: true
+emails:
+  - hello@adoptmyblock.org
+websites:
+  - "https://www.adoptmyblock.org/services"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 18
+updated: '2026-12-11'

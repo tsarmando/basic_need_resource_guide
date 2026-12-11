@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: pro-bono-project
+name: Pro Bono Project
+categories:
+  - legal
+summary:
+  en: Free legal help from volunteer attorneys.
+  es: Ayuda legal gratuita de abogados voluntarios.
+phones:
+  - 408-998-5298
+websites:
+  - "https://www.probonoproject.org/"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 15
+updated: '2026-12-11'

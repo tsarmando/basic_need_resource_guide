@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: pets-in-need
+name: Pets In Need
+categories:
+  - pets
+  - seniors
+summary:
+  en: Pet services and the Crockett Memorial Fund, which helps seniors without the means to cover vet costs.
+  es: Servicios para mascotas y el Fondo Conmemorativo Crockett, que ayuda a adultos mayores sin recursos para gastos veterinarios.
+phones:
+  - number: 650-496-5971
+    ext: "275"
+emails:
+  - outreach@petsinneed.org
+websites:
+  - "https://www.petsinneed.org/"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 19
+updated: '2026-12-11'

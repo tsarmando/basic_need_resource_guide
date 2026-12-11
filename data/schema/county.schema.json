@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "county.schema.json",
+  "title": "County",
+  "type": "object",
+  "required": ["id", "name", "state", "languages"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "name": { "$ref": "resource.schema.json#/$defs/text" },
+    "state": { "type": "string" },
+    "languages": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "bbox": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4 },
+    "center": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+    "zoom": { "type": "number" },
+    "maintainers": { "type": "array", "items": { "type": "object", "required": ["name"], "properties": { "name": { "type": "string" }, "github": { "type": "string" } } } },
+    "intro": { "$ref": "resource.schema.json#/$defs/text" },
+    "disclaimer": { "$ref": "resource.schema.json#/$defs/text" },
+    "emergency": {
+      "type": "object",
+      "properties": {
+        "title": { "$ref": "resource.schema.json#/$defs/text" },
+        "lines": { "type": "array", "items": { "$ref": "resource.schema.json#/$defs/phone" } },
+        "note": { "$ref": "resource.schema.json#/$defs/text" }
+      }
+    },
+    "notices": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["id", "text"],
+        "properties": {
+          "id": { "type": "string" }, "level": { "enum": ["info", "warning"] },
+          "title": { "$ref": "resource.schema.json#/$defs/text" }, "text": { "$ref": "resource.schema.json#/$defs/text" }
+        }
+      }
+    },
+    "quick_reference": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["category", "numbers"],
+        "properties": {
+          "category": { "type": "string" },
+          "numbers": { "type": "array", "items": { "$ref": "resource.schema.json#/$defs/phone" } }
+        }
+      }
+    }
+  }
+}

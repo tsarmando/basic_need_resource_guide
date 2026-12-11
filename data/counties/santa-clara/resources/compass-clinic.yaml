@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: compass-clinic
+name:
+  en: COMPASS Clinic (Valley Health Center Downtown)
+  es: Clínica COMPASS (Valley Health Center Downtown)
+categories:
+  - recovery
+  - health
+summary:
+  en: Coordinated medical, psychosocial, and transitional recovery support for substance use disorders from a multidisciplinary team (addiction medicine doctor, nurses, clinical social worker).
+  es: Atención médica coordinada, apoyo psicosocial y servicios de recuperación para trastornos por consumo de sustancias, con un equipo multidisciplinario (médico de adicciones, enfermería, trabajo social clínico).
+phones:
+  - 408-793-7360
+websites:
+  - "https://www.sccgov.org/sites/scvh"
+locations:
+  - address: 777 E Santa Clara St, Suite 300, San Jose, CA 95112
+    geo: { lat: 37.343941, lng: -121.87507, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 10
+updated: '2026-12-11'

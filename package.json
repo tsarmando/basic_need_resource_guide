@@ -1,0 +1,37 @@
+{
+  "name": "basic-need-resource-guide",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "validate": "node scripts/build-data.mjs --check",
+    "dev": "npm run data && astro dev",
+    "build": "npm run data && astro build && pagefind --site dist && node scripts/postbuild.mjs",
+    "preview": "astro preview",
+    "check": "astro check",
+    "flyers": "node scripts/render-flyers.mjs",
+    "geocode": "node scripts/geocode.mjs",
+    "stale": "node scripts/stale-report.mjs",
+    "test": "node tests/smoke.mjs",
+    "map:assets": "bash scripts/fetch-map-assets.sh"
+  },
+  "dependencies": {
+    "@protomaps/basemaps": "^5.7.2",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "astro": "^7.5.0",
+    "js-yaml": "^5.6.0",
+    "maplibre-gl": "^6.22.0",
+    "pmtiles": "^4.5.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "pagefind": "^1.6.0",
+    "playwright-core": "^1.66.0",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

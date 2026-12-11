@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: hicap-sourcewise
+name:
+  en: HICAP (Health Insurance Counseling & Advocacy Program)
+  es: HICAP (Programa de Asesoría y Defensa del Seguro Médico)
+categories:
+  - benefits
+  - seniors
+summary:
+  en: Free Medicare counseling. Call for an appointment.
+  es: Asesoría gratuita de Medicare. Llame para una cita.
+phones:
+  - 408-350-3200
+websites:
+  - "https://cahealthadvocates.org/hicap/"
+  - "https://www.mysourcewise.com/"
+locations:
+  - address: 2528 Qume Dr, Suite 5, San Jose, CA 95131
+    geo: { lat: 37.39868, lng: -121.888561, precision: address }
+tags:
+  - seniors
+  - appointment
+  - free
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 20
+updated: '2026-12-11'

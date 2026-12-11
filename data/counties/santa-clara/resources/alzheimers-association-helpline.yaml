@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: alzheimers-association-helpline
+name:
+  en: Alzheimer's Association 24/7 Helpline
+  es: Línea de Ayuda 24/7 de la Asociación de Alzheimer
+categories:
+  - seniors
+  - crisis
+summary:
+  en: "Free, confidential 24-hour support, crisis help, care consultation with master's-level clinicians, and local resource navigation for people with dementia, families, and caregivers. Available in 200+ languages. TTY: dial 711."
+  es: "Apoyo gratuito y confidencial las 24 horas, ayuda en crisis, consultas con profesionales clínicos y orientación sobre recursos locales para personas con demencia, familias y cuidadores. Más de 200 idiomas. TTY: marque 711."
+phones:
+  - 800-272-3900
+websites:
+  - "https://www.alz.org/help-support/resources/helpline"
+tags:
+  - 24-7
+  - seniors
+  - free
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 22
+updated: '2026-12-11'

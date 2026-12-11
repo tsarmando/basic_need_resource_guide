@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: substance-use-navigation-mat
+name:
+  en: Medication Assisted Treatment (MAT) – Substance Use Navigation
+  es: Tratamiento Asistido con Medicamentos (MAT) – Orientación sobre Consumo de Sustancias
+categories:
+  - recovery
+summary:
+  en: For people who use opioids, stimulants, and/or alcohol and want to take a break, quit, or reduce their risk of overdose. Contact substance use navigation staff by call or text.
+  es: Para personas que consumen opioides, estimulantes y/o alcohol y desean hacer una pausa, dejar de consumir o reducir el riesgo de sobredosis. Comuníquese con el personal de orientación por llamada o texto.
+phones:
+  - number: 408-655-6196
+    sms: true
+    label:
+      en: Mike Thompson
+      es: Mike Thompson
+  - number: 669-649-3458
+    sms: true
+    label:
+      en: Cathlyn Busbee
+      es: Cathlyn Busbee
+tags:
+  - text-line
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 11
+updated: '2026-12-11'

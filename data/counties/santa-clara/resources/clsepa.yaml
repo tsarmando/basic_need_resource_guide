@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: clsepa
+name:
+  en: Community Legal Services in East Palo Alto
+  es: Servicios Legales Comunitarios en East Palo Alto
+categories:
+  - immigration
+  - legal
+summary:
+  en: Asylum, DACA, humanitarian parole, NACARA, citizenship, court representation, T and U visas, deportation defense, housing, workers' rights, and record expungement.
+  es: Asilo, DACA, permiso humanitario, NACARA, ciudadanía, representación ante tribunales, visas T y U, defensa contra la deportación, vivienda, derechos laborales y eliminación de antecedentes.
+phones:
+  - 650-326-6440
+websites:
+  - "https://clsepa.org"
+locations:
+  - address: 1861 Bay Rd, East Palo Alto, CA
+    geo: { lat: 37.470177, lng: -122.15127, precision: address }
+tags:
+  - out-of-county
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 16
+updated: '2026-12-11'

@@ -1,0 +1,19 @@
+---
+import { uiLocales, url } from "../lib/i18n";
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Not found · No encontrado</title>
+    <link rel="icon" href={url("icons/icon.svg")} type="image/svg+xml" />
+    <style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;line-height:1.5}a{font-size:1.2rem}.e{background:#b71c1c;color:#fff;padding:.75rem 1rem;border-radius:8px}.e a{color:#fff}</style>
+  </head>
+  <body>
+    <p class="e">Emergency / Emergencias: <a href="tel:911">911</a> · Crisis: <a href="tel:988">988</a> · Referrals / Referencias: <a href="tel:211">211</a></p>
+    <h1>Page not found · Página no encontrada</h1>
+    <p>{uiLocales.map((l) => <><a href={url(`${l.code}/`)} lang={l.code}>{l.code === "es" ? "Ir al inicio" : "Go to the home page"} ({l.name})</a><br /></>)}</p>
+  </body>
+</html>

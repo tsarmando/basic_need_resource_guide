@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: homelessness-prevention-helpline
+name:
+  en: Homelessness Prevention Helpline
+  es: Línea de Ayuda para la Prevención de la Pérdida de Vivienda
+categories:
+  - housing
+  - emergency-assistance
+summary:
+  en: Assistance for tenants facing eviction or a housing crisis.
+  es: Asistencia para inquilinos que enfrentan un desalojo o una crisis de vivienda.
+phones:
+  - 408-516-5100
+  - 408-975-4444
+emails:
+  - evictionhelp@sanjoseca.gov
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 3
+updated: '2026-12-11'

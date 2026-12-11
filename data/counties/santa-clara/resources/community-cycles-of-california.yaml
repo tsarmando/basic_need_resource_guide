@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: community-cycles-of-california
+name: Community Cycles of California
+categories:
+  - basic-needs
+  - transportation
+  - employment
+summary:
+  en: Free bikes and repairs for people in need, funded by shop proceeds and donations. Also offers job training.
+  es: Bicicletas y reparaciones gratuitas para personas necesitadas, financiadas por la tienda y donaciones. También ofrece capacitación laboral.
+phones:
+  - 408-657-9092
+websites:
+  - "https://www.communitycyclesca.org/"
+locations:
+  - address: 35 Wilson Ave, San Jose, CA 95126
+    geo: { lat: 37.331272, lng: -121.905903, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 14
+updated: '2026-12-11'

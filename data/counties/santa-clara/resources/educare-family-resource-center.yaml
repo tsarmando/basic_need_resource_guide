@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: educare-family-resource-center
+name: Educare Family Resource Center
+categories:
+  - food
+summary:
+  en: Hot meals site.
+  es: Lugar que ofrece comidas calientes.
+locations:
+  - address: 1399 Santee Dr, San Jose, CA 95122
+    geo: { lat: 37.329327, lng: -121.847927, precision: address }
+tags:
+  - families
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 11
+updated: '2026-12-11'

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: lap-of-love
+name: Lap of Love
+categories:
+  - pets
+summary:
+  en: In-home pet euthanasia.
+  es: Eutanasia de mascotas a domicilio.
+websites:
+  - "https://www.lapoflove.com"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 19
+updated: '2026-12-11'
+review_note: Source gives no contact info; website added from org name — verify.

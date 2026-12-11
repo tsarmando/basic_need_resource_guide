@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: pau-early-intervention-clinic
+name:
+  en: Palo Alto University Early Intervention Clinic
+  es: Clínica de Intervención Temprana de Palo Alto University
+categories:
+  - mental-health
+summary:
+  en: Free trauma therapy.
+  es: Terapia gratuita para trauma.
+phones:
+  - 650-433-3863
+websites:
+  - "https://www.eiclinic.org/"
+locations:
+  - address: 1172 Castro St, Mountain View, CA 94040
+    geo: { lat: 37.381951, lng: -122.086704, precision: address }
+tags:
+  - free
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 7
+updated: '2026-12-11'

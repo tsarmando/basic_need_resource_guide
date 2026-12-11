@@ -1,0 +1,74 @@
+# Runs on every pull request and every push to main.
+#  validate: checks data files (fast; posts inline annotations on PRs)
+#  build:    builds the site, renders flyers, runs smoke tests, and uploads a
+#            root-path build (`site`) that the private infra repo deploys to the cloud.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+      - run: npm ci
+      - name: Validate data
+        run: npm run validate
+      - name: Type check
+        run: npm run data && npm run check
+
+  build:
+    needs: validate
+    runs-on: ubuntu-latest
+    env:
+      BASE_PATH: /
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Install Chromium (flyers + smoke test)
+        run: npx playwright-core install --with-deps chromium
+      - run: npm run flyers
+      - run: npm test
+      - uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: dist/
+          retention-days: 14
+
+  # Tells the private infra repo a new build is ready. Skipped until you set the
+  # INFRA_REPO variable (e.g. owner/basic_need_resource_guide-infra) and the
+  # INFRA_DISPATCH_TOKEN secret (fine-grained PAT: that repo, Contents: write).
+  notify-infra:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.INFRA_REPO != ''
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch site-built event
+        env:
+          GH_TOKEN: ${{ secrets.INFRA_DISPATCH_TOKEN }}
+        run: |
+          gh api "repos/${{ vars.INFRA_REPO }}/dispatches" \
+            -f event_type=site-built \
+            -f "client_payload[repo]=${{ github.repository }}" \
+            -f "client_payload[run_id]=${{ github.run_id }}" \
+            -f "client_payload[sha]=${{ github.sha }}"

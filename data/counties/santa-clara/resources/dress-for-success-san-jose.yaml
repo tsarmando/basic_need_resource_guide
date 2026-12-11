@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: dress-for-success-san-jose
+name: Dress for Success San Jose
+categories:
+  - basic-needs
+  - employment
+summary:
+  en: Professional attire, interview outfits, career support, and women's hygiene supplies.
+  es: Ropa profesional, vestimenta para entrevistas, apoyo profesional y productos de higiene femenina.
+phones:
+  - 408-286-0810
+locations:
+  - address: 31 Washington St, San Jose, CA
+    geo: { lat: 37.344671, lng: -121.891153, precision: address }
+tags:
+  - women
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 14
+updated: '2026-12-11'

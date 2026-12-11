@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: medi-cal-dental-finder
+name:
+  en: Medi-Cal Dental Provider Search
+  es: Búsqueda de Dentistas de Medi-Cal
+categories:
+  - health
+summary:
+  en: Find a dentist that accepts Medi-Cal.
+  es: Busque un dentista que acepte Medi-Cal.
+websites:
+  - "https://dental.dhcs.ca.gov/"
+tags:
+  - statewide
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 7
+updated: '2026-12-11'

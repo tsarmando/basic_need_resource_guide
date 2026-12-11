@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: phs-spca-pet-loss-group
+name:
+  en: Peninsula Humane Society & SPCA – Pet Loss Support Group
+  es: Peninsula Humane Society & SPCA – Grupo de Apoyo por Pérdida de Mascota
+categories:
+  - pets
+  - grief
+summary:
+  en: Pet loss support group.
+  es: Grupo de apoyo por la pérdida de una mascota.
+websites:
+  - "https://phs-spca.org/grief"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 19
+updated: '2026-12-11'

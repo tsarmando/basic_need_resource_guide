@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: yu-ai-kai-betsuin
+name: Yu-Ai Kai at the San Jose Buddhist Church Betsuin
+categories:
+  - food
+  - seniors
+summary:
+  en: Hot meals site.
+  es: Lugar que ofrece comidas calientes.
+locations:
+  - address: 640 N 5th St, San Jose, CA 95112
+    geo: { lat: 37.350063, lng: -121.894601, precision: address }
+hours:
+  en: "1st & 3rd Thu of the month 9:00–10:30 AM"
+  es: "1.º y 3.er jueves del mes, 9:00 a 10:30 a. m."
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 12
+updated: '2026-12-11'

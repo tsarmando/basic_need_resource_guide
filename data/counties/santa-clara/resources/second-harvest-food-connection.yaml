@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: second-harvest-food-connection
+name:
+  en: Second Harvest of Silicon Valley – Food Connection Hotline
+  es: Second Harvest of Silicon Valley – Línea de Ayuda para Obtener Alimentos
+categories:
+  - food
+summary:
+  en: Santa Clara County's main food assistance hotline. Multilingual staff connect callers to nearby grocery distributions, mobile pantries, and food program enrollment. Text FOOD to 408-455-5181 or use the online locator.
+  es: Principal línea de asistencia alimentaria del condado. Personal multilingüe ayuda a encontrar distribuciones de alimentos, despensas móviles e inscripción en programas. Envíe FOOD al 408-455-5181 o use el buscador en línea.
+phones:
+  - 800-984-3663
+  - number: 408-455-5181
+    sms: true
+    label:
+      en: Text FOOD
+      es: Envíe FOOD
+websites:
+  - "https://shfb.org/get-food"
+hours:
+  en: "Mon–Fri 8:00 AM–5:00 PM"
+  es: "Lunes a viernes, 8:00 a. m. a 5:00 p. m."
+languages:
+  - en
+  - es
+  - vi
+  - yue
+  - cmn
+  - tl
+tags:
+  - text-line
+  - free
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 11
+updated: '2026-12-11'

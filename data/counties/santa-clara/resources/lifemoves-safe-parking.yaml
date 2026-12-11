@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: lifemoves-safe-parking
+name:
+  en: LifeMoves Safe Parking (Palo Alto & Mountain View)
+  es: LifeMoves Estacionamiento Seguro (Palo Alto y Mountain View)
+categories:
+  - safe-parking
+summary:
+  en: Safe, secure parking with case management and hygiene access.
+  es: Estacionamiento seguro con manejo de casos y acceso a higiene.
+eligibility:
+  en: Documentation required.
+  es: Se requiere documentación.
+phones:
+  - 650-685-5880
+websites:
+  - "https://lifemoves.org"
+tags:
+  - unhoused
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 4
+updated: '2026-12-11'

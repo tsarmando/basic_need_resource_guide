@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: smart-recovery
+name: SMART Recovery
+categories:
+  - recovery
+summary:
+  en: Support meetings for people working to overcome addictive behaviors and substance use.
+  es: Reuniones de apoyo para personas que buscan superar conductas adictivas y el consumo de sustancias.
+websites:
+  - "https://smartrecovery.org/"
+tags:
+  - free
+  - virtual
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 10
+updated: '2026-12-11'

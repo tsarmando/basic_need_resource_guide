@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: jdc-bar-association-sf
+name: Justice & Diversity Center of the Bar Association of San Francisco
+categories:
+  - immigration
+summary:
+  en: Court representation, removal proceedings, consultations, work permit applications, FOIA requests, and pro se motions before immigration court.
+  es: Representación ante tribunales, procedimientos de deportación, consultas, permisos de trabajo, solicitudes FOIA y mociones de personas que se representan a sí mismas.
+phones:
+  - 415-982-1600
+websites:
+  - "https://sfbar.org"
+locations:
+  - address: 50 Fremont St, Suite 1700, San Francisco, CA
+    geo: { lat: 37.790511, lng: -122.397243, precision: address }
+tags:
+  - out-of-county
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 17
+updated: '2026-12-11'

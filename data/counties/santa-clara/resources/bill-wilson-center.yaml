@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: bill-wilson-center
+name: Bill Wilson Center
+categories:
+  - housing
+  - basic-needs
+summary:
+  en: Respite and shelter for youth under 25. The Drop-In Center serves unhoused youth ages 18–24.
+  es: Alojamiento temporal y refugio para jóvenes menores de 25 años. El centro sin cita atiende a jóvenes de 18 a 24 años sin vivienda.
+phones:
+  - 408-925-0231
+websites:
+  - "https://www.billwilsoncenter.org/"
+locations:
+  - address: 693 S 2nd St, San Jose, CA 95112
+    geo: { lat: 37.32616, lng: -121.882132, precision: address }
+tags:
+  - youth
+  - unhoused
+  - walk-in
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 3
+    - 13
+updated: '2026-12-11'

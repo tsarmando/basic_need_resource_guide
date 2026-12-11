@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: law-foundation-silicon-valley
+name: Law Foundation of Silicon Valley
+categories:
+  - legal
+  - immigration
+summary:
+  en: Legal services including Special Immigrant Juvenile Status and USCIS filings.
+  es: Servicios legales, incluido el Estatus Especial de Inmigrante Juvenil (SIJS) y trámites ante USCIS.
+phones:
+  - 408-293-4790
+websites:
+  - "https://www.lawfoundation.org/"
+locations:
+  - address: 4 N 2nd St, Suite 1300, San Jose, CA
+    geo: { lat: 37.337573, lng: -121.889784, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 14
+    - 17
+updated: '2026-12-11'

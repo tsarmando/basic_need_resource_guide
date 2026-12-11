@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: lgbtq-national-hotline
+name:
+  en: LGBTQ National Hotline
+  es: Línea Nacional de Apoyo LGBTQ+
+categories:
+  - crisis
+  - lgbtq
+summary:
+  en: Peer support for LGBTQ+ people of all ages.
+  es: Apoyo entre pares para personas LGBTQ+ de todas las edades.
+phones:
+  - 1-888-843-4564
+websites:
+  - "https://lgbthotline.org/"
+hours:
+  en: "Mon–Fri 1:00 PM–9:00 PM; Sat 9:00 AM–2:00 PM"
+  es: "Lunes a viernes, 1:00 p. m. a 9:00 p. m.; sábados, 9:00 a. m. a 2:00 p. m."
+tags:
+  - lgbtq
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'

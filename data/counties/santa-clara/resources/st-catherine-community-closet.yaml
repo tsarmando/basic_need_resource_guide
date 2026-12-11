@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: st-catherine-community-closet
+name:
+  en: St. Catherine's Community Closet & Reach Out Food Pantry
+  es: Ropero Comunitario de St. Catherine y Despensa Reach Out
+categories:
+  - basic-needs
+  - food
+summary:
+  en: Clothing pantry serving Morgan Hill, plus the Reach Out Food Pantry.
+  es: Ropero comunitario para residentes de Morgan Hill y la despensa de alimentos Reach Out.
+phones:
+  - 408-779-3959
+locations:
+  - address: 17400 Peak Ave, Morgan Hill, CA
+    geo: { lat: 37.125187, lng: -121.660223, precision: address }
+hours:
+  en: "Food pantry: Mon–Sat 1:00–2:30 PM (closed Sunday)"
+  es: "Despensa: lunes a sábado, 1:00 a 2:30 p. m. (cerrada los domingos)"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 13
+updated: '2026-12-11'

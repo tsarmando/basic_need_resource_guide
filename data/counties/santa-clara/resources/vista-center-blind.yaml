@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: vista-center-blind
+name:
+  en: Vista Center for the Blind and Visually Impaired
+  es: Vista Center para Personas Ciegas y con Discapacidad Visual
+categories:
+  - transportation
+  - seniors
+summary:
+  en: "VTA MAP partner: free transit passes, paratransit fares, and gas vouchers for low-income people with vision loss."
+  es: "Socio de VTA MAP: pases gratuitos, tarifas de paratránsito y vales de gasolina para personas de bajos ingresos con pérdida de visión."
+phones:
+  - 408-295-4016
+websites:
+  - "https://vistacenter.org/"
+locations:
+  - address: 101 N Bascom Ave, San Jose, CA 95128
+    geo: { lat: 37.325698, lng: -121.934105, precision: address }
+tags:
+  - disabilities
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 21
+updated: '2026-12-11'

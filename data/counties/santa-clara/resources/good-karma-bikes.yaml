@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: good-karma-bikes
+name: Good Karma Bikes
+categories:
+  - basic-needs
+  - transportation
+summary:
+  en: Free bikes and repairs.
+  es: Bicicletas y reparaciones gratuitas.
+phones:
+  - 408-291-0501
+websites:
+  - "https://www.goodkarmabikes.org/"
+locations:
+  - address: 82 S Montgomery St, San Jose, CA 95110
+    geo: { lat: 37.32953, lng: -121.900816, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 14
+updated: '2026-12-11'

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: project-lifesaver
+name: Project Lifesaver International
+categories:
+  - seniors
+summary:
+  en: Radio-frequency tracking bracelets and location help for people prone to wandering.
+  es: Pulseras de rastreo por radiofrecuencia y ayuda para localizar a personas con tendencia a deambular.
+phones:
+  - number: 1-877-580-5433
+    label:
+      en: 1-877-580-LIFE
+      es: 1-877-580-LIFE
+emails:
+  - pballance@projectlifesaver.org
+websites:
+  - "https://projectlifesaver.org"
+tags:
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 22
+updated: '2026-12-11'

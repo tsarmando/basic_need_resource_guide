@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: cair-bay-area
+name:
+  en: Council on American-Islamic Relations (CAIR), Bay Area
+  es: Consejo de Relaciones Estadounidenses-Islámicas (CAIR), Bay Area
+categories:
+  - immigration
+summary:
+  en: Asylum, DACA, citizenship, court representation, T and U visas, removal hearings, VAWA petitions, TPS, and asylum interview representation.
+  es: Asilo, DACA, ciudadanía, representación judicial, visas T y U, audiencias de deportación, peticiones VAWA, TPS y representación en entrevistas de asilo.
+phones:
+  - 408-986-9874
+websites:
+  - "https://ca.cair.com"
+locations:
+  - address: 3350 Scott Blvd, Bldg 48, Santa Clara, CA
+    geo: { lat: 37.379715, lng: -121.985039, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 16
+updated: '2026-12-11'

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: rapid-response-network
+name:
+  en: Rapid Response Network
+  es: Red de Respuesta Rápida
+categories:
+  - immigration
+  - crisis
+summary:
+  en: "24/7 hotline for immigration emergencies: urgent legal consultations, immediate dispatch of a trained rapid responder when ICE is present in the community, accompaniment for affected families, and legal referrals."
+  es: "Línea de emergencia 24/7 para emergencias migratorias: consultas legales urgentes, envío inmediato de personal capacitado cuando ICE está presente en la comunidad, acompañamiento a familias afectadas y referencias legales."
+phones:
+  - 408-290-1144
+tags:
+  - 24-7
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 18
+updated: '2026-12-11'

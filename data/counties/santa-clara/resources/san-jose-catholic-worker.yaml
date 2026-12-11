@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: san-jose-catholic-worker
+name: San Jose Catholic Worker / Casa de Clara
+categories:
+  - food
+  - basic-needs
+summary:
+  en: Neighborhood food distribution in downtown San Jose and free mobile showers.
+  es: Distribución de alimentos en vecindarios del centro de San José y duchas móviles gratuitas.
+phones:
+  - 408-297-8330
+websites:
+  - "https://sjcw.org"
+locations:
+  - address: 318 N 6th St, San Jose, CA 95112
+    geo: { lat: 37.343652, lng: -121.888559, precision: address }
+hours:
+  en: "Mobile showers: Mon – Corie Ct; Wed – Columbus Park; Sun – Tully Library"
+  es: "Duchas móviles: lunes – Corie Ct; miércoles – Columbus Park; domingos – Tully Library"
+tags:
+  - free
+  - unhoused
+  - mobile
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 13
+updated: '2026-12-11'

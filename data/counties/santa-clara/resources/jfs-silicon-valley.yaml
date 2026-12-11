@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: jfs-silicon-valley
+name: Jewish Family Services Silicon Valley
+categories:
+  - immigration
+  - housing
+summary:
+  en: Refugee resettlement, acculturation, temporary/permanent housing, career counseling, medical and mental health services, and school enrollment.
+  es: Reasentamiento de refugiados, adaptación cultural, vivienda temporal o permanente, orientación laboral, servicios médicos y de salud mental, e inscripción escolar.
+phones:
+  - 408-556-0600
+websites:
+  - "https://jfssv.org"
+mailing_address: P.O. Box 320490, Los Gatos, CA
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 17
+updated: '2026-12-11'

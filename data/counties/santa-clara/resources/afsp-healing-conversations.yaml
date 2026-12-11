@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: afsp-healing-conversations
+name:
+  en: AFSP – Healing Conversations
+  es: AFSP – Healing Conversations
+categories:
+  - grief
+summary:
+  en: American Foundation for Suicide Prevention peer support and resources for suicide loss survivors, in person and online.
+  es: Apoyo entre pares y recursos de la Fundación Americana para la Prevención del Suicidio para sobrevivientes de pérdida por suicidio, presencial y en línea.
+emails:
+  - survivingsuicideloss@afsp.org
+websites:
+  - "https://afsp.org/ive-lost-someone"
+tags:
+  - national
+  - virtual
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 8
+updated: '2026-12-11'

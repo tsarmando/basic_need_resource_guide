@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: river-of-life-food-pantry
+name: River of Life Foundation Food Pantry
+categories:
+  - food
+summary:
+  en: Supplemental fresh produce and emergency groceries.
+  es: Frutas y verduras frescas adicionales y alimentos de emergencia.
+locations:
+  - address: 1177 Laurelwood Rd, Santa Clara, CA 95054
+    geo: { lat: 37.380231, lng: -121.952992, precision: address }
+hours:
+  en: "Tue & Thu 10:00 AM–1:00 PM; Fri 2:00–4:00 PM (drive-thru)"
+  es: "Martes y jueves, 10:00 a. m. a 1:00 p. m.; viernes, 2:00 a 4:00 p. m. (desde el automóvil)"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 12
+updated: '2026-12-11'

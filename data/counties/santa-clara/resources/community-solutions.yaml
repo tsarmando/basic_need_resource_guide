@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: community-solutions
+name: Community Solutions
+categories:
+  - domestic-violence
+  - basic-needs
+  - food
+summary:
+  en: Domestic violence hotline. Also emergency food, household supplies, clothing vouchers, and crisis case management in South and North County.
+  es: Línea de violencia doméstica. También alimentos de emergencia, artículos para el hogar, vales para ropa y manejo de casos en crisis en el sur y norte del condado.
+phones:
+  - number: 877-363-7238
+    label:
+      en: Hotline
+      es: Línea de ayuda
+  - number: 408-842-7138
+    label:
+      en: Basic needs
+      es: Necesidades básicas
+websites:
+  - "https://www.communitysolutions.org/"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 4
+    - 14
+updated: '2026-12-11'

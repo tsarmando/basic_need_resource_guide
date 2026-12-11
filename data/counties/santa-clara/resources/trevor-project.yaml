@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: trevor-project
+name: The Trevor Project
+categories:
+  - crisis
+  - lgbtq
+summary:
+  en: Crisis and suicide intervention for LGBTQ+ young people. Call, text START to 678-678, or chat online.
+  es: Intervención en crisis y prevención del suicidio para personas LGBTQ+. Llame, envíe START al 678-678 o use el chat.
+phones:
+  - 1-866-488-7386
+  - number: 678-678
+    sms: true
+    label:
+      en: Text START
+      es: Envíe START
+websites:
+  - "https://www.thetrevorproject.org/"
+tags:
+  - 24-7
+  - lgbtq
+  - youth
+  - text-line
+  - chat
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'

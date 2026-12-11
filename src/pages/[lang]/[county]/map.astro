@@ -1,0 +1,120 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { counties, getCategory, resourcesIn, tx } from "../../../lib/data";
+import { langUrl, uiLocales, url, useT } from "../../../lib/i18n";
+import { MAP_TILES } from "../../../site.config";
+
+export function getStaticPaths() {
+  return uiLocales.flatMap((l) => counties.map((c) => ({ params: { lang: l.code, county: c.id }, props: { county: c } })));
+}
+const { lang } = Astro.params as { lang: string };
+const { county } = Astro.props;
+const t = useT(lang);
+const features = resourcesIn(county.id).flatMap((r) =>
+  r.locations.filter((l) => l.geo && l.geo.precision !== "city").map((l) => ({
+    type: "Feature",
+    geometry: { type: "Point", coordinates: [l.geo!.lng, l.geo!.lat] },
+    properties: {
+      id: r.id, name: tx(r.name, lang).text, place: l.name ? tx(l.name, lang).text : "", address: l.address,
+      color: getCategory(r.categories[0])?.color ?? "#555", phone: (l.phone ?? r.phones[0])?.number ?? "", tel: (l.phone ?? r.phones[0])?.tel ?? "",
+      href: langUrl(lang, `${county.id}/r/${r.id}/`),
+    },
+  })),
+);
+const cfg = {
+  tiles: MAP_TILES ? (MAP_TILES.startsWith("http") ? MAP_TILES : url(MAP_TILES)) : "",
+  assets: url("map/"), center: county.center, zoom: county.zoom ?? 9, bbox: county.bbox, lang,
+};
+const ids = [...new Set(features.map((f) => f.properties.id))];
+---
+<Base lang={lang} county={county} title={`${t("map.title")} · ${tx(county.name, lang).text}`} noindex>
+  <h1>{t("map.title")} · {tx(county.name, lang).text}</h1>
+  <div id="map" class="map" data-cfg={JSON.stringify(cfg)} data-geojson={JSON.stringify({ type: "FeatureCollection", features })}>
+    {!cfg.tiles && (
+      <div id="consent">
+        <p style="max-width:40ch">{t("map.consent")}</p>
+        <button class="btn btn-call" id="loadmap" type="button">{t("map.load")}</button>
+      </div>
+    )}
+  </div>
+  <p class="meta">{t("map.approxNote")}</p>
+  <h2>{t("map.list")}</h2>
+  <ul>
+    {ids.map((id) => { const f = features.find((x) => x.properties.id === id)!; return <li><a href={f.properties.href}>{f.properties.name}</a></li>; })}
+  </ul>
+</Base>
+
+<style is:global>
+  @import "maplibre-gl/dist/maplibre-gl.css";
+  .maplibregl-popup-content { color: #111; font: inherit; }
+</style>
+
+<script>
+  // Vite bundles MapLibre's web worker (and its imports) and gives us its URL.
+  import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
+  const el = document.getElementById("map")!;
+  const cfg = JSON.parse(el.dataset.cfg!);
+  const geojson = JSON.parse(el.dataset.geojson!);
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+
+  async function load() {
+    const mod: any = await import("maplibre-gl");
+    const maplibregl = mod.default ?? mod;
+    maplibregl.setWorkerUrl(workerUrl);
+    let style: any;
+    if (cfg.tiles) {
+      // Self-hosted Protomaps vector tiles: no third-party requests at all.
+      const { Protocol } = await import("pmtiles");
+      const { layers, namedFlavor } = await import("@protomaps/basemaps");
+      const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+      maplibregl.addProtocol("pmtiles", new Protocol().tile);
+      style = {
+        version: 8,
+        glyphs: cfg.assets + "fonts/{fontstack}/{range}.pbf",
+        sprite: new URL(cfg.assets + "sprites/" + (dark ? "dark" : "light"), location.href).href,
+        sources: { protomaps: { type: "vector", url: "pmtiles://" + new URL(cfg.tiles, location.href).href, attribution: "© OpenStreetMap contributors" } },
+        layers: layers("protomaps", namedFlavor(dark ? "dark" : "light"), { lang: cfg.lang }),
+      };
+    } else {
+      style = {
+        version: 8,
+        sources: { osm: { type: "raster", tiles: ["https://tile.openstreetmap.org/{z}/{x}/{y}.png"], tileSize: 256, maxzoom: 19, attribution: "© OpenStreetMap contributors" } },
+        layers: [{ id: "osm", type: "raster", source: "osm" }],
+      };
+    }
+    el.innerHTML = "";
+    el.classList.add("loaded");
+    const map = new maplibregl.Map({ container: el, style, center: cfg.center, zoom: cfg.zoom, maxBounds: undefined, attributionControl: { compact: true } });
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }));
+    // Geolocation runs on the device only; it just recenters the map.
+    map.addControl(new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: false } }));
+    map.on("load", () => {
+      map.addSource("res", { type: "geojson", data: geojson, cluster: true, clusterRadius: 40, clusterMaxZoom: 13 });
+      map.addLayer({ id: "clusters", type: "circle", source: "res", filter: ["has", "point_count"],
+        paint: { "circle-color": "#b71c1c", "circle-radius": ["step", ["get", "point_count"], 14, 10, 18, 30, 24], "circle-stroke-width": 2, "circle-stroke-color": "#fff" } });
+      // Text needs glyphs, which only the self-hosted style provides.
+      if (cfg.tiles) map.addLayer({ id: "count", type: "symbol", source: "res", filter: ["has", "point_count"],
+        layout: { "text-field": ["get", "point_count_abbreviated"], "text-size": 12, "text-font": ["Noto Sans Medium"] },
+        paint: { "text-color": "#fff" } });
+      map.addLayer({ id: "pts", type: "circle", source: "res", filter: ["!", ["has", "point_count"]],
+        paint: { "circle-color": ["get", "color"], "circle-radius": 8, "circle-stroke-width": 2, "circle-stroke-color": "#fff" } });
+      map.on("click", "clusters", async (e: any) => {
+        const f = e.features![0] as any;
+        const z = await (map.getSource("res") as any).getClusterExpansionZoom(f.properties.cluster_id);
+        map.easeTo({ center: f.geometry.coordinates, zoom: z });
+      });
+      map.on("click", "pts", (e: any) => {
+        const f = e.features![0] as any, p = f.properties;
+        new maplibregl.Popup().setLngLat(f.geometry.coordinates).setHTML(
+          `<strong><a href="${p.href}">${esc(p.name)}</a></strong>${p.place ? `<br>${esc(p.place)}` : ""}<br>${esc(p.address)}` +
+          (p.tel ? `<br><a href="tel:${p.tel}">${esc(p.phone)}</a>` : "")).addTo(map);
+      });
+      for (const l of ["clusters", "pts"]) {
+        map.on("mouseenter", l, () => (map.getCanvas().style.cursor = "pointer"));
+        map.on("mouseleave", l, () => (map.getCanvas().style.cursor = ""));
+      }
+    });
+  }
+  if (cfg.tiles) load();
+  else document.getElementById("loadmap")?.addEventListener("click", load);
+</script>

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: cityteam-san-jose
+name: CityTeam San Jose
+categories:
+  - housing
+  - recovery
+summary:
+  en: Shelter, meals, and addiction recovery support.
+  es: Refugio, comidas y apoyo para la recuperación de adicciones.
+phones:
+  - 408-288-2153
+  - 408-288-2185
+locations:
+  - address: 1174 Old Bayshore Hwy, San Jose, CA 95112
+    geo: { lat: 37.364342, lng: -121.896039, precision: address }
+tags:
+  - unhoused
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 3
+    - 10
+updated: '2026-12-11'
+review_note: Source writes the second number as '2185' (assumed 408-288-2185).

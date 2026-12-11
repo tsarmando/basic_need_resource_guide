@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: silicon-valley-bicycle-exchange
+name: Silicon Valley Bicycle Exchange
+categories:
+  - basic-needs
+  - transportation
+summary:
+  en: Free bikes and repairs.
+  es: Bicicletas y reparaciones gratuitas.
+phones:
+  - 650-691-5989
+websites:
+  - "https://bikex.org/"
+locations:
+  - address: 3961 E Bayshore Rd, Palo Alto, CA 94303
+    geo: { lat: 37.430541, lng: -122.102802, precision: address }
+hours:
+  en: "Mon, Wed, Fri 11:00 AM–5:30 PM"
+  es: "Lunes, miércoles y viernes, 11:00 a. m. a 5:30 p. m."
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 14
+updated: '2026-12-11'

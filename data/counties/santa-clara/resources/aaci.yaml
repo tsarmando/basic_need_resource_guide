@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: aaci
+name: AACI
+categories:
+  - domestic-violence
+summary:
+  en: Domestic violence support with a safe online chat at safechatsv.org.
+  es: Apoyo para violencia doméstica con chat seguro en safechatsv.org.
+phones:
+  - 408-975-2739
+websites:
+  - "https://www.aaci.org/"
+  - "https://safechatsv.org"
+tags:
+  - chat
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 4
+updated: '2026-12-11'

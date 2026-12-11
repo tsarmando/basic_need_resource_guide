@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: hilarity-for-charity-respite-grants
+name:
+  en: Hilarity for Charity – Caregiver Respite Grants
+  es: Hilarity for Charity – Subvenciones de Descanso para Cuidadores
+categories:
+  - seniors
+summary:
+  en: Non-cash grants covering 100 hours of in-home care or 24 days of adult day care (within 3 months) for unpaid caregivers of people with Alzheimer's or related dementias living at home. Open to U.S. and Canadian residents facing financial or emotional hardship.
+  es: "Ayuda en servicios (no efectivo): 100 horas de cuidado a domicilio o 24 días en un centro de día (en 3 meses) para cuidadores no remunerados de personas con Alzheimer u otras demencias que viven en casa. Para residentes de EE. UU. y Canadá con dificultades económicas o emocionales."
+emails:
+  - info@wearehfc.org
+websites:
+  - "https://wearehfc.org/care-grants/"
+tags:
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 22
+updated: '2026-12-11'

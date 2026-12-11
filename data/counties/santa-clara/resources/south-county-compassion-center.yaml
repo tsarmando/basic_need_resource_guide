@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: south-county-compassion-center
+name: South County Compassion Center
+categories:
+  - basic-needs
+  - safe-parking
+  - food
+summary:
+  en: Showers, laundry, hygiene kits, clothing, mobile outreach, safe parking, and lunch.
+  es: Duchas, lavandería, kits de higiene, ropa, servicios móviles, estacionamiento seguro y almuerzo.
+phones:
+  - 408-763-7120
+locations:
+  - address: Gilroy, CA
+    geo: { lat: 37.006508, lng: -121.563172, precision: city }
+tags:
+  - unhoused
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 14
+updated: '2026-12-11'

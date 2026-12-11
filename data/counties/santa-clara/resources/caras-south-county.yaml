@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: caras-south-county
+name:
+  en: Community Agency for Resources, Advocacy and Services (CARAS)
+  es: Agencia Comunitaria de Recursos, Defensa y Servicios (CARAS)
+categories:
+  - immigration
+summary:
+  en: DACA renewals, advance parole, driver's licenses, Know Your Rights education, and the Rapid Response Network.
+  es: Renovaciones de DACA, permisos de viaje (Advance Parole), licencias de conducir, educación sobre derechos de los inmigrantes y la Red de Respuesta Rápida.
+phones:
+  - 408-847-4978
+websites:
+  - "https://caras-southcounty.org"
+locations:
+  - address: 381-B 1st St, Gilroy, CA
+    geo: { lat: 37.013464, lng: -121.583504, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 16
+updated: '2026-12-11'

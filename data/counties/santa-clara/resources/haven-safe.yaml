@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: haven-safe
+name: Haven Safe
+categories:
+  - housing
+  - emergency-assistance
+summary:
+  en: Prevents homelessness by connecting households in crisis with financial aid, legal help, and emergency job resources.
+  es: Ayuda a prevenir la pérdida de vivienda conectando a familias en crisis con asistencia financiera, apoyo legal y recursos de empleo de emergencia.
+phones:
+  - 650-674-2836
+emails:
+  - info@havensafe.org
+hours:
+  en: "Mon–Fri 9:00 AM–5:00 PM"
+  es: "Lunes a viernes, 9:00 a. m. a 5:00 p. m."
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 3
+updated: '2026-12-11'

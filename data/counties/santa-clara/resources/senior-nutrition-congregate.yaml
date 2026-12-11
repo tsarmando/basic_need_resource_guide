@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: senior-nutrition-congregate
+name:
+  en: Senior Nutrition Program – Dine-In Meals
+  es: Programa de Nutrición para Adultos Mayores – Comidas Comunitarias
+categories:
+  - food
+  - seniors
+summary:
+  en: Hot lunches at senior centers and community sites across the county. $3.00 suggested voluntary contribution; no one is turned away.
+  es: Almuerzos calientes en centros para adultos mayores y sitios comunitarios del condado. Contribución voluntaria sugerida de $3.00; no se niega el servicio a nadie.
+eligibility:
+  en: Adults 60+.
+  es: Adultos de 60 años o más.
+phones:
+  - 408-755-7680
+emails:
+  - snp@ssa.sccgov.org
+tags:
+  - seniors
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 13
+updated: '2026-12-11'

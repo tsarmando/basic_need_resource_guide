@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: birchbark-pet-loss
+name:
+  en: BirchBark Foundation – Pet Loss Support
+  es: BirchBark Foundation – Apoyo por Pérdida de Mascota
+categories:
+  - pets
+  - grief
+summary:
+  en: Pet loss support.
+  es: Apoyo por la pérdida de una mascota.
+websites:
+  - "https://www.birchbarkfoundation.org/griefsupport"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 19
+updated: '2026-12-11'

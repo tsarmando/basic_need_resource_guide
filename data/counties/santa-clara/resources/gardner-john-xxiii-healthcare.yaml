@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: gardner-john-xxiii-healthcare
+name: Catholic Charities John XXIII Gardner Healthcare Center
+categories:
+  - health
+  - seniors
+summary:
+  en: Health care services at the John XXIII Multi-Service Center.
+  es: Servicios de salud en el Centro Multiservicios John XXIII.
+phones:
+  - 408-457-6600
+emails:
+  - CSM@ccscc.org
+locations:
+  - address: 195 E San Fernando St, San Jose, CA 95112
+    geo: { lat: 37.336485, lng: -121.88536, precision: address }
+hours:
+  en: "Mon–Thu 8:00 AM–12:00 PM"
+  es: "Lunes a jueves, 8:00 a. m. a 12:00 p. m."
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 6
+updated: '2026-12-11'

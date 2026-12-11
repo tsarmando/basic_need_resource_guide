@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: salvation-army-san-jose
+name: Salvation Army (San Jose / Emmanuel House)
+categories:
+  - food
+  - emergency-assistance
+summary:
+  en: Hot meals site at Emmanuel House. Emergency Assistance Network agency for its ZIP codes.
+  es: Lugar de comidas calientes en Emmanuel House. Agencia de la Red de Asistencia de Emergencia para sus códigos postales.
+phones:
+  - 408-282-1165
+locations:
+  - name: Emmanuel House
+    address: 405 N 4th St, San Jose, CA 95112
+    geo: { lat: 37.344071, lng: -121.892706, precision: address }
+  - address: 359 N 4th St, San Jose, CA 95112
+    geo: { lat: 37.34326, lng: -121.891912, precision: address }
+service_area:
+  zips:
+    - "95013"
+    - "95037"
+    - "95112"
+    - "95119"
+    - "95121"
+    - "95122"
+    - "95127"
+    - "95132"
+    - "95135"
+    - "95137"
+    - "95138"
+    - "95139"
+    - "95141"
+    - "95148"
+  note:
+    en: 95112 north of Santa Clara St. only
+    es: 95112 solo al norte de Santa Clara St.
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 12
+    - 23
+updated: '2026-12-11'

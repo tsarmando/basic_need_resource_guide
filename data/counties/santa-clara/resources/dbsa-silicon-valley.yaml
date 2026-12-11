@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: dbsa-silicon-valley
+name: DBSA Silicon Valley
+categories:
+  - mental-health
+summary:
+  en: Virtual support and mental health groups (Depression and Bipolar Support Alliance).
+  es: Grupos virtuales de apoyo y salud mental (Depression and Bipolar Support Alliance).
+emails:
+  - info@dbsasiliconvalley.org
+tags:
+  - virtual
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 8
+updated: '2026-12-11'

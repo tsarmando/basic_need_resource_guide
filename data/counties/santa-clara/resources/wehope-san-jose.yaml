@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: wehope-san-jose
+name: WeHOPE San Jose
+categories:
+  - safe-parking
+  - basic-needs
+summary:
+  en: Safe parking with showers and laundry. Shower and laundry schedules change every month — check the website.
+  es: Estacionamiento seguro con duchas y lavandería. Los horarios cambian cada mes; consulte el sitio web.
+phones:
+  - 408-780-9134
+websites:
+  - "https://wehope.org/"
+tags:
+  - unhoused
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 4
+updated: '2026-12-11'

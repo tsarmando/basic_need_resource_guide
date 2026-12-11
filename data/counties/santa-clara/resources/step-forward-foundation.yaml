@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: step-forward-foundation
+name: Step Forward Foundation
+categories:
+  - immigration
+  - legal
+summary:
+  en: Family law, employment law, hate crimes, asylum, DACA, green card renewal, SIJS, T and U visas, VAWA, and cancellation of removal.
+  es: Derecho familiar, derecho laboral, delitos de odio, asilo, DACA, renovación de tarjeta de residencia, SIJS, visas T y U, VAWA y cancelación de deportación.
+phones:
+  - 408-915-8698
+websites:
+  - "https://stepfwd.org"
+mailing_address: P.O. Box 123, Morgan Hill, CA
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 18
+updated: '2026-12-11'

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: svaca-cares
+name: SVACA CARES
+categories:
+  - pets
+summary:
+  en: "Affordable vet services for residents facing financial hardship: spay/neuter, rabies vaccines, microchips, and end-of-life services."
+  es: "Servicios veterinarios económicos para residentes con dificultades financieras: esterilización, vacuna contra la rabia, microchips y servicios al final de la vida."
+phones:
+  - 408-764-0344
+websites:
+  - "https://www.svaca.com/services/svaca-cares-low-cost-services"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 19
+updated: '2026-12-11'

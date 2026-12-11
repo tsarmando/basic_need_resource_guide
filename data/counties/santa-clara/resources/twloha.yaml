@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: twloha
+name: To Write Love on Her Arms
+categories:
+  - mental-health
+summary:
+  en: Nonprofit offering hope and help for people facing depression, addiction, self-injury, and suicide. Online mental health toolkit.
+  es: Organización sin fines de lucro que brinda esperanza y ayuda a personas con depresión, adicciones, autolesiones y pensamientos suicidas. Guía de salud mental en línea.
+websites:
+  - "https://twloha.com/mental-health-toolkit/"
+tags:
+  - national
+  - virtual
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 8
+updated: '2026-12-11'

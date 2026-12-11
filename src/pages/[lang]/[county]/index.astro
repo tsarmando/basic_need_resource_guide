@@ -1,0 +1,86 @@
+---
+import Base from "../../../layouts/Base.astro";
+import T from "../../../components/T.astro";
+import PhoneLink from "../../../components/PhoneLink.astro";
+import { categoriesIn, counties, getCategory, resourcesFor, resourcesIn, tx } from "../../../lib/data";
+import { langUrl, uiLocales, useT } from "../../../lib/i18n";
+
+export function getStaticPaths() {
+  return uiLocales.flatMap((l) => counties.map((c) => ({ params: { lang: l.code, county: c.id }, props: { county: c } })));
+}
+const { lang } = Astro.params as { lang: string };
+const { county } = Astro.props;
+const t = useT(lang);
+const cats = categoriesIn(county.id);
+const top = cats.filter((c) => !c.parent);
+// Small index for the ZIP finder (runs in the browser; nothing is sent anywhere).
+const zipIndex = resourcesIn(county.id).map((r) => ({
+  id: r.id, name: tx(r.name, lang).text,
+  serves: r.service_area?.zips ?? [], at: [...new Set(r.locations.map((l) => l.zip).filter(Boolean))],
+}));
+---
+<Base lang={lang} county={county} title={tx(county.name, lang).text}>
+  <h1>{tx(county.name, lang).text}</h1>
+  {county.intro && <T as="p" class="lead" text={county.intro} lang={lang} />}
+  {county.disclaimer && <div class="notice"><h2>{t("county.disclaimer")}</h2><T as="p" text={county.disclaimer} lang={lang} /></div>}
+
+  <h2 id="categories">{t("county.categories")}</h2>
+  <div class="grid">
+    {top.map((c) => {
+      const subs = cats.filter((s) => s.parent === c.id);
+      return (
+        <a class="cat-tile" style={`--c:${c.color}`} href={langUrl(lang, `${county.id}/${c.id}/`)}>
+          <h3>{tx(c.name, lang).text}</h3>
+          <p>{tx(c.description, lang).text}</p>
+          <p class="count">{t("category.count", { n: resourcesFor(county.id, c.id).length })}{subs.length > 0 && ` · ${subs.map((s) => tx(s.name, lang).text).join(", ")}`}</p>
+        </a>
+      );
+    })}
+  </div>
+
+  {county.notices.map((n) => (
+    <section class:list={["notice", n.level]}>
+      {n.title && <h2><T text={n.title} lang={lang} /></h2>}
+      <T as="p" text={n.text} lang={lang} />
+    </section>
+  ))}
+
+  <section>
+    <h2 id="zip-finder">{t("county.zip.title")}</h2>
+    <p>{t("county.zip.help")}</p>
+    <form class="zipform" id="zipform">
+      <label>{t("county.zip.label")}<br /><input id="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" autocomplete="postal-code" required /></label>
+      <button class="btn btn-call">{t("county.zip.button")}</button>
+    </form>
+    <div id="zipout" aria-live="polite"></div>
+  </section>
+
+  {county.quick_reference.length > 0 && (
+    <section>
+      <h2 id="quick">{t("county.quickRef")}</h2>
+      <table class="qr">
+        <tbody>
+          {county.quick_reference.map((q) => { const c = getCategory(q.category)!; return (
+            <tr>
+              <th scope="row"><a href={langUrl(lang, `${county.id}/${c.parent ?? c.id}/`)}>{tx(c.name, lang).text}</a></th>
+              <td>{q.numbers.map((p) => <div><PhoneLink phone={p} lang={lang} /></div>)}</td>
+            </tr>
+          ); })}
+        </tbody>
+      </table>
+    </section>
+  )}
+
+  <script is:inline define:vars={{ zipIndex, base: langUrl(lang, `${county.id}/r/`), L: { serves: t("county.zip.serves"), nearby: t("county.zip.nearby"), none: t("county.zip.none") } }}>
+    const form = document.getElementById("zipform"), out = document.getElementById("zipout");
+    const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    const list = (title, items) => items.length ? `<h3>${title}</h3><ul>${items.map((r) => `<li><a href="${base}${r.id}/">${esc(r.name)}</a></li>`).join("")}</ul>` : "";
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const z = document.getElementById("zip").value.trim();
+      const serves = zipIndex.filter((r) => r.serves.includes(z));
+      const at = zipIndex.filter((r) => r.at.includes(z) && !serves.includes(r));
+      out.innerHTML = list(L.serves, serves) + list(L.nearby, at) || `<p>${L.none}</p>`;
+    });
+  </script>
+</Base>

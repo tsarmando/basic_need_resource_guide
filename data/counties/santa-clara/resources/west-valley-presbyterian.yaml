@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: west-valley-presbyterian
+name: West Valley Presbyterian Church
+categories:
+  - food
+summary:
+  en: Hot meals site.
+  es: Lugar que ofrece comidas calientes.
+locations:
+  - address: 6191 Bollinger Rd, Cupertino, CA 95014
+    geo: { lat: 37.310778, lng: -122.012445, precision: address }
+hours:
+  en: "2nd Wed of the month 9:30–11:00 AM"
+  es: "Segundo miércoles del mes, 9:30 a 11:00 a. m."
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 12
+updated: '2026-12-11'

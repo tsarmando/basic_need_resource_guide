@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: hospice-of-the-valley-grief
+name:
+  en: Hospice of the Valley – Center for Grief & Loss
+  es: Hospice of the Valley – Centro para el Duelo y la Pérdida
+categories:
+  - grief
+  - mental-health
+summary:
+  en: Grief counseling, community support groups (spousal loss, adult children grieving), workshops, and memorial services open to all. Also hosts an in-person Suicide Loss Support Group for adults.
+  es: Consejería de duelo, grupos de apoyo comunitarios (pérdida de cónyuge, hijos adultos en duelo), talleres y servicios conmemorativos abiertos a todos. También ofrece un grupo presencial para adultos en duelo por suicidio.
+phones:
+  - 408-559-5600
+  - number: 408-559-5614
+    label:
+      en: Suicide loss group
+      es: Grupo de pérdida por suicidio
+emails:
+  - info@hospicevalley.org
+websites:
+  - "https://hospicevalley.org"
+locations:
+  - address: 4850 Union Ave, San Jose, CA 95124
+    geo: { lat: 37.2489, lng: -121.930848, precision: address }
+  - address: 12930 Saratoga Ave, Suite A-2, Saratoga, CA 95070
+    geo: { lat: 37.284451, lng: -121.999605, precision: address }
+hours:
+  en: "Mon–Fri 9:00 AM–4:00 PM"
+  es: "Lunes a viernes, 9:00 a. m. a 4:00 p. m."
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 7
+    - 8
+updated: '2026-12-11'

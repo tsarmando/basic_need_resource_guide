@@ -1,0 +1,86 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: cityteam-meals
+name:
+  en: CityTeam Meals
+  es: Comidas de CityTeam
+categories:
+  - food
+  - basic-needs
+summary:
+  en: Daily breakfast and dinner, neighborhood meal programs, and essential needs (toiletries, hygiene kits, soap, oral care, and household cleaning supplies).
+  es: Desayuno y cena diarios, programas comunitarios de comidas y artículos básicos (aseo personal, kits de higiene, jabón, cuidado bucal y productos de limpieza).
+phones:
+  - 408-288-2153
+  - number: 408-232-5600
+    label:
+      en: Essential needs
+      es: Necesidades básicas
+emails:
+  - info@cityteam.org
+locations:
+  - name:
+      en: Central Headquarters & Shelter
+      es: Oficina Central y Refugio
+    address: 580 Charles St, San Jose, CA 95112
+    geo: { lat: 37.36502, lng: -121.896096, precision: address }
+    hours:
+      en: "Breakfast daily 9:15 AM (back door). Essential needs pickup."
+      es: "Desayuno todos los días 9:15 a. m. (puerta trasera). Entrega de artículos básicos."
+  - name:
+      en: Dining Hall
+      es: Comedor
+    address: 1174 Old Bayshore Hwy, San Jose, CA 95112
+    geo: { lat: 37.364342, lng: -121.896039, precision: address }
+    hours:
+      en: "Dinner daily 5:00 PM (cafeteria)"
+      es: "Cena todos los días 5:00 p. m. (cafetería)"
+  - name:
+      en: East San Jose
+      es: Este de San José
+    address: 625 S Sunset Ave, San Jose, CA 95116
+    geo: { lat: 37.347678, lng: -121.843766, precision: address }
+    hours:
+      en: "1st & 3rd Fri 4:00–5:00 PM"
+      es: "1.º y 3.er viernes, 4:00 a 5:00 p. m."
+  - name:
+      en: North San Jose
+      es: Norte de San José
+    address: 1297 N 13th St, San Jose, CA 95112
+    geo: { lat: 37.365082, lng: -121.895769, precision: address }
+    hours:
+      en: "1st & 3rd Sat 9:30–11:30 AM"
+      es: "1.º y 3.er sábado, 9:30 a 11:30 a. m."
+  - name:
+      en: South San Jose
+      es: Sur de San José
+    address: 801 Hellyer Ave, San Jose, CA 95111
+    geo: { lat: 37.28516, lng: -121.818209, precision: address }
+    hours:
+      en: "2nd & 4th Sat 10:00–11:30 AM"
+      es: "2.º y 4.º sábado, 10:00 a 11:30 a. m."
+  - name: Alum Rock
+    address: 218 Kirk Ave, San Jose, CA 95127
+    geo: { lat: 37.379211, lng: -121.826355, precision: address }
+    hours:
+      en: "1st & 3rd Thu 2:30–3:30 PM"
+      es: "1.º y 3.er jueves, 2:30 a 3:30 p. m."
+  - name: Cambrian
+    address: 5655 Gallup Dr, San Jose, CA 95118
+    geo: { lat: 37.248553, lng: -121.878487, precision: address }
+    hours:
+      en: "2nd & 4th Fri 4:00–5:00 PM"
+      es: "2.º y 4.º viernes, 4:00 a 5:00 p. m."
+  - name: Willow Glen
+    address: 1292 Minnesota Ave, San Jose, CA 95125
+    geo: { lat: 37.300799, lng: -121.905308, precision: address }
+    hours:
+      en: "2nd & 4th Tue 3:30–5:00 PM"
+      es: "2.º y 4.º martes, 3:30 a 5:00 p. m."
+tags:
+  - free
+  - unhoused
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 11
+updated: '2026-12-11'

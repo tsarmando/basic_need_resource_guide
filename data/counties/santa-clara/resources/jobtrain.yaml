@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: jobtrain
+name: JobTrain
+categories:
+  - employment
+summary:
+  en: Help with résumés, finding a job, and employment guidance. Email teamscc@jobtrainworks.org for an appointment.
+  es: Ayuda con el currículum, búsqueda de empleo y orientación laboral. Para una cita, escriba a teamscc@jobtrainworks.org.
+phones:
+  - 650-330-6429
+emails:
+  - teamscc@jobtrainworks.org
+websites:
+  - "https://www.jobtrainworks.org/"
+locations:
+  - address: 1200 O'Brien Dr, Menlo Park, CA 94025
+    geo: { lat: 37.476138, lng: -122.146921, precision: address }
+tags:
+  - appointment
+  - out-of-county
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 19
+updated: '2026-12-11'

@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: california-youth-crisis-line
+name:
+  en: Youth Crisis Line (ages 12–24)
+  es: Línea de Atención en Crisis para Jóvenes (12–24 años)
+categories:
+  - crisis
+summary:
+  en: 24/7 crisis line for youth ages 12 to 24.
+  es: Línea de crisis 24/7 para jóvenes de 12 a 24 años.
+phones:
+  - 1-800-843-5200
+websites:
+  - "https://calyouth.org/cycl/"
+tags:
+  - 24-7
+  - youth
+  - statewide
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: rebekah-childrens-services
+name: Rebekah Children's Services
+categories:
+  - mental-health
+  - food
+summary:
+  en: Children's mental health and educational resources, and a Second Harvest food distribution on the 4th Friday of each month.
+  es: Recursos de salud mental y educación para niños, y distribución de alimentos de Second Harvest el cuarto viernes de cada mes.
+phones:
+  - 408-846-2100
+locations:
+  - address: 290 Loof Ave, Gilroy, CA
+    geo: { lat: 37.006508, lng: -121.563172, precision: city }
+tags:
+  - youth
+  - families
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 14
+updated: '2026-12-11'

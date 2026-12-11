@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: disability-rights-california
+name: Disability Rights California
+categories:
+  - legal
+summary:
+  en: "Free legal help, information, and advocacy for people with disabilities: discrimination, health care access, public benefits, housing, education, employment, and support services."
+  es: "Asistencia legal gratuita, información y defensa para personas con discapacidades: discriminación, acceso a servicios médicos, beneficios públicos, vivienda, educación, empleo y servicios de apoyo."
+phones:
+  - 408-374-2470
+websites:
+  - "https://www.disabilityrightsca.org/"
+tags:
+  - disabilities
+  - free
+  - statewide
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 15
+updated: '2026-12-11'

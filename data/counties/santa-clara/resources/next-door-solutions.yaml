@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: next-door-solutions
+name: Next Door Solutions to Domestic Violence
+categories:
+  - domestic-violence
+summary:
+  en: 24/7 domestic violence hotline and services.
+  es: Línea de violencia doméstica 24/7 y servicios.
+phones:
+  - 408-279-2962
+websites:
+  - "https://www.nextdoorsolutions.org/"
+locations:
+  - address: 1400 Parkmoor Ave, Suite 120, San Jose, CA 95126
+    geo: { lat: 37.315906, lng: -121.912613, precision: address }
+tags:
+  - 24-7
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 4
+updated: '2026-12-11'

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: canhr
+name: California Advocates for Nursing Home Reform (CANHR)
+categories:
+  - legal
+  - seniors
+summary:
+  en: Information and advocacy for the rights of people in skilled nursing and assisted living facilities.
+  es: Información y defensa de los derechos de personas en centros de enfermería especializada y residencias de vida asistida.
+phones:
+  - 1-800-474-1116
+  - 415-974-5171
+websites:
+  - "https://canhr.org/"
+tags:
+  - seniors
+  - statewide
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 15
+updated: '2026-12-11'

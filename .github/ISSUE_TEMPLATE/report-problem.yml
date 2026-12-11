@@ -1,0 +1,28 @@
+name: "Report a problem with a listing / Reportar un problema"
+description: "Wrong phone number, closed program, changed hours… / Número incorrecto, programa cerrado, horario cambiado…"
+title: "[fix] "
+labels: ["correction", "needs-triage"]
+body:
+  - type: input
+    id: resource
+    attributes:
+      label: "Listing / Recurso"
+      description: "Filled in automatically when you use the link on the site. / Se llena automáticamente desde el sitio."
+  - type: dropdown
+    id: problem
+    attributes:
+      label: "What's wrong? / ¿Qué está mal?"
+      options:
+        - "Phone number doesn't work / El teléfono no funciona"
+        - "Address or hours changed / Cambió la dirección o el horario"
+        - "Program closed / El programa cerró"
+        - "Website broken / El sitio web no funciona"
+        - "Translation problem / Problema de traducción"
+        - "Other / Otro"
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes:
+      label: "Details / Detalles"
+      description: "What's the correct information, and how do you know? (e.g. called on 2026-12-01) / ¿Cuál es la información correcta y cómo lo sabe?"
+    validations: { required: true }

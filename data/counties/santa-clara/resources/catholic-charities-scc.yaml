@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: catholic-charities-scc
+name:
+  en: Catholic Charities of Santa Clara County
+  es: Caridades Católicas del Condado de Santa Clara
+categories:
+  - immigration
+  - transportation
+summary:
+  en: "Immigration consultations, family and fiancé petitions, DACA, TPS, U visas, citizenship, and refugee green card renewal/replacement. VTA MAP partner: free transit passes, paratransit fares, and gas vouchers for low-income residents."
+  es: "Consultas de inmigración, peticiones familiares y de prometido(a), DACA, TPS, visas U, ciudadanía y tarjetas de residencia para refugiados. Socio de VTA MAP: pases gratuitos, tarifas de paratránsito y vales de gasolina para residentes de bajos ingresos."
+phones:
+  - 408-468-0100
+  - 408-944-0691
+  - number: 408-842-4808
+    label:
+      en: Immigration legal services
+      es: Servicios legales de inmigración
+  - number: 408-914-8337
+    label:
+      en: Citizenship services
+      es: Servicios de ciudadanía
+websites:
+  - "https://www.catholiccharitiesscc.org/"
+  - "https://www.ccscc.org/"
+locations:
+  - address: 2625 Zanker Rd, Suite 201, San Jose, CA 95134
+    geo: { lat: 37.388669, lng: -121.925026, precision: address }
+  - name:
+      en: Gilroy office
+      es: Oficina de Gilroy
+    address: 7950 Church St, Gilroy, CA
+    geo: { lat: 37.015259, lng: -121.57514, precision: address }
+  - name:
+      en: Gilroy office
+      es: Oficina de Gilroy
+    address: 7415 Eigleberry St, Gilroy, CA
+    geo: { lat: 37.006731, lng: -121.570148, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 14
+    - 16
+    - 20
+updated: '2026-12-11'

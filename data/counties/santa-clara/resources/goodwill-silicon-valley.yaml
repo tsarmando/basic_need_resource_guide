@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: goodwill-silicon-valley
+name: Goodwill of Silicon Valley
+categories:
+  - employment
+summary:
+  en: Employment training and job resources.
+  es: Capacitación y recursos de empleo.
+phones:
+  - 408-998-5774
+websites:
+  - "https://goodwillsv.org/career-technical-education/"
+locations:
+  - address: 1080 N 7th St, San Jose, CA
+    geo: { lat: 37.359539, lng: -121.898293, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 20
+updated: '2026-12-11'
+review_note: Spanish source marks this address '(confirmar)'.

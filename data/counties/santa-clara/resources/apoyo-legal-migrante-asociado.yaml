@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: apoyo-legal-migrante-asociado
+name: Apoyo Legal Migrante Asociado
+categories:
+  - immigration
+summary:
+  en: Legal services, education, and translation.
+  es: Servicios legales, educación y traducción.
+phones:
+  - 650-964-4966
+locations:
+  - address: 534A Valley Way, Milpitas, CA
+    geo: { lat: 37.427523, lng: -121.914434, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 15
+updated: '2026-12-11'

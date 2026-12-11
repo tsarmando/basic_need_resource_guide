@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: shirakawa-family-resource-center
+name: Shirakawa Family Resource Center
+categories:
+  - food
+summary:
+  en: Hot meals site.
+  es: Lugar que ofrece comidas calientes.
+locations:
+  - address: 665 Wool Creek Dr, San Jose, CA 95110
+    geo: { lat: 37.315137, lng: -121.848754, precision: address }
+tags:
+  - families
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 12
+updated: '2026-12-11'

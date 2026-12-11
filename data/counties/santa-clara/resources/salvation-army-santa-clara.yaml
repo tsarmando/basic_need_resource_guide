@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: salvation-army-santa-clara
+name: Salvation Army (Santa Clara)
+categories:
+  - emergency-assistance
+summary:
+  en: Emergency Assistance Network agency for its ZIP codes.
+  es: Agencia de la Red de Asistencia de Emergencia para sus códigos postales.
+phones:
+  - 408-247-4588
+locations:
+  - address: 3090 Homestead Rd, Santa Clara, CA
+    geo: { lat: 37.337567, lng: -121.984667, precision: address }
+service_area:
+  zips:
+    - "95050"
+    - "95051"
+    - "95054"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 23
+updated: '2026-12-11'

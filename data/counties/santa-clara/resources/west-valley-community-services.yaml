@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: west-valley-community-services
+name: West Valley Community Services
+categories:
+  - food
+  - emergency-assistance
+summary:
+  en: Hot meals and food help. Emergency Assistance Network agency for its ZIP codes.
+  es: Comidas calientes y ayuda con alimentos. Agencia de la Red de Asistencia de Emergencia para sus códigos postales.
+phones:
+  - 408-255-8033
+locations:
+  - address: 10104 Vista Dr, Cupertino, CA 95014
+    geo: { lat: 37.323884, lng: -122.027346, precision: address }
+hours:
+  en: "Mon–Fri 9:30–11:30 AM"
+  es: "Lunes a viernes, 9:30 a 11:30 a. m."
+service_area:
+  zips:
+    - "95014"
+    - "95030"
+    - "95032"
+    - "95033"
+    - "95044"
+    - "95070"
+    - "95129"
+    - "95130"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 12
+    - 23
+updated: '2026-12-11'

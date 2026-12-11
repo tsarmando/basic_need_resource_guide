@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: willow-glen-umc
+name: Willow Glen United Methodist Church
+categories:
+  - food
+summary:
+  en: Hot meals site.
+  es: Lugar que ofrece comidas calientes.
+locations:
+  - address: 1420 Newport Ave, San Jose, CA 95125
+    geo: { lat: 37.301598, lng: -121.90065, precision: address }
+hours:
+  en: "1st & 3rd Tue of the month 8:30–9:30 AM"
+  es: "1.º y 3.er martes del mes, 8:30 a 9:30 a. m."
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 12
+updated: '2026-12-11'

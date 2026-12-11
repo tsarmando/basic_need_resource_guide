@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: vhhp-alexian-clinic
+name:
+  en: VHC Alexian Clinic & Gender Clinic
+  es: VHC Alexian Clinic y Clínica de Género
+categories:
+  - health
+  - mental-health
+  - lgbtq
+summary:
+  en: Primary care, psychiatry, and gender-affirming care (walk-in, Mondays) for people without housing.
+  es: Atención primaria, psiquiatría y atención de afirmación de género (sin cita, los lunes) para personas sin vivienda.
+eligibility:
+  en: Gender clinic available to unhoused people only.
+  es: La clínica de género es solo para personas sin vivienda.
+phones:
+  - 408-272-6050
+websites:
+  - "https://www.scvh.org/hospitals-clinics/locations/ambulatory-clinics/valley-homeless-health-care-program-vhhp/gender"
+locations:
+  - address: 2101 Alexian Dr, Suite D, San Jose, CA 95116
+    geo: { lat: 37.359658, lng: -121.848384, precision: address }
+    note:
+      en: "Admin: Suite C"
+      es: "Administración: Suite C"
+hours:
+  en: "Mon: gender-affirming care 8:30–11:30 AM (walk-in only); primary care & psychiatry 8:30 AM–5:00 PM. Tue: primary care 8:30 AM–5:00 PM. Wed: primary care & psychiatry 8:30–11:30 AM. Thu: primary care & psychiatry 8:30 AM–5:00 PM. Fri: primary care & psychiatry 8:30 AM–5:00 PM (1st Fri: 8:30 AM–1:30 PM)."
+  es: "Lunes: afirmación de género 8:30 a 11:30 a. m. (solo sin cita); atención primaria y psiquiatría 8:30 a. m. a 5:00 p. m. Martes: atención primaria 8:30 a. m. a 5:00 p. m. Miércoles: atención primaria y psiquiatría 8:30 a 11:30 a. m. Jueves: atención primaria y psiquiatría 8:30 a. m. a 5:00 p. m. Viernes: atención primaria y psiquiatría 8:30 a. m. a 5:00 p. m. (primer viernes: 8:30 a. m. a 1:30 p. m.)."
+tags:
+  - unhoused
+  - lgbtq
+  - walk-in
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 5
+    - 9
+updated: '2026-12-11'

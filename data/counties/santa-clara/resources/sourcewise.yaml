@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: sourcewise
+name: Sourcewise
+categories:
+  - seniors
+  - transportation
+  - food
+summary:
+  en: Older-adult information and assistance, caregiver support networks, HICAP Medicare counseling, Meals on Wheels and senior nutrition (60+), and free South County transit (60+) to senior centers and essential destinations in Morgan Hill and Gilroy.
+  es: Información y asistencia para adultos mayores, redes de apoyo para cuidadores, asesoría de Medicare (HICAP), comidas a domicilio y nutrición (60+), y transporte gratuito en el sur del condado (60+) a centros para mayores y destinos esenciales en Morgan Hill y Gilroy.
+phones:
+  - 408-350-3200
+websites:
+  - "https://www.mysourcewise.com/"
+locations:
+  - address: 3100 De La Cruz Blvd, Suite 310, Santa Clara, CA 95054
+    geo: { lat: 37.381502, lng: -121.941064, precision: address }
+tags:
+  - seniors
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 21
+    - 22
+updated: '2026-12-11'

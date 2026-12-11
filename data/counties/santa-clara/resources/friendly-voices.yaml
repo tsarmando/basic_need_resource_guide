@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: friendly-voices
+name: Friendly Voices
+categories:
+  - mental-health
+  - seniors
+summary:
+  en: Weekly phone calls for socially isolated adults 60+, matched one-on-one with a volunteer.
+  es: Llamadas semanales para adultos mayores de 60 años socialmente aislados, conectados individualmente con una persona voluntaria.
+phones:
+  - 650-395-8017
+websites:
+  - "https://friendlyvoices.org/"
+languages:
+  - en
+  - yue
+  - hi
+  - cmn
+tags:
+  - seniors
+  - free
+  - virtual
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 9
+updated: '2026-12-11'

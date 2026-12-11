@@ -1,0 +1,12 @@
+---
+// Renders translatable text. If we had to fall back to another language, the
+// element gets the right `lang` attribute so screen readers pronounce it correctly.
+import type { HTMLTag } from "astro/types";
+import { tx, type Text } from "../lib/data";
+interface Props { text?: Text; lang: string; as?: HTMLTag; class?: string }
+const { text, lang, as: Tag = "span", class: cls } = Astro.props;
+const r = tx(text, lang);
+---
+{r.text && (r.fallback
+  ? <Tag class:list={[cls, "fallback"]} lang={r.lang}>{r.text}</Tag>
+  : <Tag class={cls}>{r.text}</Tag>)}

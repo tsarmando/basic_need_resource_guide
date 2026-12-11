@@ -1,0 +1,28 @@
+---
+import Base from "../../layouts/Base.astro";
+import { uiLocales, url, useT } from "../../lib/i18n";
+export function getStaticPaths() { return uiLocales.map((l) => ({ params: { lang: l.code } })); }
+const { lang } = Astro.params as { lang: string };
+const t = useT(lang);
+---
+<Base lang={lang} title={t("search.title")} noindex>
+  <link slot="head" rel="stylesheet" href={url("pagefind/pagefind-ui.css")} />
+  <h1>{t("search.title")}</h1>
+  <!-- Pagefind runs entirely in the browser: the search index is a static file and no queries leave the device. -->
+  <div id="search"></div>
+  <noscript><p>Search needs JavaScript. Browse by category instead.</p></noscript>
+  <script is:inline define:vars={{ bundle: url("pagefind/"), placeholder: t("search.placeholder") }}>
+    const s = document.createElement("script");
+    s.src = bundle + "pagefind-ui.js";
+    s.onload = () => {
+      const ui = new PagefindUI({ element: "#search", bundlePath: bundle, showImages: false, showSubResults: false, resetStyles: false, translations: { placeholder: placeholder } });
+      const q = new URLSearchParams(location.search).get("q");
+      if (q) ui.triggerSearch(q);
+    };
+    s.onerror = () => { document.getElementById("search").textContent = "Search index not built (run npm run build)."; };
+    document.head.appendChild(s);
+  </script>
+  <style is:global>
+    #search { --pagefind-ui-scale: 1; --pagefind-ui-primary: var(--accent); --pagefind-ui-text: var(--fg); --pagefind-ui-background: var(--bg); --pagefind-ui-border: var(--line); --pagefind-ui-tag: var(--card); --pagefind-ui-font: inherit; }
+  </style>
+</Base>

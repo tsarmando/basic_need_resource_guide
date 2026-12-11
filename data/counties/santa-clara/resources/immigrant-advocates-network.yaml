@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: immigrant-advocates-network
+name:
+  en: Immigrant Advocates Network – Legal Services Directory
+  es: Red de Defensores de Inmigrantes – Directorio de Servicios Legales
+categories:
+  - immigration
+summary:
+  en: National online directory of immigration legal service providers.
+  es: Directorio nacional en línea de proveedores de servicios legales de inmigración.
+websites:
+  - "https://immigrationadvocates.org"
+tags:
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 16
+updated: '2026-12-11'

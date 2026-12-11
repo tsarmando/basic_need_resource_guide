@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: better-health-pharmacy
+name:
+  en: Better Health Pharmacy (County Public Health)
+  es: Better Health Pharmacy (Salud Pública del Condado)
+categories:
+  - health
+summary:
+  en: County pharmacy program offering free medications.
+  es: Programa de farmacia del condado que ofrece medicamentos gratuitos.
+phones:
+  - 408-794-0564
+websites:
+  - "http://betterhealthrx.org"
+  - "https://publichealth.sccgov.org/services/better-health-pharmacy"
+locations:
+  - address: 725 E Santa Clara St, Suite 202, San Jose, CA 95112
+    geo: { lat: 37.343429, lng: -121.875857, precision: address }
+tags:
+  - free
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 7
+updated: '2026-12-11'

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: bhs-urgent-care
+name:
+  en: Behavioral Health Urgent Care
+  es: Atención Urgente de Salud del Comportamiento
+categories:
+  - crisis
+  - mental-health
+summary:
+  en: Walk-in urgent mental health care from Santa Clara County Behavioral Health Services.
+  es: Atención urgente de salud mental sin cita del Departamento de Salud del Comportamiento del Condado de Santa Clara.
+phones:
+  - 408-885-7855
+websites:
+  - "https://bhsd.santaclaracounty.gov"
+locations:
+  - address: 2221 Enborg Ln, Building J, San Jose, CA 95128
+    geo: { lat: 37.311112, lng: -121.938216, precision: address }
+hours:
+  en: "Mon–Sat 8:00 AM–6:30 PM"
+  es: "Lunes a sábado, 8:00 a. m. a 6:30 p. m."
+tags:
+  - walk-in
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'

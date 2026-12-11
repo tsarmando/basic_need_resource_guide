@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: oasis-legal-services
+name: Oasis Legal Services
+categories:
+  - immigration
+  - lgbtq
+summary:
+  en: Asylum, work permits, family petitions, naturalization, VAWA petitions, USCIS filings, and asylum interview representation. Serves the LGBTQ+ immigrant community, including at 1870 Senter Rd, San Jose.
+  es: Asilo, permisos de trabajo, peticiones familiares, naturalización, peticiones VAWA, trámites ante USCIS y representación en entrevistas de asilo. Atiende a la comunidad inmigrante LGBTQ+, también en 1870 Senter Rd, San José.
+phones:
+  - 510-666-6687
+websites:
+  - "https://oasislegalservices.org"
+locations:
+  - name:
+      en: San Jose (LGBTQ+ immigrant services)
+      es: San José (servicios para inmigrantes LGBTQ+)
+    address: 1870 Senter Rd, San Jose, CA
+    geo: { lat: 37.316398, lng: -121.855285, precision: address }
+  - name: Berkeley
+    address: 1900 Addison St, Suite 100, Berkeley, CA
+    geo: { lat: 37.87048, lng: -122.272564, precision: address }
+tags:
+  - lgbtq
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 17
+updated: '2026-12-11'

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: county-behavioral-health-access
+name:
+  en: County Behavioral Health & Substance Use Services
+  es: Servicios de Salud Conductual y Tratamiento por Uso de Sustancias del Condado
+categories:
+  - mental-health
+  - recovery
+summary:
+  en: 24/7 access line for county behavioral health and substance use treatment.
+  es: Línea de acceso 24/7 a servicios de salud conductual y tratamiento por uso de sustancias del condado.
+phones:
+  - 1-800-704-0900
+websites:
+  - "https://bhsd.santaclaracounty.gov"
+tags:
+  - 24-7
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 7
+updated: '2026-12-11'

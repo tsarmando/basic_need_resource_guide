@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: allcove
+name: allcove
+categories:
+  - mental-health
+  - health
+summary:
+  en: Mental health, peer support, and physical health care for young people ages 12–25.
+  es: Salud mental, apoyo entre pares y atención de salud física para jóvenes de 12 a 25 años.
+phones:
+  - number: 408-961-4700
+    label:
+      en: San José
+      es: San José
+  - number: 650-798-6330
+    label:
+      en: Palo Alto
+      es: Palo Alto
+emails:
+  - info@allcove.org
+websites:
+  - "https://allcove.org"
+tags:
+  - youth
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 7
+updated: '2026-12-11'

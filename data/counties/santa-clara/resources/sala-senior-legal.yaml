@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: sala-senior-legal
+name:
+  en: Senior Adults Legal Assistance (SALA)
+  es: Asistencia Legal para Adultos Mayores (SALA)
+categories:
+  - legal
+  - seniors
+summary:
+  en: Legal help with public benefits, long-term care, elder abuse, housing, incapacity planning, and probate alternatives.
+  es: Asistencia legal con beneficios públicos, cuidados a largo plazo, abuso de adultos mayores, vivienda, planificación ante incapacidad y alternativas a la sucesión.
+phones:
+  - 408-295-5991
+websites:
+  - "http://s393914827.initial-website.com"
+locations:
+  - address: 1425 Koll Cir, Suite 109, San Jose, CA
+    geo: { lat: 37.364801, lng: -121.905943, precision: address }
+tags:
+  - seniors
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 15
+updated: '2026-12-11'
+review_note: Website URL in source looks like a site-builder placeholder — verify.

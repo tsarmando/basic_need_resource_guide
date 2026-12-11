@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: eldercare-locator
+name:
+  en: Eldercare Locator (U.S. Administration for Community Living)
+  es: Eldercare Locator (Administración para la Vida Comunitaria de EE. UU.)
+categories:
+  - seniors
+summary:
+  en: Information on safety devices, emergency alert devices, and dementia assistance resources.
+  es: Información sobre dispositivos de seguridad, sistemas de alerta de emergencia y recursos para personas con demencia.
+phones:
+  - 1-800-677-1116
+emails:
+  - eldercarelocator@usaging.org
+websites:
+  - "https://eldercare.acl.gov"
+tags:
+  - national
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 23
+updated: '2026-12-11'

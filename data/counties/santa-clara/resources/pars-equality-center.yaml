@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: pars-equality-center
+name: Pars Equality Center
+categories:
+  - immigration
+  - employment
+summary:
+  en: Immigration legal services, job and housing placement, ESL and citizenship classes, DACA, naturalization, SIJS, U visas, VAWA petitions, and USCIS filings.
+  es: Servicios legales de inmigración, ayuda para empleo y vivienda, clases de inglés (ESL) y de ciudadanía, DACA, naturalización, SIJS, visas U, peticiones VAWA y trámites ante USCIS.
+phones:
+  - 408-261-6405
+websites:
+  - "https://parsequalitycenter.org"
+locations:
+  - address: 1635 The Alameda, San Jose, CA
+    geo: { lat: 37.335792, lng: -121.917827, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 17
+updated: '2026-12-11'

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: teen-challenge
+name: Teen Challenge
+categories:
+  - recovery
+summary:
+  en: Free, year-long residential recovery program for men, women, teens, and families.
+  es: Programa residencial gratuito de recuperación de un año para hombres, mujeres, adolescentes y familias.
+phones:
+  - 888-339-3193
+  - 408-703-2001
+emails:
+  - info@teenchallenge.net
+websites:
+  - "https://teenchallenge.net/home"
+tags:
+  - free
+  - youth
+  - families
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 10
+updated: '2026-12-11'

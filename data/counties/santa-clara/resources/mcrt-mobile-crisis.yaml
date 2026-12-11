@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: mcrt-mobile-crisis
+name:
+  en: Mobile Crisis Response Teams (MCRT / TRUST)
+  es: Equipos Móviles de Respuesta ante Crisis (MCRT / TRUST)
+categories:
+  - crisis
+  - mental-health
+summary:
+  en: Santa Clara County mobile crisis teams. Press 1 for crisis/MCRT, or call 988.
+  es: Equipos móviles de crisis del Condado de Santa Clara. Presione 1 para crisis/MCRT o llame al 988.
+phones:
+  - number: 1-800-704-0900
+    ext: "1"
+    label:
+      en: Press 1 for crisis/MCRT
+      es: Presione 1 para crisis/MCRT
+  - "988"
+websites:
+  - "https://bhsd.santaclaracounty.gov"
+tags:
+  - 24-7
+  - mobile
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'

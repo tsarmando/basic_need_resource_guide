@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: pathways-grief-support
+name: Pathways Grief Support Services
+categories:
+  - grief
+summary:
+  en: Grief counseling, support groups, and workshops for people navigating loss.
+  es: Consejería de duelo, grupos de apoyo y talleres para personas que atraviesan una pérdida.
+phones:
+  - 408-773-4329
+  - 1-888-755-7855
+websites:
+  - "https://pathwayshealth.org/grief-support"
+locations:
+  - address: 585 N Mary Ave, Sunnyvale, CA 94085
+    geo: { lat: 37.392607, lng: -122.037923, precision: address }
+hours:
+  en: "Mon–Fri 8:30 AM–5:00 PM"
+  es: "Lunes a viernes, 8:30 a. m. a 5:00 p. m."
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 8
+updated: '2026-12-11'

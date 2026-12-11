@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: cityteam-grace-village
+name:
+  en: CityTeam Grace Village / House of Grace
+  es: CityTeam Grace Village / House of Grace
+categories:
+  - housing
+  - recovery
+summary:
+  en: Structured residential and recovery programs for women.
+  es: Programas residenciales estructurados y de recuperación para mujeres.
+phones:
+  - 408-885-8080
+  - 408-232-5613
+emails:
+  - sjgracevillage@cityteam.org
+websites:
+  - "https://www.cityteam.org/san-jose/get-help/"
+tags:
+  - women
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 3
+    - 10
+updated: '2026-12-11'

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: cathedral-st-joseph-social-ministry
+name: Cathedral Basilica of St. Joseph – Social Ministry
+categories:
+  - basic-needs
+  - housing
+summary:
+  en: Mail services, emergency snacks and hygiene kits, help with forms, and basic-needs referrals (housing, shelter, clothing vouchers).
+  es: Servicios de correo, refrigerios de emergencia, kits de higiene, ayuda con formularios y referencias para necesidades básicas (vivienda, refugios y vales para ropa).
+phones:
+  - 408-283-8100
+locations:
+  - address: 80 S Market St, San Jose, CA 95113
+    geo: { lat: 37.334097, lng: -121.890483, precision: address }
+hours:
+  en: "Mon–Fri 9:30 AM–5:00 PM (closed 12:00–1:30 PM)"
+  es: "Lunes a viernes, 9:30 a. m. a 5:00 p. m. (cerrado de 12:00 a 1:30 p. m.)"
+tags:
+  - unhoused
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 3
+updated: '2026-12-11'

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: maternal-mental-health-hotline
+name:
+  en: National Maternal Mental Health Hotline
+  es: Línea Nacional de Salud Mental Materna
+categories:
+  - crisis
+  - mental-health
+summary:
+  en: 24/7 support for pregnant and new parents.
+  es: Apoyo 24/7 para personas embarazadas y madres recientes.
+phones:
+  - 1-833-852-6262
+websites:
+  - "https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq"
+tags:
+  - 24-7
+  - national
+  - families
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 2
+updated: '2026-12-11'

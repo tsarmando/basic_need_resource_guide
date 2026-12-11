@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: immigration-institute-bay-area
+name:
+  en: Immigration Institute of the Bay Area
+  es: Immigration Institute of the Bay Area
+categories:
+  - immigration
+summary:
+  en: Asylum, DACA, work permits, family petitions, humanitarian parole, naturalization, U visas, VAWA petitions, and USCIS filings.
+  es: Asilo, DACA, permisos de trabajo, peticiones familiares, permiso humanitario, naturalización, visas U, peticiones VAWA y trámites ante USCIS.
+phones:
+  - 510-894-3639
+  - 650-780-7530
+websites:
+  - "https://iibayarea.org"
+locations:
+  - name: Fremont
+    address: 39055 Hastings St, Suite 202, Fremont, CA
+    geo: { lat: 37.552127, lng: -121.98351, precision: address }
+    phone: 510-894-3639
+  - name: Redwood City
+    address: 600 Allerton St, Suite 101, Redwood City, CA
+    geo: { lat: 37.489454, lng: -122.23223, precision: address }
+    phone: 650-780-7530
+tags:
+  - out-of-county
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 16
+    - 17
+updated: '2026-12-11'

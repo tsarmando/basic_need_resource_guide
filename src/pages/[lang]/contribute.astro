@@ -1,0 +1,33 @@
+---
+import Base from "../../layouts/Base.astro";
+import { uiLocales, useT } from "../../lib/i18n";
+import { REPO_URL } from "../../site.config";
+export function getStaticPaths() { return uiLocales.map((l) => ({ params: { lang: l.code } })); }
+const { lang } = Astro.params as { lang: string };
+const t = useT(lang);
+const es = lang === "es";
+---
+<Base lang={lang} title={t("nav.contribute")}>
+  <h1>{t("nav.contribute")}</h1>
+  {es ? (
+    <>
+      <p>¿Conoce un recurso que falta, un número que cambió o quiere agregar su condado? ¡Gracias! Elija la opción más fácil para usted:</p>
+      <ol>
+        <li><strong>Enviar un documento o una corrección</strong> (no necesita saber programación): <a href={`${REPO_URL}/issues/new?template=submit-resource.yml`}>llene este formulario</a>. Puede adjuntar un PDF, una foto de un volante o simplemente escribir la información. Necesita una cuenta gratuita de GitHub.</li>
+        <li><strong>Reportar un problema</strong> con un recurso: use el enlace "Reportar un problema" al final de cada página de recurso.</li>
+        <li><strong>Editar los datos directamente</strong>: vea la <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}>guía para contribuir</a>.</li>
+      </ol>
+      <p>Revisamos cada envío antes de publicarlo.</p>
+    </>
+  ) : (
+    <>
+      <p>Know a resource that's missing, a number that changed, or want to add your county? Thank you! Pick whatever is easiest for you:</p>
+      <ol>
+        <li><strong>Send us a document or a correction</strong> (no technical skills needed): <a href={`${REPO_URL}/issues/new?template=submit-resource.yml`}>fill out this form</a>. Attach a PDF, a photo of a flyer, or just type the information. You'll need a free GitHub account.</li>
+        <li><strong>Report a problem</strong> with a listing: use the "Report a problem" link at the bottom of any resource page.</li>
+        <li><strong>Edit the data directly</strong>: see the <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}>contributing guide</a>.</li>
+      </ol>
+      <p>Every submission is reviewed before it goes live.</p>
+    </>
+  )}
+</Base>

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: csa-mountain-view
+name:
+  en: Community Services Agency (CSA) – Mountain View & Los Altos
+  es: Community Services Agency (CSA) – Mountain View y Los Altos
+categories:
+  - emergency-assistance
+summary:
+  en: Emergency Assistance Network agency for Mountain View and Los Altos ZIP codes.
+  es: Agencia de la Red de Asistencia de Emergencia para los códigos postales de Mountain View y Los Altos.
+phones:
+  - 650-968-0836
+locations:
+  - address: 204 Stierlin Rd, Mountain View, CA
+    geo: { lat: 37.397059, lng: -122.07854, precision: address }
+service_area:
+  zips:
+    - "94022"
+    - "94024"
+    - "94035"
+    - "94040"
+    - "94041"
+    - "94043"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 23
+updated: '2026-12-11'
+review_note: Source spells the street 'Sterlin Rd'; corrected to Stierlin Rd.

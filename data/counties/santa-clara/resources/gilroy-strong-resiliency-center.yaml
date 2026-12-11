@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: gilroy-strong-resiliency-center
+name: Gilroy Strong Resiliency Center
+categories:
+  - grief
+  - mental-health
+summary:
+  en: Individual counseling, support groups, and trauma education for community members, victims, and first responders.
+  es: Consejería individual, grupos de apoyo y educación sobre el trauma para miembros de la comunidad, víctimas y personal de primeros auxilios.
+phones:
+  - 408-209-8356
+websites:
+  - "https://bit.ly/gilroystrong"
+locations:
+  - address: 7365 Monterey Rd, Gilroy, CA 95020
+    geo: { lat: 37.006166, lng: -121.568587, precision: address }
+hours:
+  en: "Tue–Thu 10:00 AM–6:00 PM"
+  es: "Martes a jueves, 10:00 a. m. a 6:00 p. m."
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 8
+updated: '2026-12-11'

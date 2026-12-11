@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: svilc
+name: Silicon Valley Independent Living Center (SVILC)
+categories:
+  - housing
+  - transportation
+  - seniors
+summary:
+  en: "Peer counseling, independent living skills, housing navigation, and assistive technology for people with disabilities. VTA MAP partner: free transit passes, paratransit fares, and gas vouchers for low-income people with disabilities."
+  es: "Asesoramiento entre pares, habilidades para la vida independiente, orientación para vivienda y tecnología de asistencia para personas con discapacidades. Socio de VTA MAP: pases gratuitos, tarifas de paratránsito y vales de gasolina para personas de bajos ingresos con discapacidades."
+phones:
+  - 408-894-9041
+websites:
+  - "https://www.svilc.org/"
+locations:
+  - address: 25 N 14th St, Suite 1000, San Jose, CA 95112
+    geo: { lat: 37.342824, lng: -121.877717, precision: address }
+tags:
+  - disabilities
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 3
+    - 21
+updated: '2026-12-11'

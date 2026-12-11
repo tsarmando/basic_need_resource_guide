@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: scc-harm-reduction
+name:
+  en: Santa Clara County Harm Reduction Program
+  es: Programa de Reducción de Daños del Condado de Santa Clara
+categories:
+  - recovery
+  - health
+summary:
+  en: Formerly the needle exchange. Safer injection and safer sex supplies, naloxone, fentanyl test strips, and supplies for alternatives to injection.
+  es: Anteriormente el programa de intercambio de agujas. Materiales para una inyección más segura, suministros para sexo más seguro, naloxona, tiras para detectar fentanilo y alternativas a la inyección.
+websites:
+  - "https://publichealth.santaclaracounty.gov/harm-reduction-program"
+locations:
+  - address: 1888 Senter Rd, San Jose, CA
+    geo: { lat: 37.315565, lng: -121.854847, precision: address }
+    hours:
+      en: "Mon 9:00–11:00 AM"
+      es: "Lunes, 9:00 a 11:00 a. m."
+  - name:
+      en: Under the I-280 overpass (between S 1st & S 2nd St)
+      es: Debajo del paso elevado de la I-280 (entre S 1st y S 2nd St)
+    address: S 1st St & I-280, San Jose, CA
+    geo: { lat: 37.336166, lng: -121.890591, precision: city }
+    hours:
+      en: "Tue 1:00–3:00 PM"
+      es: "Martes, 1:00 a 3:00 p. m."
+  - name:
+      en: Harm Reduction Center (southwest lot)
+      es: Harm Reduction Center (estacionamiento suroeste)
+    address: 976 Lenzen Ave, Suite 1800, San Jose, CA
+    geo: { lat: 37.334267, lng: -121.912113, precision: address }
+    hours:
+      en: "Tue 5:00–7:00 PM; Wed 9:00 AM–5:00 PM"
+      es: "Martes, 5:00 a 7:00 p. m.; miércoles, 9:00 a. m. a 5:00 p. m."
+  - name: Valley Health Center Gilroy
+    address: 7475 Camino Arroyo, Gilroy, CA
+    geo: { lat: 37.010979, lng: -121.557799, precision: address }
+    hours:
+      en: "Fri 9:30–11:30 AM"
+      es: "Viernes, 9:30 a 11:30 a. m."
+tags:
+  - free
+  - mobile
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 10
+updated: '2026-12-11'

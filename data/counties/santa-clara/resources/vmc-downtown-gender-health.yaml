@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: vmc-downtown-gender-health
+name:
+  en: VMC Downtown Gender Health Center
+  es: Centro de Salud de Género VMC Downtown
+categories:
+  - lgbtq
+  - health
+summary:
+  en: Gender-affirming health care, available to everyone.
+  es: Atención de salud de afirmación de género, disponible para todas las personas.
+phones:
+  - 408-977-4550
+websites:
+  - "https://www.scvh.org/hospitals-clinics/locations/ambulatory-clinics/valley-health-center-downtown/healthcare-services/gender-health-center"
+locations:
+  - address: 777 E Santa Clara St, San Jose, CA 95112
+    geo: { lat: 37.343941, lng: -121.87507, precision: address }
+tags:
+  - lgbtq
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 9
+updated: '2026-12-11'

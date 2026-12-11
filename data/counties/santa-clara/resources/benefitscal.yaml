@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: benefitscal
+name: BenefitsCal
+categories:
+  - benefits
+summary:
+  en: Manage Medi-Cal, CalFresh, and other benefits, check renewals, and upload documents online. You need your case number to link your case — call for your case number or Medi-Cal questions.
+  es: Administre Medi-Cal, CalFresh y otros beneficios, revise su renovación y envíe documentos en línea. Necesita su número de caso para vincularlo — llame si no lo tiene o tiene preguntas sobre Medi-Cal.
+phones:
+  - 877-962-3633
+  - number: 408-758-3800
+    label:
+      en: County Medi-Cal office
+      es: Oficina de Medi-Cal del condado
+websites:
+  - "https://benefitscal.com/"
+tags:
+  - statewide
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 20
+updated: '2026-12-11'

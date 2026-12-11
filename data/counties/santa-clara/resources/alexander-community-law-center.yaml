@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: alexander-community-law-center
+name:
+  en: Katharine & George Alexander Community Law Center (Santa Clara University)
+  es: Katharine & George Alexander Community Law Center (Universidad de Santa Clara)
+categories:
+  - immigration
+  - legal
+summary:
+  en: Asylum, DACA, work permits, naturalization, SIJS, T and U visas, VAWA petitions, USCIS filings, court and asylum interview representation.
+  es: Asilo, DACA, permisos de trabajo, naturalización, SIJS, visas T y U, peticiones VAWA, trámites ante USCIS, representación judicial y en entrevistas de asilo.
+phones:
+  - 408-288-7030
+websites:
+  - "https://law.scu.edu"
+locations:
+  - address: 1030 The Alameda, San Jose, CA
+    geo: { lat: 37.331279, lng: -121.910096, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 18
+updated: '2026-12-11'

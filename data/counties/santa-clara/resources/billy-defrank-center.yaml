@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: billy-defrank-center
+name: Billy DeFrank LGBTQ+ Community Center
+categories:
+  - lgbtq
+summary:
+  en: LGBTQ+ community center.
+  es: Centro comunitario LGBTQ+.
+phones:
+  - 408-293-3040
+emails:
+  - fabulous@defrank.org
+websites:
+  - "https://defrankcenter.org/"
+locations:
+  - address: 938 The Alameda, San Jose, CA 95126
+    geo: { lat: 37.33133, lng: -121.908007, precision: address }
+tags:
+  - lgbtq
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 9
+updated: '2026-12-11'

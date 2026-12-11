@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: st-josephs-family-center-gilroy
+name: St. Joseph's Family Center (Gilroy)
+categories:
+  - emergency-assistance
+summary:
+  en: Emergency Assistance Network agency for Gilroy and San Martin. Covers one-time rent/mortgage, deposits, utilities, and referrals. Call ahead to verify eligibility and funding.
+  es: Agencia de la Red de Asistencia de Emergencia para Gilroy y San Martín. Apoyo único para renta/hipoteca, depósitos, servicios públicos y referencias. Llame antes de acudir.
+phones:
+  - 408-842-6662
+locations:
+  - address: 7950 Church St, Suite A, Gilroy, CA
+    geo: { lat: 37.015259, lng: -121.57514, precision: address }
+service_area:
+  zips:
+    - "95020"
+    - "95046"
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 23
+updated: '2026-12-11'

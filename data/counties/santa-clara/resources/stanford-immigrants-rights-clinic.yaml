@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: stanford-immigrants-rights-clinic
+name: Stanford Law School – Immigrants' Rights Clinic
+categories:
+  - immigration
+summary:
+  en: Asylum, DACA, habeas corpus, NACARA, removal hearings, T visas, TPS, U visas, VAWA petitions, USCIS filings, and court representation.
+  es: Asilo, DACA, hábeas corpus, NACARA, audiencias de deportación, visas T, TPS, visas U, peticiones VAWA, trámites ante USCIS y representación ante tribunales.
+phones:
+  - 650-724-9068
+websites:
+  - "https://law.stanford.edu"
+locations:
+  - address: 559 Nathan Abbott Way, Stanford, CA
+    geo: { lat: 37.424055, lng: -122.167553, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 18
+updated: '2026-12-11'

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: cali-immigrant-legal-help
+name: Centro de Ayuda Legal para Inmigrantes (CALI)
+categories:
+  - immigration
+summary:
+  en: DACA, work permits, TPS, T and U visas, VAWA petitions, USCIS filings, habeas corpus, NACARA, removal hearings, and Special Immigrant Juvenile Status.
+  es: DACA, permisos de trabajo, TPS, visas T y U, peticiones VAWA, trámites ante USCIS, hábeas corpus, NACARA, audiencias de deportación y SIJS.
+phones:
+  - 650-938-4041
+websites:
+  - "https://immigrationadvocates.org"
+locations:
+  - address: 1125 Benton St, Santa Clara, CA
+    geo: { lat: 37.3503, lng: -121.946781, precision: address }
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 16
+updated: '2026-12-11'

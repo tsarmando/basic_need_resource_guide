@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: dependency-advocacy-center
+name: Dependency Advocacy Center
+categories:
+  - legal
+summary:
+  en: Help with Child Protective Services (CPS) and the child welfare system.
+  es: Asistencia relacionada con los Servicios de Protección Infantil (CPS) y el sistema de bienestar infantil.
+phones:
+  - 408-856-2992
+websites:
+  - "https://www.sccdac.org/"
+tags:
+  - families
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 15
+updated: '2026-12-11'

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: grateful-garment-project
+name: The Grateful Garment Project
+categories:
+  - basic-needs
+summary:
+  en: Emergency clothing kits, footwear, and basic toiletries for people in crisis or moving between facilities.
+  es: Kits de ropa de emergencia, calzado y artículos básicos de higiene para personas en crisis o en transición entre instituciones.
+phones:
+  - 408-674-5744
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 14
+updated: '2026-12-11'

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: heart-of-the-valley
+name: Heart of the Valley, Services for Seniors
+categories:
+  - transportation
+  - seniors
+summary:
+  en: Free volunteer-driver transportation and medical escorts for older adults in the West Valley (Cupertino, Los Gatos, Saratoga, Campbell, West San José).
+  es: Transporte gratuito con conductores voluntarios y acompañamiento médico para adultos mayores del oeste del valle (Cupertino, Los Gatos, Saratoga, Campbell y oeste de San José).
+phones:
+  - 408-241-1571
+websites:
+  - "https://servicesforseniors.org/"
+locations:
+  - address: 6800 Santa Teresa Blvd, Suite 100, San Jose, CA 95119
+    geo: { lat: 37.231035, lng: -121.782341, precision: address }
+tags:
+  - seniors
+  - free
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 21
+updated: '2026-12-11'

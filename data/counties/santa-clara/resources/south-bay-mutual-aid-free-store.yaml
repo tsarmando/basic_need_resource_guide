@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: south-bay-mutual-aid-free-store
+name:
+  en: South Bay Mutual Aid – Free Store
+  es: South Bay Mutual Aid – Tienda Gratuita
+categories:
+  - basic-needs
+summary:
+  en: Free clothing, produce, cleaning products, menstrual goods, and household items.
+  es: Ropa, frutas y verduras, productos de limpieza, productos menstruales y artículos para el hogar, gratis.
+websites:
+  - "https://southbaymutualaid.org"
+locations:
+  - address: 48 S 7th St, San Jose, CA
+    geo: { lat: 37.33836, lng: -121.883251, precision: address }
+tags:
+  - free
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 13
+updated: '2026-12-11'

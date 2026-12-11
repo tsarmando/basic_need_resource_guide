@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../../schema/resource.schema.json
+id: mountain-view-community-shuttle
+name: Mountain View Community Shuttle
+categories:
+  - transportation
+summary:
+  en: Fare-free daytime and evening shuttle connecting commercial hubs, transit centers, and El Camino Hospital. Open to all riders; no application.
+  es: Lanzadera gratuita de día y de noche que conecta zonas comerciales, centros de transporte y El Camino Hospital. Para todas las personas; sin solicitud.
+phones:
+  - 650-903-6311
+websites:
+  - "https://mvcommunityshuttle.com/"
+tags:
+  - free
+source:
+  id: scc-bilingual-guide-2026
+  pages:
+    - 21
+updated: '2026-12-11'
