@@ -54,7 +54,7 @@
   "r.approx": "approximate location",
   "map.title": "Map",
   "map.load": "Load map",
-  "map.consent": "The map uses tiles from OpenStreetMap. Loading it sends your IP address to openstreetmap.org. The list below works without it.",
+  "map.consent": "The map uses tiles from OpenStreetMap. Loading it sends your IP address and this website's address to openstreetmap.org. The list below works without it.",
   "map.list": "Places on the map",
   "map.approxNote": "Services without a street address are not shown on the map.",
   "search.title": "Search",

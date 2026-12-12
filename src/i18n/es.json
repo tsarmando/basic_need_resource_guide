@@ -54,7 +54,7 @@
   "r.approx": "ubicación aproximada",
   "map.title": "Mapa",
   "map.load": "Cargar mapa",
-  "map.consent": "El mapa usa imágenes de OpenStreetMap. Al cargarlo, su dirección IP se envía a openstreetmap.org. La lista de abajo funciona sin el mapa.",
+  "map.consent": "El mapa usa imágenes de OpenStreetMap. Al cargarlo, su dirección IP y la dirección de este sitio se envían a openstreetmap.org. La lista de abajo funciona sin el mapa.",
   "map.list": "Lugares en el mapa",
   "map.approxNote": "Los servicios sin dirección exacta no aparecen en el mapa.",
   "search.title": "Buscar",

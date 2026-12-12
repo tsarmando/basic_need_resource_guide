@@ -27,7 +27,9 @@ const cfg = {
 };
 const ids = [...new Set(features.map((f) => f.properties.id))];
 ---
-<Base lang={lang} county={county} title={`${t("map.title")} · ${tx(county.name, lang).text}`} noindex>
+{/* OpenStreetMap's tile servers reject requests without a Referer, so this page
+    (only) sends the bare site origin — never the page path. Other pages send nothing. */}
+<Base lang={lang} county={county} title={`${t("map.title")} · ${tx(county.name, lang).text}`} noindex referrer="strict-origin">
   <h1>{t("map.title")} · {tx(county.name, lang).text}</h1>
   <div id="map" class="map" data-cfg={JSON.stringify(cfg)} data-geojson={JSON.stringify({ type: "FeatureCollection", features })}>
     {!cfg.tiles && (

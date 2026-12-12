@@ -33,6 +33,16 @@ for (const [name, p, w, h, locale] of pages) {
   await page.close();
 }
 
+// OSM tiles are blocked without a Referer: the map page must send its origin; other pages nothing.
+{
+  const p = await browser.newPage();
+  await p.goto(U("en/santa-clara/map/"));
+  check(await p.getAttribute('meta[name="referrer"]', "content") === "strict-origin", "map page sends origin-only referrer (required by OSM tiles)");
+  await p.goto(U("en/santa-clara/"));
+  check(await p.getAttribute('meta[name="referrer"]', "content") === "no-referrer", "other pages send no referrer");
+  await p.close();
+}
+
 const page = await browser.newPage({ viewport: { width: 390, height: 900 }, locale: "es-MX" });
 await page.goto(U("/"));
 await page.waitForURL(/\/es\/$/, { timeout: 5000 }).catch(() => {});

@@ -5,8 +5,8 @@ import { counties, generated, locales, tx, type County } from "../lib/data";
 import { langUrl, switchLangUrl, uiLocales, url, useT } from "../lib/i18n";
 import { REPO_URL } from "../site.config";
 
-interface Props { title?: string; lang: string; county?: County; description?: string; noindex?: boolean; searchable?: boolean }
-const { title, lang, county: countyProp, description, noindex, searchable } = Astro.props;
+interface Props { title?: string; lang: string; county?: County; description?: string; noindex?: boolean; searchable?: boolean; referrer?: string }
+const { title, lang, county: countyProp, description, noindex, searchable, referrer = "no-referrer" } = Astro.props;
 const t = useT(lang);
 // With a single county, show its emergency info everywhere.
 const county = countyProp ?? (counties.length === 1 ? counties[0] : undefined);
@@ -25,7 +25,7 @@ const countyBase = county ? `${county.id}/` : "";
     <meta name="description" content={description ?? t("site.tagline")} />
     {noindex && <meta name="robots" content="noindex" />}
     <meta name="theme-color" content="#b71c1c" />
-    <meta name="referrer" content="no-referrer" />
+    <meta name="referrer" content={referrer} />
     <link rel="manifest" href={url("manifest.webmanifest")} />
     <link rel="icon" href={url("icons/icon.svg")} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={url("icons/icon-192.png")} />
